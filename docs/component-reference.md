@@ -44,7 +44,8 @@ Card 的 layout=form 使用内嵌标题和 24px 内边距；默认布局不变�
 | MoeTextarea | 字符串 v-model；标签和错误关联；保留原生输入属性和纵向缩放 |
 | MoeCheckbox | boolean 或 indeterminate v-model；文字可点击，支持 name/required/disabled |
 | MoeSwitch | boolean v-model；具名开关；不自动发送网络请求 |
-| MoeRadioGroup | 字符串 v-model；options；方向键选择，跳过禁用项 |
+| MoeRadioGroup | 字符串 v-model；options；方向键选择，跳过禁用项；variant=default/segmented/pills，默认外观和垂直方向保持兼容；后两种默认水平方向，可显式覆盖 orientation；分段选择仍是 radio 语义，不产生 tabpanel |
+| MoeStarRating | number/null v-model；必填 label；max 默认 5，整数 1…max，null 为未评分；clearable 默认开启，清除发 null 并返回第一颗星；方向键选择；disabled 禁止操作，readonly 展示具名静态图形；valueLabel(value,max)、emptyLabel、clearLabel 由消费者本地化；value 插槽只替换说明，不改变 radio 的可访问名称 |
 | MoeSelect | 字符串 v-model；单选 options；键盘选择、Escape 关闭、焦点返回；不支持多选或远程搜索 |
 | MoeTabs | 字符串 v-model；items；以 value 命名内容插槽；默认方向键自动激活；segmented/underline 两种 variant，fullWidth 可均分可用空间 |
 | MoeBadge | 小型状态文字；不充当按钮 |
@@ -102,6 +103,8 @@ Card 的 layout=form 使用内嵌标题和 24px 内边距；默认布局不变�
 | MoeStatusIndicator | label/state/announce；状态点与可读标签；按需开启状态播报 |
 
 `MoeOption` 为 `{ value, label, description?, disabled? }`。RadioGroup 显示 description；当前 Select/Tabs 不显示该字段为选项副说明，不应依赖它承载必须读取的内容。
+
+StarRating 不预置评价词，不读写账号、阅读记录或 API；10 星由消费者传 max=10。无效／越界／非整数输入显示未评分，不自动改写外部模型；max 非有限正数时回退 5，小数向下取整。半星不在当前契约内。只读模式不提交表单字段；可编辑模式可传 name，表单值为整数的字符串。评分的后端校验由业务负责。分段／胶囊 RadioGroup 维持 44px 最小触控高度，长标签可换行，description 保留可见；切换内容面板继续使用 MoeTabs。
 
 旧 Button 调用继续兼容：variant 的 primary/secondary/quiet 分别映射为 solid/bordered/light；size 的 default/icon 分别映射为 md/md 图标按钮。新代码使用统一参数。此 API 并非 KunUI 的兼容实现。
 
