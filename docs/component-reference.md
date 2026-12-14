@@ -46,6 +46,8 @@ Card 的 layout=form 使用内嵌标题和 24px 内边距；默认布局不变�
 | MoeSwitch | boolean v-model；具名开关；不自动发送网络请求 |
 | MoeRadioGroup | 字符串 v-model；options；方向键选择，跳过禁用项；variant=default/segmented/pills，默认外观和垂直方向保持兼容；后两种默认水平方向，可显式覆盖 orientation；分段选择仍是 radio 语义，不产生 tabpanel |
 | MoeStarRating | number/null v-model；必填 label；max 默认 5，整数 1…max，null 为未评分；clearable 默认开启，清除发 null 并返回第一颗星；方向键选择；disabled 禁止操作，readonly 展示具名静态图形；valueLabel(value,max)、emptyLabel、clearLabel 由消费者本地化；value 插槽只替换说明，不改变 radio 的可访问名称 |
+| MoeMarkdownEditor | 字符串 v-model；必填 label；v-model:mode=write/split/preview，默认 split；格式插入、选区与焦点恢复；通过 entityKinds/searchEntities/serializeEntity 注入引用；preview/entity/actions 插槽；不依赖业务路由、账号或 API |
+| MoeCurrency | amount:string/number/null、currency 三字母代码；locale 默认 zh-CN，消费者显式提供；精确十进制字符串不经 Number、不自动舍入；null 显示 unknownLabel，非法输入显示 invalidLabel；零与负数正常显示；无汇率、统计或国旗推断 |
 | MoeSelect | 字符串 v-model；单选 options；键盘选择、Escape 关闭、焦点返回；不支持多选或远程搜索 |
 | MoeTabs | 字符串 v-model；items；以 value 命名内容插槽；默认方向键自动激活；segmented/underline 两种 variant，fullWidth 可均分可用空间 |
 | MoeBadge | 小型状态文字；不充当按钮 |
@@ -105,6 +107,51 @@ Card 的 layout=form 使用内嵌标题和 24px 内边距；默认布局不变�
 `MoeOption` 为 `{ value, label, description?, disabled? }`。RadioGroup 显示 description；当前 Select/Tabs 不显示该字段为选项副说明，不应依赖它承载必须读取的内容。
 
 StarRating 不预置评价词，不读写账号、阅读记录或 API；10 星由消费者传 max=10。无效／越界／非整数输入显示未评分，不自动改写外部模型；max 非有限正数时回退 5，小数向下取整。半星不在当前契约内。只读模式不提交表单字段；可编辑模式可传 name，表单值为整数的字符串。评分的后端校验由业务负责。分段／胶囊 RadioGroup 维持 44px 最小触控高度，长标签可换行，description 保留可见；切换内容面板继续使用 MoeTabs。
+
+## Markdown 编辑器的注入契约
+
+`MoeMarkdownEditor` 改编原型的工具栏、三模式与选区插入交互，未复制业务 store 或渲染器。公开类型从 `@moetopia/ui` 导入，不从包内部路径引入。
+
+| 输入／插槽 | 契约 |
+| --- | --- |
+| `entityKinds` | `{ key: string, label: string }[]`，类别由消费者定义，组件不预置书目／用户类型 |
+| `searchEntities` | `MoeEditorEntitySearch`：接收 `{ kind, query, cursor?, signal }`，返回 Promise `{ items, nextCursor? }`；候选为 `{ key, label, description? }`。这是 UI 回调，不是业务 HTTP 返回体；应用自行适配自身成功／失败／分页契约 |
+| `serializeEntity` | `(item, kind) => string`，将选中候选转换为插入文本。仅配置类别、搜索及序列化三个输入时显示引用入口，不推断 ID 语法或 URL |
+| `#entity` | `{ item, kind }`，默认显示安全文本；自定义候选只提供内容，不嵌套按钮／链接或改变选项键盘语义 |
+| `#preview` | `{ source }`，只呈现正文；应用提供安全 Markdown 渲染器，禁止原始 HTML，并自行落实链接／图片／实体可见性策略。未提供时明确标示纯文本预览并转义输出，不执行 Markdown 或 HTML |
+| `#actions` | `{ insertText, disabled }`，扩展工具通过受控插入函数写文本；调用方遵守 disabled，不能注入业务自动写请求 |
+| `labels`／`countLabel` | 标签可按公开 `MoeMarkdownEditorLabels` 部分覆盖；计数默认按 Unicode code point，不是阅读字数或服务端长度限制 |
+| 其他 | placeholder、description、error、disabled、readonly、rows；debounceMs 默认 150；ref 暴露 focus()、insertText(text)，无需业务穿透 textarea DOM |
+
+调用方搜索函数应使用 signal 取消请求。组件在新查询、关闭、权限输入变化及卸载时 abort，并通过请求序号忽略不遵守 signal 的过期响应；加载、无结果、失败重试分开展示。分页按当前类别内 key 去重，后端游标与限流仍由调用方负责。异常仅显示通用错误，不把异常原文渲染到页面。
+
+候选选择器是行内搜索组合框，不锁住焦点；方向键选项、Enter 插入、Escape 关闭回到触发按钮，输入法组合时不将 Enter／Escape 当快捷键。普通 Enter 在搜索中不会提交外围表单。关闭不修改正文，选中后回到原选区插入并聚焦；正文被外部替换时关闭旧选择器，避免将旧候选插入新正文。工具栏是普通具名按钮组，采用 Tab 导航；模式切换为单选组，窄屏分屏内容上下排列。
+
+搜索提供者必须仅返回当前主体可见的公开投影；组件不认证用户、不过滤私人实体、不解析正文中的已有引用、不触发提及通知／收藏，也不上传文件。共享预览默认安全不代表应用注入的渲染器已安全，应用仍应验证禁原始 HTML、协议及权限。
+
+```vue
+<MoeMarkdownEditor
+  v-model="source"
+  label="正文"
+  :entity-kinds="[{ key: 'document', label: '引用文档' }]"
+  :search-entities="searchVisibleDocuments"
+  :serialize-entity="serializeDocumentReference"
+>
+  <template #preview="{ source: text }"><SafeDocumentPreview :source="text" /></template>
+</MoeMarkdownEditor>
+```
+
+例中的搜索、序列化和安全渲染器由应用实现；共享包不提供同名业务服务。完整合成数据示例与可执行交互断言在 `MarkdownEditor.stories.ts`。
+
+## 精确金额展示
+
+`MoeCurrency` 与纯函数 `formatMoeCurrency(amount, currency, locale?, useGrouping?)` 共用格式化逻辑。函数返回 `{ valid, currency, text }`，失败时 text 为空；调用方不能把失败当 0。三字母代码被转为大写，是否为本业务允许的币种由应用校验；不将币种映射为地区。
+
+字符串必须是普通带可选正负号的十进制数（如 `'-1234.050'`），不接受千位符、空白或科学计数法。整数部分用 BigInt 本地化，小数原样保留并至少补到币种默认位数；不会按币种位数截断输入，因此 JPY `'1.25'` 仍显示 1.25，是否允许这种金额由业务校验。TWD `'160'` 显示 160.00。精度与业务结算舍入不由视觉组件决定。
+
+数值输入必须有限且绝对值不超过 MAX_SAFE_INTEGER；需要精确十进制及大整数时始终传字符串。输入数值此前已丢失的精度无法恢复。显示始终含币种代码，避免同符号歧义；`useGrouping=false` 可去掉分组；`size=sm/md/lg`、`unknownLabel`、`invalidLabel`、装饰性 `#icon({ currency })` 可定制。
+
+组件不取汇率、不读偏好或本地存储、不求和，不输出参考估算。SSR 和浏览器传同一 locale，并在消费环境核对 Intl 数据一致性。精度用例可运行 `pnpm test:currency`（支持原生 TypeScript 类型剥离的 Node，当前使用的本地 Node 已实测）。
 
 旧 Button 调用继续兼容：variant 的 primary/secondary/quiet 分别映射为 solid/bordered/light；size 的 default/icon 分别映射为 md/md 图标按钮。新代码使用统一参数。此 API 并非 KunUI 的兼容实现。
 

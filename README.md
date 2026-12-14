@@ -9,3 +9,5 @@ Moetopia 生态共享 Vue 组件、品牌变量和通用布局的唯一源码仓
 规范见 [AGENTS](AGENTS.md)。品牌和插画沿用来源素材，不代表游戏素材许可。本仓未新增 LICENSE 或作素材再授权承诺。
 
 完整的统一参数、组件契约与导航/动效说明见 [组件参考](docs/component-reference.md)。
+
+金额原语的精度与无效值用例可运行 `pnpm test:currency`。Markdown 编辑器通过搜索、序列化与预览插槽注入应用能力，不自带业务服务；交互用例见对应 Storybook stories 的 play。

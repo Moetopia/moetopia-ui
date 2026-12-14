@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @import './components.css';
+@import './editor.css';
 @import './motion.css';
 @import './navigation.css';
 @import './extensions.css';
