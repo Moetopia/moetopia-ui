@@ -12,6 +12,7 @@
 @import './security-patterns.css';
 @import './documentation.css';
 @import './illustrations.css';
+@import './refinement.css';
 @source './';
 
 :root {

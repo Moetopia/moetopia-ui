@@ -101,3 +101,7 @@ export { default as MoeSettingRow } from './components/SettingRow.vue'
 export { default as MoeDescriptionList } from './components/DescriptionList.vue'
 export { default as MoeStatusIndicator } from './components/StatusIndicator.vue'
 export type { MoeColor, MoeSize, MoeVariant, MoeOption, MoeIconName, MoeNavItem as MoeNavEntry, MoeNavGroup, MoeBreadcrumbItem, MoeMenuItem, MoeTableColumn, MoeAccordionItem } from './types'
+
+export { createMoeTheme, getMoeThemeVariables, serializeMoeTheme } from './theme'
+export type { MoeTheme, MoeThemeOptions, MoeThemeMode, MoeDensity } from './theme'
+export { useMoeTheme } from './theme-context'

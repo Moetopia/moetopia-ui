@@ -1,0 +1,31 @@
+@import './theme-default.css';
+
+:root:root, [data-density='comfortable'] {
+  --moe-radius-control: calc(8px * var(--moe-radius-scale));
+  --moe-radius-panel: calc(12px * var(--moe-radius-scale));
+  --moe-height-sm: 32px;
+  --moe-height-md: 36px;
+  --moe-height-lg: 44px;
+  --moe-panel-padding: 20px;
+}
+[data-density='compact'] {
+  --moe-height-sm: 28px;
+  --moe-height-md: 30px;
+  --moe-height-lg: 36px;
+  --moe-panel-padding: 14px;
+}
+@layer components {
+  .moe-control { --moe-control-height: var(--moe-height-md); }
+  .moe-control[data-size='sm'] { --moe-control-height: var(--moe-height-sm); }
+  .moe-control[data-size='lg'] { --moe-control-height: var(--moe-height-lg); }
+  .moe-button { padding-block: 4px; }
+  .moe-button:not(:disabled):hover { filter: none; background-image: linear-gradient(#00000008, #00000008); }
+  .moe-button:not(:disabled):active { transform: scale(.98); }
+  .moe-button[data-variant='bordered'] { border-color: color-mix(in srgb, var(--moe-solid) 35%, var(--moe-line)); }
+  .moe-card { box-shadow: 0 1px 2px #00000008, 0 4px 12px -6px #00000012; }
+  @media (pointer: coarse) {
+    .moe-control { min-height: max(44px, var(--moe-control-height)); }
+    .moe-button[data-icon-only='true'] { width: max(44px, var(--moe-control-height)); height: max(44px, var(--moe-control-height)); }
+  }
+  @media (prefers-reduced-motion: reduce) { .moe-button:not(:disabled):active { transform: none; } }
+}

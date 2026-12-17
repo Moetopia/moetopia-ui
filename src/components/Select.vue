@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { useMoeThemeAttributes } from "../theme-context"
+const moeThemeAttributes = useMoeThemeAttributes()
 import { useId } from 'vue'
 import { SelectRoot, SelectTrigger, SelectValue, SelectPortal, SelectContent, SelectViewport, SelectItem, SelectItemText, SelectItemIndicator, SelectScrollUpButton, SelectScrollDownButton } from 'reka-ui'
 import type { MoeOption, MoeSize } from '../types'
@@ -14,7 +16,7 @@ const id = useId()
       <SelectTrigger :id="id" class="moe-input moe-control moe-focus moe-disabled flex items-center justify-between gap-3 text-left" :data-size="size" :aria-labelledby="`${id}-label`" :aria-invalid="!!error" :aria-describedby="error ? `${id}-error` : description ? `${id}-description` : undefined">
         <SelectValue :placeholder="placeholder" /><svg class="moe-select-chevron shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
       </SelectTrigger>
-      <SelectPortal><SelectContent position="popper" :side-offset="5" class="moe-popup moe-popover min-w-[var(--reka-select-trigger-width)] max-w-[calc(100vw-24px)]">
+      <SelectPortal><SelectContent :style="moeThemeAttributes.style" :data-theme="moeThemeAttributes['data-theme']" :data-density="moeThemeAttributes['data-density']" position="popper" :side-offset="5" class="moe-popup moe-popover min-w-[var(--reka-select-trigger-width)] max-w-[calc(100vw-24px)]">
         <SelectScrollUpButton class="text-center text-xs" aria-hidden="true">⌃</SelectScrollUpButton>
         <SelectViewport class="max-h-64">
           <SelectItem v-for="option in options" :key="option.value" :value="option.value" :disabled="option.disabled" class="moe-select-item">

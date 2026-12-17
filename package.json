@@ -6,22 +6,26 @@
   "exports": {
     ".": "./src/index.ts",
     "./styles.css": "./src/styles.css",
-    "./mascot.png": "./src/assets/mascot-mint.png"
+    "./mascot.png": "./src/assets/mascot-mint.png",
+    "./theme": "./src/theme.ts"
   },
   "scripts": {
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "typecheck": "vue-tsc --noEmit",
     "test:currency": "node --test tests/currency.test.mjs",
-    "pack": "pnpm pack"
+    "pack": "pnpm pack",
+    "test:theme": "node --experimental-strip-types --test tests/theme.test.mjs",
+    "theme:generate": "node --experimental-strip-types scripts/theme-generate.mjs"
   },
   "dependencies": {
+    "@material/material-color-utilities": "0.3.0",
+    "@types/qrcode": "1.5.6",
     "@zxcvbn-ts/core": "4.3.0",
     "@zxcvbn-ts/language-common": "4.2.0",
     "@zxcvbn-ts/language-en": "4.1.2",
     "qrcode": "1.5.4",
-    "reka-ui": "2.12.0",
-    "@types/qrcode": "1.5.6"
+    "reka-ui": "2.12.0"
   },
   "peerDependencies": {
     "vue": "^3.5.44"
@@ -35,7 +39,7 @@
     "@vitejs/plugin-vue": "6.1.1",
     "storybook": "11.0.5",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
     "vite": "8.4.2",
     "vue": "3.5.47",
     "vue-tsc": "3.4.1"
