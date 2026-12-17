@@ -17,7 +17,8 @@
     "pack": "pnpm pack",
     "test:theme": "node --experimental-strip-types --test tests/theme.test.mjs",
     "theme:generate": "node --experimental-strip-types scripts/theme-generate.mjs",
-    "build:compare": "node tools/component-compare/build.mjs"
+    "build:compare": "node tools/component-compare/build.mjs",
+    "test:browser": "node scripts/ui-browser-check.mjs"
   },
   "dependencies": {
     "@material/material-color-utilities": "0.3.0",
@@ -47,6 +48,7 @@
     "@vitejs/plugin-vue": "6.1.1",
     "@vueuse/core": "12.8.2",
     "aria-hidden": "1.2.6",
+    "axe-core": "4.14.1",
     "clsx": "2.1.1",
     "embla-carousel": "8.6.0",
     "motion-v": "2.2.1",

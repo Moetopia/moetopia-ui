@@ -7,7 +7,7 @@
 | 参数 | 值 | 约束 |
 | --- | --- | --- |
 | color | primary、secondary、success、warning、danger、info、default | 按钮、徽标和选择控件使用同一语义色；反馈不能只靠颜色表达 |
-| size | sm、md、lg | 常规控件高度分别为 36、44、48px；默认 md；sm 用于桌面密集区域 |
+| size | sm、md、lg | comfortable 下视觉高度分别为 32、36、44px；compact 下为 28、30、36px；默认 md；触摸环境保留至少 44px 操作高度 |
 | variant | solid、bordered、flat、light | Button 支持四种；Badge 支持前三种 |
 | theme | light、dark | 由根元素 `data-theme` 选择，不在每个组件判断主题 |
 
@@ -182,3 +182,7 @@ Toast 不能承载必须及时确认的安全操作或成为表单错误的唯�
 
 动效不用于反复装饰静态 Card、Badge 或 Alert。完整页面转场留到布局阶段讨论。
 
+
+## 当前风格与内容组件
+
+当前主题/密度以 [动态主题](theme.md) 为准；上文历史记录的旧色板、12/16px圆角和44px桌面默认高度不再描述当前外观。新增 Image、Lightbox、Carousel、Timeline、Spoiler、LineClamp 的接口见 [作品信息站组件](catalog-components.md)。现有 Moe* 参数、事件、插槽与功能保留，Dialog 额外透传 closeAutoFocus。

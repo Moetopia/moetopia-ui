@@ -149,13 +149,11 @@
     "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": "这是 Avatar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "note": "已有头像组。两侧展示各自的真实分组示例。",
     "moe": "AvatarGroup",
     "hasMoe": true,
     "hasHina": true,
-    "category": "交互与展示",
-    "previewFamily": "Avatar",
-    "moePreview": "Avatar"
+    "category": "交互与展示"
   },
   {
     "id": "Badge",
@@ -1501,13 +1499,11 @@
     "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": "ResourceCard 有资源链接场景，非通用可链接卡片。 这是 Card 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "note": "MoeResourceCard 是资源链接卡片；Hina CardLink 是通用链接卡片，展示各自实际行为。",
     "moe": "ResourceCard",
     "hasMoe": true,
     "hasHina": true,
-    "category": "交互与展示",
-    "previewFamily": "Card",
-    "moePreview": "Card"
+    "category": "交互与展示"
   },
   {
     "id": "VisuallyHidden",
@@ -2058,13 +2054,11 @@
     "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": "这是 Page 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "note": "MoePageHeading 是独立标题组件；右侧展示 Hina PageHeader 的组合用法。",
     "moe": "PageHeading",
     "hasMoe": true,
     "hasHina": true,
-    "category": "布局",
-    "previewFamily": "Page",
-    "moePreview": "Page"
+    "category": "布局"
   },
   {
     "id": "PageBody",
@@ -2397,24 +2391,24 @@
   {
     "id": "Spoiler",
     "name": "Spoiler",
-    "status": "当前缺少",
+    "status": "本轮新增",
     "reka": false,
     "decision": "未决定",
-    "note": "",
+    "note": "面向作品资料站新增的通用能力，使用真实 Moe 示例与 Hina 对照。",
     "moe": "Spoiler",
-    "hasMoe": false,
+    "hasMoe": true,
     "hasHina": true,
     "category": "媒体"
   },
   {
     "id": "LineClamp",
     "name": "LineClamp",
-    "status": "当前缺少",
+    "status": "本轮新增",
     "reka": false,
     "decision": "未决定",
-    "note": "",
+    "note": "面向作品资料站新增的通用能力，使用真实 Moe 示例与 Hina 对照。",
     "moe": "LineClamp",
-    "hasMoe": false,
+    "hasMoe": true,
     "hasHina": true,
     "category": "交互与展示"
   },
@@ -2433,12 +2427,12 @@
   {
     "id": "Image",
     "name": "Image",
-    "status": "当前缺少",
+    "status": "本轮新增",
     "reka": false,
     "decision": "未决定",
-    "note": "",
+    "note": "面向作品资料站新增的通用能力，使用真实 Moe 示例与 Hina 对照。",
     "moe": "Image",
-    "hasMoe": false,
+    "hasMoe": true,
     "hasHina": true,
     "category": "媒体"
   },
@@ -2458,12 +2452,12 @@
   {
     "id": "Lightbox",
     "name": "Lightbox",
-    "status": "当前缺少",
+    "status": "本轮新增",
     "reka": false,
     "decision": "未决定",
-    "note": "",
+    "note": "面向作品资料站新增的通用能力，使用真实 Moe 示例与 Hina 对照。",
     "moe": "Lightbox",
-    "hasMoe": false,
+    "hasMoe": true,
     "hasHina": true,
     "category": "媒体"
   },
@@ -2518,12 +2512,12 @@
   {
     "id": "Timeline",
     "name": "Timeline",
-    "status": "当前缺少",
+    "status": "本轮新增",
     "reka": false,
     "decision": "未决定",
-    "note": "",
+    "note": "面向作品资料站新增的通用能力，使用真实 Moe 示例与 Hina 对照。",
     "moe": "Timeline",
-    "hasMoe": false,
+    "hasMoe": true,
     "hasHina": true,
     "category": "排版与内容"
   },
@@ -2590,12 +2584,12 @@
   {
     "id": "Carousel",
     "name": "Carousel",
-    "status": "当前缺少",
+    "status": "本轮新增",
     "reka": true,
     "decision": "未决定",
-    "note": "",
+    "note": "面向作品资料站新增的通用能力，使用真实 Moe 示例与 Hina 对照。",
     "moe": "Carousel",
-    "hasMoe": false,
+    "hasMoe": true,
     "hasHina": true,
     "category": "媒体"
   },

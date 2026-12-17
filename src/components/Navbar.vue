@@ -22,7 +22,7 @@ onBeforeUnmount(() => media?.removeEventListener('change', closeOnDesktop))
     <DialogRoot v-model:open="open">
       <DialogTrigger as-child><Button class="moe-navbar-toggle" variant="light" color="default" icon-only :aria-label="menuLabel"><Icon name="menu" /></Button></DialogTrigger>
       <DialogPortal>
-        <DialogOverlay class="moe-dialog-overlay fixed inset-0 z-40 bg-overlay" />
+        <DialogOverlay :style="moeThemeAttributes.style" :data-theme="moeThemeAttributes['data-theme']" class="moe-dialog-overlay fixed inset-0 z-40 bg-overlay" />
         <DialogContent :style="moeThemeAttributes.style" :data-theme="moeThemeAttributes['data-theme']" :data-density="moeThemeAttributes['data-density']" class="moe-drawer moe-drawer-left" aria-describedby="">
           <div class="moe-drawer-heading"><DialogTitle class="font-semibold">{{ label }}</DialogTitle><DialogClose as-child><Button icon-only variant="light" color="default" :aria-label="closeLabel"><Icon name="close" /></Button></DialogClose></div>
           <nav :aria-label="label" class="moe-mobile-nav"><NavItem v-for="item in mobileItems ?? items" :key="item.id" :item="item" :active="active === item.id" @navigate="navigate" /></nav>

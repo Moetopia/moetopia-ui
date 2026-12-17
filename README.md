@@ -11,3 +11,5 @@ Moetopia 生态共享 Vue 组件、品牌变量和通用布局的唯一源码仓
 完整的统一参数、组件契约与导航/动效说明见 [组件参考](docs/component-reference.md)。
 
 金额原语的精度与无效值用例可运行 `pnpm test:currency`。Markdown 编辑器通过搜索、序列化与预览插槽注入应用能力，不自带业务服务；交互用例见对应 Storybook stories 的 play。
+
+动态主题见 [主题接入](docs/theme.md)，新增组件见 [作品信息站组件](docs/catalog-components.md)，验收范围见 [UI 验收](docs/UI-VALIDATION.md)。可直接打开 [实际组件对照](docs/component-picker.html)。

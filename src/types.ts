@@ -11,3 +11,6 @@ export interface MoeTableColumn { key: string; label: string; align?: 'start' | 
 export interface MoeAccordionItem { value: string; title: string; description?: string; disabled?: boolean }
 export interface MoeSchemaField { name: string; type: string; required: boolean; description?: string; constraints?: string[]; children?: MoeSchemaField[] }
 export interface MoeTreeEntry { id: string; label: string; href?: string; description?: string; method?: string; children?: MoeTreeEntry[] }
+
+export interface MoeGalleryItem { src: string; alt: string; caption?: string; width?: number; height?: number }
+export interface MoeTimelineItem { id: string; title: string; description?: string; date?: string; datetime?: string; state?: 'default' | 'current' | 'complete' }
