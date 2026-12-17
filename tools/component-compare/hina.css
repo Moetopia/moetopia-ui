@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+@import 'D:/misaka10843/Downloads/ui-main/packages/shared/src/styles/tokens.css';
+@source 'D:/misaka10843/Downloads/ui-main/packages/shared/src';
+@source 'D:/misaka10843/Downloads/ui-main/packages/vue/src';
+@source 'D:/misaka10843/Downloads/ui-main/docs/vue/app/demos/en';
+body{padding:20px;background:var(--hn-bg-canvas);color:var(--hn-fg-default);font-family:var(--hn-font-sans)}

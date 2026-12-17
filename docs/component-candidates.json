@@ -2,1681 +2,2625 @@
   {
     "id": "ConfigProvider",
     "name": "ConfigProvider",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "右侧为真实 ConfigProvider 包裹的 Button，用于确认上下文正常；Provider 自身没有视觉外观。",
+    "moe": "Provider",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Button",
     "name": "Button",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Button",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "IconButton",
     "name": "IconButton",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeButton iconOnly 已覆盖图标按钮，不需重复新增。",
+    "moe": "Button",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "CloseButton",
     "name": "CloseButton",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeButton iconOnly + close 图标；语义标签由调用方提供。",
+    "moe": "Button",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "CopyButton",
     "name": "CopyButton",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "CopyButton",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "ButtonGroup",
     "name": "ButtonGroup",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "ButtonGroup",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "FloatButton",
     "name": "FloatButton",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "FloatButton",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "ScrollTop",
     "name": "ScrollTop",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "ScrollTop",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "SplitButton",
     "name": "SplitButton",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "SplitButton",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Tag",
     "name": "Tag",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Tag",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Chip",
     "name": "Chip",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Tag",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Avatar",
     "name": "Avatar",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Avatar",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "AvatarGroup",
     "name": "AvatarGroup",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Avatar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "AvatarGroup",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Avatar",
+    "moePreview": "Avatar"
   },
   {
     "id": "Badge",
     "name": "Badge",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Badge",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Indicator",
     "name": "Indicator",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "StatusIndicator",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Callout",
     "name": "Callout",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Alert",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Alert",
     "name": "Alert",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Alert",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Pagination",
     "name": "Pagination",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Pagination",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "PaginationContent",
     "name": "PaginationContent",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Pagination 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Pagination",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Pagination",
+    "moePreview": "Pagination"
   },
   {
     "id": "PaginationInfo",
     "name": "PaginationInfo",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Pagination 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Pagination",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Pagination",
+    "moePreview": "Pagination"
   },
   {
     "id": "PaginationSize",
     "name": "PaginationSize",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Pagination 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Pagination",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Pagination",
+    "moePreview": "Pagination"
   },
   {
     "id": "PaginationJump",
     "name": "PaginationJump",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Pagination 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Pagination",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Pagination",
+    "moePreview": "Pagination"
   },
   {
     "id": "PrevNext",
     "name": "PrevNext",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "PrevNext",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "PrevNextLink",
     "name": "PrevNextLink",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 PrevNext 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "PrevNextLink",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "PrevNext"
   },
   {
     "id": "Table",
     "name": "Table",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Table",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "TableHeader",
     "name": "TableHeader",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Table 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Table",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Table",
+    "moePreview": "Table"
   },
   {
     "id": "TableBody",
     "name": "TableBody",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Table 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Table",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Table",
+    "moePreview": "Table"
   },
   {
     "id": "TableRow",
     "name": "TableRow",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Table 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Table",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Table",
+    "moePreview": "Table"
   },
   {
     "id": "TableHead",
     "name": "TableHead",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Table 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Table",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Table",
+    "moePreview": "Table"
   },
   {
     "id": "TableCell",
     "name": "TableCell",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Table 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Table",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Table",
+    "moePreview": "Table"
   },
   {
     "id": "Tabs",
     "name": "Tabs",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Tabs",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "TabsList",
     "name": "TabsList",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Tabs 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Tabs",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "排版与内容",
+    "previewFamily": "Tabs",
+    "moePreview": "Tabs"
   },
   {
     "id": "TabsTrigger",
     "name": "TabsTrigger",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Tabs 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Tabs",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Tabs",
+    "moePreview": "Tabs"
   },
   {
     "id": "TabsContent",
     "name": "TabsContent",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Tabs 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Tabs",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Tabs",
+    "moePreview": "Tabs"
   },
   {
     "id": "Ripple",
     "name": "Ripple",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Ripple",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Input",
     "name": "Input",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Input",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "Textarea",
     "name": "Textarea",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Textarea",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "NumberInput",
     "name": "NumberInput",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "NumberInput",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "PasswordInput",
     "name": "PasswordInput",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "PasswordInput",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "SearchInput",
     "name": "SearchInput",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "SearchInput",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "InputGroup",
     "name": "InputGroup",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "InputGroup",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "InputGroupAddon",
     "name": "InputGroupAddon",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 InputGroup 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "InputGroupAddon",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "InputGroup"
   },
   {
     "id": "Select",
     "name": "Select",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Select",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "MultiSelect",
     "name": "MultiSelect",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "MultiSelect",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "Combobox",
     "name": "Combobox",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Combobox",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Autocomplete",
     "name": "Autocomplete",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Autocomplete",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "CommandPalette",
     "name": "CommandPalette",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "SearchPalette",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "CommandPaletteInput",
     "name": "CommandPaletteInput",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 CommandPalette 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "SearchPalette",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "CommandPalette",
+    "moePreview": "CommandPalette"
   },
   {
     "id": "Listbox",
     "name": "Listbox",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Listbox",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "Tree",
     "name": "Tree",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeNavigationTree 用于链接导航，不具备通用树选择行为。",
+    "moe": "NavigationTree",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "TreeSelect",
     "name": "TreeSelect",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "导航树不是树选择器，仅展示相近结构。",
+    "moe": "NavigationTree",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "Checkbox",
     "name": "Checkbox",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Checkbox",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "CheckboxGroup",
     "name": "CheckboxGroup",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "CheckboxGroup",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "RadioGroup",
     "name": "RadioGroup",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "RadioGroup",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "Switch",
     "name": "Switch",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Switch",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "Slider",
     "name": "Slider",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Slider",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "RangeSlider",
     "name": "RangeSlider",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeSlider 使用数组值，可覆盖范围滑块。",
+    "moe": "Slider",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "Toggle",
     "name": "Toggle",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Toggle",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Toolbar",
     "name": "Toolbar",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Toolbar",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "NavigationMenu",
     "name": "NavigationMenu",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "NavigationMenu",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "NavigationMenuItem",
     "name": "NavigationMenuItem",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 NavigationMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "NavigationMenuItem",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "NavigationMenu"
   },
   {
     "id": "NavigationMenuTrigger",
     "name": "NavigationMenuTrigger",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 NavigationMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "NavigationMenuTrigger",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "NavigationMenu"
   },
   {
     "id": "NavigationMenuLink",
     "name": "NavigationMenuLink",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 NavigationMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "NavigationMenuLink",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "NavigationMenu"
   },
   {
     "id": "NavigationMenuContent",
     "name": "NavigationMenuContent",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 NavigationMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "NavigationMenuContent",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "NavigationMenu"
   },
   {
     "id": "ToolbarButton",
     "name": "ToolbarButton",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Toolbar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ToolbarButton",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Toolbar"
   },
   {
     "id": "ToolbarLink",
     "name": "ToolbarLink",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Toolbar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ToolbarLink",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Toolbar"
   },
   {
     "id": "ToolbarToggleGroup",
     "name": "ToolbarToggleGroup",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Toolbar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ToolbarToggleGroup",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Toolbar"
   },
   {
     "id": "ToolbarToggleItem",
     "name": "ToolbarToggleItem",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Toolbar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ToolbarToggleItem",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Toolbar"
   },
   {
     "id": "ToolbarSeparator",
     "name": "ToolbarSeparator",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Toolbar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ToolbarSeparator",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Toolbar"
   },
   {
     "id": "TagsInput",
     "name": "TagsInput",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "TagsInput",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "MultiCombobox",
     "name": "MultiCombobox",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "MultiCombobox",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Calendar",
     "name": "Calendar",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Calendar",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "DateField",
     "name": "DateField",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeDateInput 是原生日期输入，不是分段日期编辑。",
+    "moe": "DateInput",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "DatePicker",
     "name": "DatePicker",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeDateInput 使用浏览器日期面板，Hina 为自绘选择器。",
+    "moe": "DateInput",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "DateRangeField",
     "name": "DateRangeField",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "DateRangeField",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "DateRangePicker",
     "name": "DateRangePicker",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "DateRangePicker",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "DateTimePicker",
     "name": "DateTimePicker",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "DateTimePicker",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "RangeCalendar",
     "name": "RangeCalendar",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "RangeCalendar",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "Rating",
     "name": "Rating",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "StarRating",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "FileUpload",
     "name": "FileUpload",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "FileUpload",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "AlertDialog",
     "name": "AlertDialog",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "AlertDialog",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Popconfirm",
     "name": "Popconfirm",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Popconfirm",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Tour",
     "name": "Tour",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Tour",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "HoverCard",
     "name": "HoverCard",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "HoverCard",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "ContextMenu",
     "name": "ContextMenu",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "ContextMenu",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "ContextMenuItem",
     "name": "ContextMenuItem",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 ContextMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ContextMenuItem",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "ContextMenu"
   },
   {
     "id": "ContextMenuCheckboxItem",
     "name": "ContextMenuCheckboxItem",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 ContextMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ContextMenuCheckboxItem",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "ContextMenu"
   },
   {
     "id": "ContextMenuGroup",
     "name": "ContextMenuGroup",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 ContextMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ContextMenuGroup",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "ContextMenu"
   },
   {
     "id": "ContextMenuSub",
     "name": "ContextMenuSub",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 ContextMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ContextMenuSub",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "ContextMenu"
   },
   {
     "id": "ContextMenuLabel",
     "name": "ContextMenuLabel",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 ContextMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ContextMenuLabel",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "ContextMenu"
   },
   {
     "id": "ContextMenuSeparator",
     "name": "ContextMenuSeparator",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 ContextMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ContextMenuSeparator",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "ContextMenu"
   },
   {
     "id": "ContextMenuRadioGroup",
     "name": "ContextMenuRadioGroup",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 ContextMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ContextMenuRadioGroup",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "ContextMenu"
   },
   {
     "id": "ContextMenuRadioItem",
     "name": "ContextMenuRadioItem",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 ContextMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ContextMenuRadioItem",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "ContextMenu"
   },
   {
     "id": "Sheet",
     "name": "Sheet",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Sheet",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "LoadingOverlay",
     "name": "LoadingOverlay",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "LoadingOverlay",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Panel",
     "name": "Panel",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Panel",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Progress",
     "name": "Progress",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Progress",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "RingProgress",
     "name": "RingProgress",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "RingProgress",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "MeterGroup",
     "name": "MeterGroup",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "MeterGroup",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Empty",
     "name": "Empty",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "EmptyState",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Result",
     "name": "Result",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "StatusPage",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Statistic",
     "name": "Statistic",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "StatGrid 是组合统计面板，非单个 Statistic。",
+    "moe": "StatGrid",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Banner",
     "name": "Banner",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Banner",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Menubar",
     "name": "Menubar",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Menubar",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "MenubarMenu",
     "name": "MenubarMenu",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Menubar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "MenubarMenu",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Menubar"
   },
   {
     "id": "MenubarItem",
     "name": "MenubarItem",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Menubar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "MenubarItem",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Menubar"
   },
   {
     "id": "MenubarCheckboxItem",
     "name": "MenubarCheckboxItem",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Menubar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "MenubarCheckboxItem",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "Menubar"
   },
   {
     "id": "MenubarGroup",
     "name": "MenubarGroup",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Menubar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "MenubarGroup",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Menubar"
   },
   {
     "id": "MenubarSub",
     "name": "MenubarSub",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Menubar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "MenubarSub",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Menubar"
   },
   {
     "id": "MenubarLabel",
     "name": "MenubarLabel",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Menubar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "MenubarLabel",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Menubar"
   },
   {
     "id": "MenubarSeparator",
     "name": "MenubarSeparator",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Menubar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "MenubarSeparator",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Menubar"
   },
   {
     "id": "MenubarRadioGroup",
     "name": "MenubarRadioGroup",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Menubar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "MenubarRadioGroup",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "Menubar"
   },
   {
     "id": "MenubarRadioItem",
     "name": "MenubarRadioItem",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Menubar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "MenubarRadioItem",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "Menubar"
   },
   {
     "id": "Form",
     "name": "Form",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Form",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "FormField",
     "name": "FormField",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeInput 已有标签/错误/说明，但缺少通用表单上下文。",
+    "moe": "Input",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "FormLayout",
     "name": "FormLayout",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "FormLayout",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "TimeField",
     "name": "TimeField",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "TimeField",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "PinInput",
     "name": "PinInput",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "PinInput",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "SegmentedControl",
     "name": "SegmentedControl",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeRadioGroup segmented/pills 已有单选分段能力。",
+    "moe": "RadioGroup",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Card",
     "name": "Card",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Card",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "CardLink",
     "name": "CardLink",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "ResourceCard 有资源链接场景，非通用可链接卡片。 这是 Card 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ResourceCard",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Card",
+    "moePreview": "Card"
   },
   {
     "id": "VisuallyHidden",
     "name": "VisuallyHidden",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "VisuallyHidden",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Text",
     "name": "Text",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Text",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "Heading",
     "name": "Heading",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Heading",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "Prose",
     "name": "Prose",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Prose",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "Link",
     "name": "Link",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Link",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Code",
     "name": "Code",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Code",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "Kbd",
     "name": "Kbd",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Kbd",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Blockquote",
     "name": "Blockquote",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Blockquote",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "Mark",
     "name": "Mark",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Mark",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "CodeBlock",
     "name": "CodeBlock",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "CodeBlock",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "List",
     "name": "List",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "List",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "ListItem",
     "name": "ListItem",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 List 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ListItem",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容",
+    "previewFamily": "List"
   },
   {
     "id": "DescriptionList",
     "name": "DescriptionList",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "DescriptionList",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "DescriptionTerm",
     "name": "DescriptionTerm",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "右侧显示 DescriptionList 中的真实 term 子组件。",
+    "moe": "DescriptionTerm",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "DescriptionDetails",
     "name": "DescriptionDetails",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "右侧显示 DescriptionList 中的真实 details 子组件。",
+    "moe": "DescriptionDetails",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Time",
     "name": "Time",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Time",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "NumberFormat",
     "name": "NumberFormat",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Currency",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择"
   },
   {
     "id": "Stack",
     "name": "Stack",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Stack",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Inline",
     "name": "Inline",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Inline",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Flex",
     "name": "Flex",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Flex",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Grid",
     "name": "Grid",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Grid",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "SimpleGrid",
     "name": "SimpleGrid",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "SimpleGrid",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Container",
     "name": "Container",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Container",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Center",
     "name": "Center",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Center",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Space",
     "name": "Space",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Space",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "AspectRatio",
     "name": "AspectRatio",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "AspectRatio",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Divider",
     "name": "Divider",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Divider",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Splitter",
     "name": "Splitter",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Splitter",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "SplitterPanel",
     "name": "SplitterPanel",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Splitter 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "SplitterPanel",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Splitter"
   },
   {
     "id": "SplitterHandle",
     "name": "SplitterHandle",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Splitter 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "SplitterHandle",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Splitter"
   },
   {
     "id": "Collapsible",
     "name": "Collapsible",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Collapsible",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "CollapsibleTrigger",
     "name": "CollapsibleTrigger",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Collapsible 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "CollapsibleTrigger",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Collapsible"
   },
   {
     "id": "DisclosureIcon",
     "name": "DisclosureIcon",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "DisclosureIcon",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "CollapsibleContent",
     "name": "CollapsibleContent",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Collapsible 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "CollapsibleContent",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Collapsible"
   },
   {
     "id": "Accordion",
     "name": "Accordion",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Accordion",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "AccordionItem",
     "name": "AccordionItem",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Accordion 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Accordion",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Accordion",
+    "moePreview": "Accordion"
   },
   {
     "id": "AccordionTrigger",
     "name": "AccordionTrigger",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Accordion 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Accordion",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Accordion",
+    "moePreview": "Accordion"
   },
   {
     "id": "AccordionContent",
     "name": "AccordionContent",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Accordion 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Accordion",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Accordion",
+    "moePreview": "Accordion"
   },
   {
     "id": "NavLink",
     "name": "NavLink",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "NavItem",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Sidebar",
     "name": "Sidebar",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Sidebar",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "SidebarLabel",
     "name": "SidebarLabel",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Sidebar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Sidebar",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Sidebar",
+    "moePreview": "Sidebar"
   },
   {
     "id": "SidebarGroup",
     "name": "SidebarGroup",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Sidebar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Sidebar",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Sidebar",
+    "moePreview": "Sidebar"
   },
   {
     "id": "AppShell",
     "name": "AppShell",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "已有 WorkspaceLayout，需按侧栏、响应式与插槽能力比较。",
+    "moe": "WorkspaceLayout",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Page",
     "name": "Page",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "PageFrame",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "PageHeader",
     "name": "PageHeader",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Page 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "PageHeading",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "布局",
+    "previewFamily": "Page",
+    "moePreview": "Page"
   },
   {
     "id": "PageBody",
     "name": "PageBody",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Page 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "PageFrame",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "布局",
+    "previewFamily": "Page",
+    "moePreview": "Page"
   },
   {
     "id": "PageAside",
     "name": "PageAside",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Page 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "PageFrame",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "布局",
+    "previewFamily": "Page",
+    "moePreview": "Page"
   },
   {
     "id": "Section",
     "name": "Section",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Section",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Highlight",
     "name": "Highlight",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Highlight",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Anchor",
     "name": "Anchor",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Anchor",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Breadcrumb",
     "name": "Breadcrumb",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Breadcrumbs",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "BreadcrumbItem",
     "name": "BreadcrumbItem",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Breadcrumb 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Breadcrumbs",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Breadcrumb",
+    "moePreview": "Breadcrumb"
   },
   {
     "id": "BreadcrumbSeparator",
     "name": "BreadcrumbSeparator",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Breadcrumb 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Breadcrumbs",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Breadcrumb",
+    "moePreview": "Breadcrumb"
   },
   {
     "id": "TooltipProvider",
     "name": "TooltipProvider",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Tooltip 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Tooltip",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Tooltip",
+    "moePreview": "Tooltip"
   },
   {
     "id": "Tooltip",
     "name": "Tooltip",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Tooltip",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Popover",
     "name": "Popover",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Popover",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "DropdownMenu",
     "name": "DropdownMenu",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Dropdown",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "DropdownMenuItem",
     "name": "DropdownMenuItem",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 DropdownMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Dropdown",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "DropdownMenu",
+    "moePreview": "DropdownMenu"
   },
   {
     "id": "DropdownMenuCheckboxItem",
     "name": "DropdownMenuCheckboxItem",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 DropdownMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Dropdown",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "DropdownMenu",
+    "moePreview": "DropdownMenu"
   },
   {
     "id": "DropdownMenuGroup",
     "name": "DropdownMenuGroup",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 DropdownMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Dropdown",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "DropdownMenu",
+    "moePreview": "DropdownMenu"
   },
   {
     "id": "DropdownMenuSub",
     "name": "DropdownMenuSub",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 DropdownMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Dropdown",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "DropdownMenu",
+    "moePreview": "DropdownMenu"
   },
   {
     "id": "DropdownMenuLabel",
     "name": "DropdownMenuLabel",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 DropdownMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Dropdown",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "DropdownMenu",
+    "moePreview": "DropdownMenu"
   },
   {
     "id": "DropdownMenuSeparator",
     "name": "DropdownMenuSeparator",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 DropdownMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Dropdown",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "DropdownMenu",
+    "moePreview": "DropdownMenu"
   },
   {
     "id": "DropdownMenuRadioGroup",
     "name": "DropdownMenuRadioGroup",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 DropdownMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Dropdown",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "DropdownMenu",
+    "moePreview": "DropdownMenu"
   },
   {
     "id": "DropdownMenuRadioItem",
     "name": "DropdownMenuRadioItem",
-    "status": "待评估",
+    "status": "组合能力/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 DropdownMenu 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Dropdown",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "表单与选择",
+    "previewFamily": "DropdownMenu",
+    "moePreview": "DropdownMenu"
   },
   {
     "id": "Dialog",
     "name": "Dialog",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Dialog",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Drawer",
     "name": "Drawer",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Drawer",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "OverlayBranch",
     "name": "OverlayBranch",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "OverlayBranch",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "SidebarTrigger",
     "name": "SidebarTrigger",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Sidebar 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "Sidebar",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示",
+    "previewFamily": "Sidebar",
+    "moePreview": "Sidebar"
   },
   {
     "id": "Toaster",
     "name": "Toaster",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "右侧点击按钮触发真实 toast。",
+    "moe": "ToastProvider",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Spoiler",
     "name": "Spoiler",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Spoiler",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "媒体"
   },
   {
     "id": "LineClamp",
     "name": "LineClamp",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "LineClamp",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Skeleton",
     "name": "Skeleton",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Skeleton",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Image",
     "name": "Image",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Image",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "媒体"
   },
   {
     "id": "ImageGroup",
     "name": "ImageGroup",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "这是 Image 组合中的子组件，右侧展示所属组件族的真实示例，不作为独立新增组件计数。",
+    "moe": "ImageGroup",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "媒体",
+    "previewFamily": "Image"
   },
   {
     "id": "Lightbox",
     "name": "Lightbox",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Lightbox",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "媒体"
   },
   {
     "id": "Spinner",
     "name": "Spinner",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Spinner",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "ScrollArea",
     "name": "ScrollArea",
-    "status": "已有同名组件，需核对能力",
+    "status": "已有对应组件",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "ScrollArea",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "DataTable",
     "name": "DataTable",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeTable 已有列插槽和排序事件，缺少高级筛选、编辑与虚拟化。",
+    "moe": "Table",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "DataList",
     "name": "DataList",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "DataList",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "Timeline",
     "name": "Timeline",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Timeline",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "VirtualList",
     "name": "VirtualList",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "VirtualList",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "Stepper",
     "name": "Stepper",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "MoeSteps 仅展示进度，Hina Stepper 支持交互流程。",
+    "moe": "Steps",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Editable",
     "name": "Editable",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Editable",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "Affix",
     "name": "Affix",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Affix",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "交互与展示"
   },
   {
     "id": "QRCode",
     "name": "QRCode",
-    "status": "待评估",
+    "status": "类似/部分覆盖",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "右侧为真实二维码及可编辑内容。",
+    "moe": "QrCode",
+    "hasMoe": true,
+    "hasHina": true,
+    "category": "排版与内容"
   },
   {
     "id": "Carousel",
     "name": "Carousel",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": true,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Carousel",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "媒体"
   },
   {
     "id": "MonthGrid",
     "name": "MonthGrid",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "MonthGrid",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "布局"
   },
   {
     "id": "Masonry",
     "name": "Masonry",
-    "status": "待评估",
+    "status": "当前缺少",
     "reka": false,
     "decision": "未决定",
-    "note": ""
+    "note": "",
+    "moe": "Masonry",
+    "hasMoe": false,
+    "hasHina": true,
+    "category": "媒体"
   }
 ]
