@@ -192,8 +192,8 @@ try {
     assert.equal(await page.locator('.moe-data-table tbody tr').first().locator('td').last().innerText(), '2020')
     await page.getByRole('button', { name: '发行年份' }).click()
     assert.equal(await page.locator('.moe-data-table tbody tr').first().locator('td').last().innerText(), '2026')
-    await page.getByRole('checkbox', { name: '选择当前页全部行' }).check()
-    assert.equal(await page.locator('.moe-data-table tbody input:checked').count(), 5)
+    await page.getByRole('checkbox', { name: '选择当前页全部行' }).click()
+    assert.equal(await page.locator('.moe-data-table tbody [role="checkbox"][aria-checked="true"]').count(), 5)
   })
   await check('file selection limits', async () => {
     await demo('FileUpload')

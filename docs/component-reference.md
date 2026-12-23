@@ -63,7 +63,7 @@
 | MoeCombobox | 字符串 v-model；options；本地搜索过滤、键盘选择、空结果、禁用与错误；不内置远程请求或创建任意值 |
 | MoeNumberInput | number/undefined v-model；Reka NumberField；min/max/step、键盘与增减按钮；默认关闭滚轮改值 |
 | MoeFileInput | File[] v-model；原生选择、accept、multiple、禁用、清除；选择文件不等于上传，accept 不替代服务端校验 |
-| MoeDateInput | YYYY-MM-DD 字符串 v-model；原生日期输入；min/max；日期选择面板由浏览器提供，不宣称已实现自绘 DatePicker |
+| MoeDateInput | YYYY-MM-DD 字符串 v-model；内部复用 MoeDatePicker 日历弹层，支持 min/max/placeholder/clearable |
 | MoeAvatarGroup | label/items/max/size；名字缩写兜底；超出人数有可访问名称；不自动加载成员列表 |
 | MoeScrollArea | label/height；垂直与水平滚动条；可聚焦的滚动区域；内容仍使用原生滚动 |
 | MoeUserChip | name/description/src；头像与用户说明组合；默认不交互，动作通过插槽提供 |

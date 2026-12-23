@@ -1,13 +1,19 @@
 <script setup lang="ts">
 import { ref, shallowRef } from 'vue'
 import { CalendarDate } from '@internationalized/date'
-import { MoeHeading, MoeText, MoeGrid, MoePanel, MoeInline, MoeBanner, MoeInput, MoeTagsInput, MoeChip, MoeMultiSelect, MoeTree, MoeDatePicker, MoeDataTable, MoeImageGroup, MoeRingProgress, MoeMeterGroup, MoeStatistic, MoeButton, MoeSplitButton, MoeCallout, MoeNumberFormat, MoePosterCard, MoeScheduleStrip, MoeCheckinCard, type MoeCheckinDay } from '../index'
+import { MoeHeading, MoeText, MoeGrid, MoePanel, MoeInline, MoeBanner, MoeInput, MoeTagsInput, MoeChip, MoeMultiSelect, MoeTree, MoeDatePicker, MoeDateRangePicker, MoeDataTable, MoeImageGroup, MoeRingProgress, MoeMeterGroup, MoeStatistic, MoeButton, MoeSplitButton, MoeCallout, MoeNumberFormat, MoePosterCard, MoeScheduleStrip, MoeCheckinCard, type MoeCheckinDay } from '../index'
+import type { DateRange } from 'reka-ui'
 import { galleryItems, posterItems } from './catalog'
 
 const tags = ref(['角色扮演', '奇幻'])
 const selected = ref<string[]>(['books'])
 const featured = ref(true)
 const date = shallowRef(new CalendarDate(2026, 12, 23))
+const range = shallowRef<DateRange>({ start: new CalendarDate(2026, 12, 17), end: new CalendarDate(2026, 12, 23) })
+const rangePresets = [
+  { label: '近 7 天', value: { start: new CalendarDate(2026, 12, 17), end: new CalendarDate(2026, 12, 23) } },
+  { label: '本月', value: { start: new CalendarDate(2026, 12, 1), end: new CalendarDate(2026, 12, 31) } },
+]
 const node = ref()
 const activeDay = ref('wed')
 const signed = ref(false)
@@ -95,6 +101,7 @@ function signToday() {
       <MoePanel>
         <MoeHeading :level="2" size="lg">探索与筛选</MoeHeading>
         <MoeMultiSelect v-model="selected" label="内容类型" :options="options" />
+        <MoeDateRangePicker v-model="range" label="发售时间范围" clearable :presets="rangePresets" />
         <MoeTree v-model="node" label="作品分类" :items="tree" />
         <MoeInline gap="lg"><MoeRingProgress label="资料完整度" :value="72" /><MoeStatistic label="收录作品" :value="12345" /></MoeInline>
         <MoeMeterGroup label="条目构成" :items="[{ id: 'game', label: '游戏', value: 65 }, { id: 'book', label: '书籍', value: 35 }]" />
