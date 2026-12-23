@@ -55,8 +55,10 @@
   .moe-page-button:not(:disabled):active { transform: scale(.95); }
   .moe-page-button:disabled { opacity: .4; cursor: not-allowed; }
   .moe-page-ellipsis { display: inline-grid; place-items: center; min-width: 24px; color: var(--moe-muted); }
-  .moe-page-jump { display: flex; align-items: center; gap: 4px; }
-  .moe-page-jump input { width: 76px; height: 40px; border: 1px solid var(--moe-line); border-radius: var(--moe-radius-control); background: var(--moe-surface); padding: 6px 8px; font-size: 12px; }
+  .moe-page-jump { display: flex; align-items: center; gap: 6px; }
+  .moe-page-jump input { width: 72px; height: var(--moe-height-md); border: 1px solid var(--moe-line-strong); border-radius: var(--moe-radius-control); background: var(--moe-input); color: var(--moe-foreground); padding: 4px 10px; font-size: 13px; font-variant-numeric: tabular-nums; appearance: textfield; -moz-appearance: textfield; transition: border-color var(--moe-motion-fast), box-shadow var(--moe-motion-fast); }
+  .moe-page-jump input::-webkit-inner-spin-button, .moe-page-jump input::-webkit-outer-spin-button { display: none; margin: 0; }
+  .moe-page-jump input:focus-visible { border-color: var(--moe-primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--moe-focus) 14%, transparent); outline: none; }
   .moe-steps { display: flex; flex-wrap: wrap; gap: 24px; }
   .moe-steps > li { display: flex; align-items: flex-start; gap: 10px; flex: 1 1 140px; color: var(--moe-muted); }
   .moe-step-marker { display: inline-grid; place-items: center; width: 30px; height: 30px; flex-shrink: 0; border: 1px solid var(--moe-line); border-radius: 50%; font-size: 12px; transition: background-color var(--moe-motion-normal), color var(--moe-motion-normal); }

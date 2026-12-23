@@ -36,14 +36,47 @@ const theme = createMoeTheme({
 
 ## 3. 属性说明
 
-| 属性 | 可选值 | 说明 |
-| --- | --- | --- |
-| `theme` | `MoeTheme` | 由 `createMoeTheme()` 生成的明暗变量表 |
-| `mode` | `'light' \| 'dark' \| 'system'` | 默认继承父 Provider 或根节点 `data-theme` |
-| `density` | `'comfortable' \| 'compact'` | 同步控制控件高度、菜单行高与面板间距 |
-| `pattern` | `'none' \| 'dots'` | 开启 `20px × 20px` 极细微点阵背景 |
-| `locale` | `string` | 默认 `'zh-CN'`，自动注入 Reka UI 中文辅助技术标签 |
-| `translations` | `Partial<Translations>` | 按键覆盖无障碍提示文案 |
+<table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13.5px', border: '1px solid #272936', borderRadius: '10px', overflow: 'hidden' }}>
+  <thead>
+    <tr style={{ background: '#14151c', textAlign: 'left' }}>
+      <th style={{ padding: '10px 14px', borderBottom: '1px solid #272936', color: '#989dad', fontWeight: 600 }}>属性</th>
+      <th style={{ padding: '10px 14px', borderBottom: '1px solid #272936', color: '#989dad', fontWeight: 600 }}>可选值</th>
+      <th style={{ padding: '10px 14px', borderBottom: '1px solid #272936', color: '#989dad', fontWeight: 600 }}>说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>theme</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>MoeTheme</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}>由 <code>createMoeTheme()</code> 生成的明暗变量表</td>
+    </tr>
+    <tr>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>mode</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>'light' | 'dark' | 'system'</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}>默认继承父 Provider 或根节点 <code>data-theme</code></td>
+    </tr>
+    <tr>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>density</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>'comfortable' | 'compact'</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}>同步控制控件高度、菜单行高与面板间距</td>
+    </tr>
+    <tr>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>pattern</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>'none' | 'dots'</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}>开启 <code>20px × 20px</code> 极细微点阵背景</td>
+    </tr>
+    <tr>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>locale</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}><code>string</code></td>
+      <td style={{ padding: '10px 14px', borderBottom: '1px solid #272936' }}>默认 <code>'zh-CN'</code>，自动注入 Reka UI 中文辅助技术标签</td>
+    </tr>
+    <tr>
+      <td style={{ padding: '10px 14px' }}><code>translations</code></td>
+      <td style={{ padding: '10px 14px' }}><code>Partial&lt;Translations&gt;</code></td>
+      <td style={{ padding: '10px 14px' }}>按键覆盖无障碍提示文案</td>
+    </tr>
+  </tbody>
+</table>
 
 ## 4. SSR 与无闪烁输出
 
