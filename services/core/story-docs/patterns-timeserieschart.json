@@ -1,0 +1,108 @@
+{
+  "components": {
+    "patterns-timeserieschart": {
+      "id": "patterns-timeserieschart",
+      "name": "TimeSeriesChart",
+      "path": "./src/components/TimeSeriesChart.stories.ts",
+      "stories": {
+        "patterns-timeserieschart--default": {
+          "id": "patterns-timeserieschart--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport TimeSeriesChart from './TimeSeriesChart.vue';\n\nconst points = [{ day: '2026-10-16' }, { day: '2026-10-17', value: 2, partial: true }, { day: '2026-10-18', value: 0 }, { day: '2026-10-19', value: 8 }, { day: '2026-10-20', value: 3 }, { day: '2026-10-21', value: 1, partial: true }];\n</script>\n\n<template>\n  <TimeSeriesChart\n    label=\"每日授权 · Daily authorizations\"\n    missingLabel=\"未记录 · Not recorded\"\n    partialLabel=\"部分日期 · Partial day\"\n    :points=\"points\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport TimeSeriesChart from './TimeSeriesChart.vue';\n\nconst points = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "points",
+              "text": "[{ day: '2026-10-16' }, { day: '2026-10-17', value: 2, partial: true }, { day: '2026-10-18', value: 0 }, { day: '2026-10-19', value: 8 }, { day: '2026-10-20', value: 3 }, { day: '2026-10-21', value: 1, partial: true }]"
+            },
+            ";\n</script>\n\n<template>\n  <TimeSeriesChart",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"每日授权 · Daily authorizations\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "missingLabel",
+              "text": "\n    missingLabel=\"未记录 · Not recorded\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "partialLabel",
+              "text": "\n    partialLabel=\"部分日期 · Partial day\"",
+              "space": "\n    "
+            },
+            "\n    :points=\"points\"",
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "missingLabel",
+                "partialLabel",
+                "points"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "patterns-timeserieschart--zero": {
+          "id": "patterns-timeserieschart--zero",
+          "name": "Zero",
+          "snippet": "<script lang=\"ts\" setup>\nimport TimeSeriesChart from './TimeSeriesChart.vue';\n\nconst points = [{ day: '2026-10-20', value: 0 }, { day: '2026-10-21', value: 0, partial: true }];\n</script>\n\n<template>\n  <TimeSeriesChart\n    label=\"每日授权 · Daily authorizations\"\n    missingLabel=\"未记录 · Not recorded\"\n    partialLabel=\"部分日期 · Partial day\"\n    :points=\"points\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport TimeSeriesChart from './TimeSeriesChart.vue';\n\nconst points = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "points",
+              "text": "[{ day: '2026-10-20', value: 0 }, { day: '2026-10-21', value: 0, partial: true }]"
+            },
+            ";\n</script>\n\n<template>\n  <TimeSeriesChart",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"每日授权 · Daily authorizations\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "missingLabel",
+              "text": "\n    missingLabel=\"未记录 · Not recorded\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "partialLabel",
+              "text": "\n    partialLabel=\"部分日期 · Partial day\"",
+              "space": "\n    "
+            },
+            "\n    :points=\"points\"",
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "missingLabel",
+                "partialLabel",
+                "points"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

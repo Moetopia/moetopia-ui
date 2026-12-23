@@ -1,0 +1,249 @@
+{
+  "components": {
+    "documentation-requestpanel": {
+      "id": "documentation-requestpanel",
+      "name": "RequestPanel",
+      "path": "./src/components/RequestPanel.stories.ts",
+      "stories": {
+        "documentation-requestpanel--response": {
+          "id": "documentation-requestpanel--response",
+          "name": "Response",
+          "snippet": "<script lang=\"ts\" setup>\nimport RequestPanel from './RequestPanel.vue';\n</script>\n\n<template>\n  <RequestPanel\n    cancelLabel=\"停止等待\"\n    clearLabel=\"清空\"\n    copiedLabel=\"已复制\"\n    copyLabel=\"复制\"\n    :elapsed=\"12\"\n    elapsedLabel=\"耗时\"\n    errorLabel=\"复制失败\"\n    hint=\"使用测试账号和测试应用。\"\n    response='{\"example\": true}'\n    responseLabel=\"实际响应\"\n    runLabel=\"发送请求\"\n    :status=\"200\"\n    title=\"在线测试\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport RequestPanel from './RequestPanel.vue';\n</script>\n\n<template>\n  <RequestPanel",
+            {
+              "kind": "attr",
+              "arg": "cancelLabel",
+              "text": "\n    cancelLabel=\"停止等待\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearLabel",
+              "text": "\n    clearLabel=\"清空\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "copiedLabel",
+              "text": "\n    copiedLabel=\"已复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "copyLabel",
+              "text": "\n    copyLabel=\"复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "elapsed",
+              "text": "\n    :elapsed=\"12\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "elapsedLabel",
+              "text": "\n    elapsedLabel=\"耗时\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorLabel",
+              "text": "\n    errorLabel=\"复制失败\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"使用测试账号和测试应用。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "response",
+              "text": "\n    response='{\"example\": true}'",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "responseLabel",
+              "text": "\n    responseLabel=\"实际响应\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "runLabel",
+              "text": "\n    runLabel=\"发送请求\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    :status=\"200\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"在线测试\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "hint",
+                "runLabel",
+                "clearLabel",
+                "cancelLabel",
+                "responseLabel",
+                "elapsedLabel",
+                "copyLabel",
+                "copiedLabel",
+                "errorLabel",
+                "status",
+                "elapsed",
+                "response",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ",
+            {
+              "kind": "slots",
+              "slots": [
+                "default"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "RequestPanel",
+              "closing": "/>",
+              "text": "/>"
+            },
+            "\n</template>"
+          ]
+        },
+        "documentation-requestpanel--busy": {
+          "id": "documentation-requestpanel--busy",
+          "name": "Busy",
+          "snippet": "<script lang=\"ts\" setup>\nimport RequestPanel from './RequestPanel.vue';\n</script>\n\n<template>\n  <RequestPanel\n    busy\n    cancelLabel=\"停止等待\"\n    clearLabel=\"清空\"\n    copiedLabel=\"已复制\"\n    copyLabel=\"复制\"\n    :elapsed=\"12\"\n    elapsedLabel=\"耗时\"\n    errorLabel=\"复制失败\"\n    hint=\"使用测试账号和测试应用。\"\n    responseLabel=\"实际响应\"\n    runLabel=\"发送请求\"\n    title=\"在线测试\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport RequestPanel from './RequestPanel.vue';\n</script>\n\n<template>\n  <RequestPanel",
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n    busy",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cancelLabel",
+              "text": "\n    cancelLabel=\"停止等待\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "clearLabel",
+              "text": "\n    clearLabel=\"清空\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "copiedLabel",
+              "text": "\n    copiedLabel=\"已复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "copyLabel",
+              "text": "\n    copyLabel=\"复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "elapsed",
+              "text": "\n    :elapsed=\"12\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "elapsedLabel",
+              "text": "\n    elapsedLabel=\"耗时\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorLabel",
+              "text": "\n    errorLabel=\"复制失败\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"使用测试账号和测试应用。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "responseLabel",
+              "text": "\n    responseLabel=\"实际响应\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "runLabel",
+              "text": "\n    runLabel=\"发送请求\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"在线测试\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "hint",
+                "runLabel",
+                "clearLabel",
+                "cancelLabel",
+                "responseLabel",
+                "elapsedLabel",
+                "copyLabel",
+                "copiedLabel",
+                "errorLabel",
+                "elapsed",
+                "busy",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ",
+            {
+              "kind": "slots",
+              "slots": [
+                "default"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "RequestPanel",
+              "closing": "/>",
+              "text": "/>"
+            },
+            "\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

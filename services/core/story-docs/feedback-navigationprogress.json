@@ -1,0 +1,102 @@
+{
+  "components": {
+    "feedback-navigationprogress": {
+      "id": "feedback-navigationprogress",
+      "name": "NavigationProgress",
+      "path": "./src/components/NavigationProgress.stories.ts",
+      "stories": {
+        "feedback-navigationprogress--default": {
+          "id": "feedback-navigationprogress--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport NavigationProgress from './NavigationProgress.vue';\n</script>\n\n<template>\n  <NavigationProgress active label=\"正在加载页面 / Loading page\" :value=\"35\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport NavigationProgress from './NavigationProgress.vue';\n</script>\n\n<template>\n  <NavigationProgress",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"正在加载页面 / Loading page\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"35\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "active",
+                "value",
+                "label"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "feedback-navigationprogress--failed": {
+          "id": "feedback-navigationprogress--failed",
+          "name": "Failed",
+          "snippet": "<script lang=\"ts\" setup>\nimport NavigationProgress from './NavigationProgress.vue';\n</script>\n\n<template>\n  <NavigationProgress active error label=\"正在加载页面 / Loading page\" :value=\"100\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport NavigationProgress from './NavigationProgress.vue';\n</script>\n\n<template>\n  <NavigationProgress",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": " error",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"正在加载页面 / Loading page\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " :value=\"100\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "active",
+                "value",
+                "label",
+                "error"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "feedback-navigationprogress--controlled": {
+          "id": "feedback-navigationprogress--controlled",
+          "name": "Controlled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

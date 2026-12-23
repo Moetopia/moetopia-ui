@@ -1,0 +1,24 @@
+{
+  "components": {
+    "foundation-dynamic-theme": {
+      "id": "foundation-dynamic-theme",
+      "name": "Dynamictheme",
+      "path": "./src/components/Theme.stories.ts",
+      "stories": {
+        "foundation-dynamic-theme--playground": {
+          "id": "foundation-dynamic-theme--playground",
+          "name": "Playground"
+        },
+        "foundation-dynamic-theme--isolation": {
+          "id": "foundation-dynamic-theme--isolation",
+          "name": "Isolation"
+        },
+        "foundation-dynamic-theme--tone-matrix": {
+          "id": "foundation-dynamic-theme--tone-matrix",
+          "name": "Tone Matrix"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

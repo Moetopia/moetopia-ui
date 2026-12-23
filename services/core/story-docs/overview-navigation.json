@@ -1,0 +1,29 @@
+{
+  "components": {
+    "overview-navigation": {
+      "id": "overview-navigation",
+      "name": "NavigationGallery",
+      "path": "./src/stories/Navigation.stories.ts",
+      "stories": {
+        "overview-navigation--default": {
+          "id": "overview-navigation--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport NavigationGallery from './NavigationGallery.vue';\n</script>\n\n<template>\n  <NavigationGallery />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport NavigationGallery from './NavigationGallery.vue';\n</script>\n\n<template>\n  <NavigationGallery",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

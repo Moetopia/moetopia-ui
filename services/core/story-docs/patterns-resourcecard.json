@@ -1,0 +1,80 @@
+{
+  "components": {
+    "patterns-resourcecard": {
+      "id": "patterns-resourcecard",
+      "name": "ResourceCard",
+      "path": "./src/components/ResourceCard.stories.ts",
+      "stories": {
+        "patterns-resourcecard--default": {
+          "id": "patterns-resourcecard--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport ResourceCard from './ResourceCard.vue';\n</script>\n\n<template>\n  <ResourceCard\n    description=\"社区统一登录\"\n    href=\"#detail\"\n    identifier=\"example-client-id\"\n    linkLabel=\"应用详情：Moetopia community\"\n    title=\"Moetopia community\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport ResourceCard from './ResourceCard.vue';\n</script>\n\n<template>\n  <ResourceCard",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"社区统一登录\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#detail\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "identifier",
+              "text": "\n    identifier=\"example-client-id\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "linkLabel",
+              "text": "\n    linkLabel=\"应用详情：Moetopia community\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Moetopia community\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "identifier",
+                "href",
+                "linkLabel",
+                "badges",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ",
+            {
+              "kind": "slots",
+              "slots": [
+                "badges",
+                "default"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "ResourceCard",
+              "closing": "/>",
+              "text": "/>"
+            },
+            "\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

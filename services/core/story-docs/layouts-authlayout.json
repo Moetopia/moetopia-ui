@@ -1,0 +1,31 @@
+{
+  "components": {
+    "layouts-authlayout": {
+      "id": "layouts-authlayout",
+      "name": "AuthLayout",
+      "path": "./src/components/AuthLayout.stories.ts",
+      "stories": {
+        "layouts-authlayout--default": {
+          "id": "layouts-authlayout--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport AuthLayout from './AuthLayout.vue';\nimport Button from './Button.vue';\nimport Input from './Input.vue';\nimport PageHeading from './PageHeading.vue';\n</script>\n\n<template>\n  <AuthLayout><div class=\"grid gap-5\"><PageHeading title=\"欢迎回来\" description=\"登录你的 Moetopia 账号。\" /><Input label=\"邮箱\" placeholder=\"you@example.com\" /><Button>登录</Button></div></AuthLayout>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport AuthLayout from './AuthLayout.vue';\nimport Button from './Button.vue';\nimport Input from './Input.vue';\nimport PageHeading from './PageHeading.vue';\n</script>\n\n<template>\n  <AuthLayout",
+            {
+              "kind": "props",
+              "except": [
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><div class=\"grid gap-5\"><PageHeading title=\"欢迎回来\" description=\"登录你的 Moetopia 账号。\" /><Input label=\"邮箱\" placeholder=\"you@example.com\" /><Button>登录</Button></div></AuthLayout>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

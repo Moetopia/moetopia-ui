@@ -1,0 +1,24 @@
+{
+  "components": {
+    "feedback-table": {
+      "id": "feedback-table",
+      "name": "Table",
+      "path": "./src/components/Table.stories.ts",
+      "stories": {
+        "feedback-table--default": {
+          "id": "feedback-table--default",
+          "name": "Default"
+        },
+        "feedback-table--empty": {
+          "id": "feedback-table--empty",
+          "name": "Empty"
+        },
+        "feedback-table--loading": {
+          "id": "feedback-table--loading",
+          "name": "Loading"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

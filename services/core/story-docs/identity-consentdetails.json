@@ -1,0 +1,45 @@
+{
+  "components": {
+    "identity-consentdetails": {
+      "id": "identity-consentdetails",
+      "name": "ConsentDetails",
+      "path": "./src/components/ConsentDetails.stories.ts",
+      "stories": {
+        "identity-consentdetails--default": {
+          "id": "identity-consentdetails--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport ConsentDetails from './ConsentDetails.vue';\n\nconst items = [{ key: 'name', label: '昵称', field: 'name', value: '示例用户' }, { key: 'email', label: '邮箱地址', field: 'email', value: 'preview@example.com' }];\n</script>\n\n<template>\n  <ConsentDetails :items=\"items\" title=\"将读取以下账号信息\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport ConsentDetails from './ConsentDetails.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ key: 'name', label: '昵称', field: 'name', value: '示例用户' }, { key: 'email', label: '邮箱地址', field: 'email', value: 'preview@example.com' }]"
+            },
+            ";\n</script>\n\n<template>\n  <ConsentDetails :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"将读取以下账号信息\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

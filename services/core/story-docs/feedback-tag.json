@@ -1,0 +1,27 @@
+{
+  "components": {
+    "feedback-tag": {
+      "id": "feedback-tag",
+      "name": "Component",
+      "path": "./src/components/Tag.stories.ts",
+      "stories": {
+        "feedback-tag--default": {
+          "id": "feedback-tag--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "feedback-tag--disabled": {
+          "id": "feedback-tag--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "feedback-tag--plain": {
+          "id": "feedback-tag--plain",
+          "name": "Plain",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

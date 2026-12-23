@@ -1,0 +1,27 @@
+{
+  "components": {
+    "controls-textarea": {
+      "id": "controls-textarea",
+      "name": "Textarea",
+      "path": "./src/components/Textarea.stories.ts",
+      "stories": {
+        "controls-textarea--default": {
+          "id": "controls-textarea--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-textarea--disabled": {
+          "id": "controls-textarea--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-textarea--error": {
+          "id": "controls-textarea--error",
+          "name": "Error",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

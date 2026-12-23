@@ -1,0 +1,46 @@
+{
+  "components": {
+    "patterns-sectionpanel": {
+      "id": "patterns-sectionpanel",
+      "name": "SectionPanel",
+      "path": "./src/components/SectionPanel.stories.ts",
+      "stories": {
+        "patterns-sectionpanel--default": {
+          "id": "patterns-sectionpanel--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport SectionPanel from './SectionPanel.vue';\n</script>\n\n<template>\n  <SectionPanel description=\"管理回调与权限\" title=\"用户登录\"><p class=\"text-sm\">https://example.com/callback</p></SectionPanel>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport SectionPanel from './SectionPanel.vue';\n</script>\n\n<template>\n  <SectionPanel",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"管理回调与权限\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"用户登录\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "actions",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><p class=\"text-sm\">https://example.com/callback</p></SectionPanel>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

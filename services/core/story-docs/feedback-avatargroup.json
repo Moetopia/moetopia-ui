@@ -1,0 +1,146 @@
+{
+  "components": {
+    "feedback-avatargroup": {
+      "id": "feedback-avatargroup",
+      "name": "Component",
+      "path": "./src/components/AvatarGroup.stories.ts",
+      "stories": {
+        "feedback-avatargroup--default": {
+          "id": "feedback-avatargroup--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './AvatarGroup.vue';\n\nconst items = [{\"id\":\"1\",\"name\":\"雨宫 澪\"},{\"id\":\"2\",\"name\":\"白石 凛\"},{\"id\":\"3\",\"name\":\"松永 葵\"},{\"id\":\"4\",\"name\":\"小春\"},{\"id\":\"5\",\"name\":\"Alice\"}];\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component :items=\"items\" label=\"协作成员\" :max=\"3\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './AvatarGroup.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{\"id\":\"1\",\"name\":\"雨宫 澪\"},{\"id\":\"2\",\"name\":\"白石 凛\"},{\"id\":\"3\",\"name\":\"松永 葵\"},{\"id\":\"4\",\"name\":\"小春\"},{\"id\":\"5\",\"name\":\"Alice\"}]"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"协作成员\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": " :max=\"3\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "items",
+                "max"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        },
+        "feedback-avatargroup--small": {
+          "id": "feedback-avatargroup--small",
+          "name": "Small",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './AvatarGroup.vue';\n\nconst items = [{\"id\":\"1\",\"name\":\"雨宫 澪\"},{\"id\":\"2\",\"name\":\"白石 凛\"},{\"id\":\"3\",\"name\":\"松永 葵\"},{\"id\":\"4\",\"name\":\"小春\"},{\"id\":\"5\",\"name\":\"Alice\"}];\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    :items=\"items\"\n    label=\"协作成员\"\n    :max=\"3\"\n    size=\"sm\"\n  /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './AvatarGroup.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{\"id\":\"1\",\"name\":\"雨宫 澪\"},{\"id\":\"2\",\"name\":\"白石 凛\"},{\"id\":\"3\",\"name\":\"松永 葵\"},{\"id\":\"4\",\"name\":\"小春\"},{\"id\":\"5\",\"name\":\"Alice\"}]"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"协作成员\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    :max=\"3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "items",
+                "max",
+                "size"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  /></div>\n</template>"
+          ]
+        },
+        "feedback-avatargroup--large": {
+          "id": "feedback-avatargroup--large",
+          "name": "Large",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './AvatarGroup.vue';\n\nconst items = [{\"id\":\"1\",\"name\":\"雨宫 澪\"},{\"id\":\"2\",\"name\":\"白石 凛\"},{\"id\":\"3\",\"name\":\"松永 葵\"},{\"id\":\"4\",\"name\":\"小春\"},{\"id\":\"5\",\"name\":\"Alice\"}];\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    :items=\"items\"\n    label=\"协作成员\"\n    :max=\"3\"\n    size=\"lg\"\n  /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './AvatarGroup.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{\"id\":\"1\",\"name\":\"雨宫 澪\"},{\"id\":\"2\",\"name\":\"白石 凛\"},{\"id\":\"3\",\"name\":\"松永 葵\"},{\"id\":\"4\",\"name\":\"小春\"},{\"id\":\"5\",\"name\":\"Alice\"}]"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"协作成员\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    :max=\"3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"lg\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "items",
+                "max",
+                "size"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  /></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

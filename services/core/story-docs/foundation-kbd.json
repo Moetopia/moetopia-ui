@@ -1,0 +1,31 @@
+{
+  "components": {
+    "foundation-kbd": {
+      "id": "foundation-kbd",
+      "name": "Component",
+      "path": "./src/components/Kbd.stories.ts",
+      "stories": {
+        "foundation-kbd--default": {
+          "id": "foundation-kbd--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Kbd.vue';\n</script>\n\n<template>\n  <div class=\"flex items-center gap-2\"><Component>Ctrl</Component><Component>K</Component></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Kbd.vue';\n</script>\n\n<template>\n  <div class=\"flex items-center gap-2\"><Component",
+            {
+              "kind": "props",
+              "except": [
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">Ctrl</Component><Component>K</Component></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,181 @@
+{
+  "components": {
+    "media-image": {
+      "id": "media-image",
+      "name": "Image",
+      "path": "./src/components/Image.stories.ts",
+      "stories": {
+        "media-image--default": {
+          "id": "media-image--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Image from './Image.vue';\n</script>\n\n<template>\n  <Image eager />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Image from './Image.vue';\n</script>\n\n<template>\n  <Image",
+            {
+              "kind": "attr",
+              "arg": "eager",
+              "text": " eager",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "eager",
+                "fallback"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "fallback"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Image",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ],
+          "warning": "Incomplete snippet: `...galleryItems[0]!` could not be resolved statically."
+        },
+        "media-image--missing": {
+          "id": "media-image--missing",
+          "name": "Missing",
+          "snippet": "<script lang=\"ts\" setup>\nimport Image from './Image.vue';\n</script>\n\n<template>\n  <Image eager />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Image from './Image.vue';\n</script>\n\n<template>\n  <Image",
+            {
+              "kind": "attr",
+              "arg": "eager",
+              "text": " eager",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "eager",
+                "fallback"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "fallback"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Image",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ],
+          "warning": "Incomplete snippet: `...galleryItems[0]!` could not be resolved statically."
+        },
+        "media-image--failed": {
+          "id": "media-image--failed",
+          "name": "Failed",
+          "snippet": "<script lang=\"ts\" setup>\nimport Image from './Image.vue';\n</script>\n\n<template>\n  <Image eager src=\"data:image/png;base64,invalid\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Image from './Image.vue';\n</script>\n\n<template>\n  <Image",
+            {
+              "kind": "attr",
+              "arg": "eager",
+              "text": " eager",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"data:image/png;base64,invalid\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "eager",
+                "src",
+                "fallback"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "fallback"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Image",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ],
+          "warning": "Incomplete snippet: `...galleryItems[0]!` could not be resolved statically."
+        },
+        "media-image--decorative": {
+          "id": "media-image--decorative",
+          "name": "Decorative",
+          "snippet": "<script lang=\"ts\" setup>\nimport Image from './Image.vue';\n</script>\n\n<template>\n  <Image eager />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Image from './Image.vue';\n</script>\n\n<template>\n  <Image",
+            {
+              "kind": "attr",
+              "arg": "eager",
+              "text": " eager",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "eager",
+                "fallback"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "fallback"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Image",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ],
+          "warning": "Incomplete snippet: `...galleryItems[0]!` could not be resolved statically."
+        },
+        "media-image--recovery": {
+          "id": "media-image--recovery",
+          "name": "Recovery",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "media-image--lifecycle": {
+          "id": "media-image--lifecycle",
+          "name": "Lifecycle",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

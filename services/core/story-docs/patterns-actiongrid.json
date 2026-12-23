@@ -1,0 +1,38 @@
+{
+  "components": {
+    "patterns-actiongrid": {
+      "id": "patterns-actiongrid",
+      "name": "ActionGrid",
+      "path": "./src/components/ActionGrid.stories.ts",
+      "stories": {
+        "patterns-actiongrid--default": {
+          "id": "patterns-actiongrid--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport ActionGrid from './ActionGrid.vue';\n\nconst items = [{ id: 'users', href: '#users', label: '用户管理 · Users', icon: 'user' }, { id: 'applications', href: '#applications', label: '应用审核 · Applications', icon: 'grid' }, { id: 'invitations', href: '#invitations', label: '邀请码 · Invitations', icon: 'plus' }, { id: 'settings', href: '#settings', label: '设置 · Settings', icon: 'settings' }];\n</script>\n\n<template>\n  <ActionGrid :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport ActionGrid from './ActionGrid.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ id: 'users', href: '#users', label: '用户管理 · Users', icon: 'user' }, { id: 'applications', href: '#applications', label: '应用审核 · Applications', icon: 'grid' }, { id: 'invitations', href: '#invitations', label: '邀请码 · Invitations', icon: 'plus' }, { id: 'settings', href: '#settings', label: '设置 · Settings', icon: 'settings' }]"
+            },
+            ";\n</script>\n\n<template>\n  <ActionGrid :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

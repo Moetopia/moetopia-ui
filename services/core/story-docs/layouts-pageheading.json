@@ -1,0 +1,53 @@
+{
+  "components": {
+    "layouts-pageheading": {
+      "id": "layouts-pageheading",
+      "name": "Component",
+      "path": "./src/components/PageHeading.stories.ts",
+      "stories": {
+        "layouts-pageheading--default": {
+          "id": "layouts-pageheading--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './PageHeading.vue';\n</script>\n\n<template>\n  <Component\n    description=\"你的基础资料与账号状态。\"\n    eyebrow=\"MOETOPIA ACCOUNT\"\n    title=\"欢迎回来，雨宫澪\"\n  ><template #actions><Button variant=\"bordered\">查看详情</Button></template></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './PageHeading.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"你的基础资料与账号状态。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"MOETOPIA ACCOUNT\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"欢迎回来，雨宫澪\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "eyebrow",
+                "leading",
+                "actions"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><template #actions><Button variant=\"bordered\">查看详情</Button></template></Component>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

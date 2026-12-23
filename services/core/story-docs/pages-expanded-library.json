@@ -1,0 +1,29 @@
+{
+  "components": {
+    "pages-expanded-library": {
+      "id": "pages-expanded-library",
+      "name": "ExpandedShowcase",
+      "path": "./src/components/Expanded.stories.ts",
+      "stories": {
+        "pages-expanded-library--default": {
+          "id": "pages-expanded-library--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport ExpandedShowcase from '../story-fixtures/ExpandedShowcase.vue';\n</script>\n\n<template>\n  <ExpandedShowcase />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport ExpandedShowcase from '../story-fixtures/ExpandedShowcase.vue';\n</script>\n\n<template>\n  <ExpandedShowcase",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

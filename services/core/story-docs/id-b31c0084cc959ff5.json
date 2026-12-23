@@ -1,0 +1,16 @@
+{
+  "components": {
+    "foundation-尺寸与变体": {
+      "id": "foundation-尺寸与变体",
+      "name": "尺寸与变体",
+      "path": "./src/components/Variants.stories.ts",
+      "stories": {
+        "foundation-尺寸与变体--default": {
+          "id": "foundation-尺寸与变体--default",
+          "name": "Default"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

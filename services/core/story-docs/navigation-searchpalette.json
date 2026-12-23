@@ -1,0 +1,67 @@
+{
+  "components": {
+    "navigation-searchpalette": {
+      "id": "navigation-searchpalette",
+      "name": "SearchPalette",
+      "path": "./src/components/SearchPalette.stories.ts",
+      "stories": {
+        "navigation-searchpalette--default": {
+          "id": "navigation-searchpalette--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport SearchPalette from './SearchPalette.vue';\n\nconst items = [{ value: 'authentication', label: '身份认证', description: 'OAuth / PKCE' }, { value: 'endpoints', label: '协议端点', description: 'Discovery / Token / UserInfo' }];\n</script>\n\n<template>\n  <SearchPalette\n    closeLabel=\"关闭\"\n    emptyLabel=\"没有匹配的页面\"\n    :items=\"items\"\n    placeholder=\"搜索文档…\"\n    title=\"搜索文档\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport SearchPalette from './SearchPalette.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ value: 'authentication', label: '身份认证', description: 'OAuth / PKCE' }, { value: 'endpoints', label: '协议端点', description: 'Discovery / Token / UserInfo' }]"
+            },
+            ";\n</script>\n\n<template>\n  <SearchPalette",
+            {
+              "kind": "attr",
+              "arg": "closeLabel",
+              "text": "\n    closeLabel=\"关闭\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "emptyLabel",
+              "text": "\n    emptyLabel=\"没有匹配的页面\"",
+              "space": "\n    "
+            },
+            "\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"搜索文档…\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"搜索文档\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "placeholder",
+                "closeLabel",
+                "emptyLabel",
+                "items"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

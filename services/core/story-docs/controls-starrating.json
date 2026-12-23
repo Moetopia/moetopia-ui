@@ -1,0 +1,42 @@
+{
+  "components": {
+    "controls-starrating": {
+      "id": "controls-starrating",
+      "name": "StarRating",
+      "path": "./src/components/StarRating.stories.ts",
+      "stories": {
+        "controls-starrating--default": {
+          "id": "controls-starrating--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-starrating--five-stars": {
+          "id": "controls-starrating--five-stars",
+          "name": "Five Stars",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-starrating--disabled": {
+          "id": "controls-starrating--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-starrating--readonly": {
+          "id": "controls-starrating--readonly",
+          "name": "Readonly",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-starrating--invalid-value": {
+          "id": "controls-starrating--invalid-value",
+          "name": "Invalid Value",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-starrating--narrow": {
+          "id": "controls-starrating--narrow",
+          "name": "Narrow",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

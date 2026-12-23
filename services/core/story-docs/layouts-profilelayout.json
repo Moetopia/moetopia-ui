@@ -1,0 +1,20 @@
+{
+  "components": {
+    "layouts-profilelayout": {
+      "id": "layouts-profilelayout",
+      "name": "ProfileLayout",
+      "path": "./src/components/ProfileLayout.stories.ts",
+      "stories": {
+        "layouts-profilelayout--default": {
+          "id": "layouts-profilelayout--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\nimport ProfileLayout from './ProfileLayout.vue';\nimport SettingRow from './SettingRow.vue';\nimport UserChip from './UserChip.vue';\n</script>\n\n<template>\n  <ProfileLayout><template #summary><Card title=\"你的账号\"><UserChip name=\"预览用户\" description=\"preview@example.com\"/></Card></template><Card title=\"资料与安全\"><SettingRow title=\"基本资料\" description=\"你的资料来自当前登录账号。\"/><SettingRow title=\"登录会话\" description=\"查看并结束不再使用的连接。\"/></Card></ProfileLayout>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\nimport ProfileLayout from './ProfileLayout.vue';\nimport SettingRow from './SettingRow.vue';\nimport UserChip from './UserChip.vue';\n</script>\n\n<template>\n  <ProfileLayout><template #summary><Card title=\"你的账号\"><UserChip name=\"预览用户\" description=\"preview@example.com\"/></Card></template><Card title=\"资料与安全\"><SettingRow title=\"基本资料\" description=\"你的资料来自当前登录账号。\"/><SettingRow title=\"登录会话\" description=\"查看并结束不再使用的连接。\"/></Card></ProfileLayout>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

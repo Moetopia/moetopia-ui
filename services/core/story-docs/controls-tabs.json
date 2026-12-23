@@ -1,0 +1,37 @@
+{
+  "components": {
+    "controls-tabs": {
+      "id": "controls-tabs",
+      "name": "Tabs",
+      "path": "./src/components/Tabs.stories.ts",
+      "stories": {
+        "controls-tabs--default": {
+          "id": "controls-tabs--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-tabs--underline": {
+          "id": "controls-tabs--underline",
+          "name": "Underline",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-tabs--full-width": {
+          "id": "controls-tabs--full-width",
+          "name": "Full Width",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-tabs--long-labels": {
+          "id": "controls-tabs--long-labels",
+          "name": "Long Labels",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-tabs--manual-activation": {
+          "id": "controls-tabs--manual-activation",
+          "name": "Manual Activation",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

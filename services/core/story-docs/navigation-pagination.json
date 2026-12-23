@@ -1,0 +1,32 @@
+{
+  "components": {
+    "navigation-pagination": {
+      "id": "navigation-pagination",
+      "name": "Component",
+      "path": "./src/components/Pagination.stories.ts",
+      "stories": {
+        "navigation-pagination--default": {
+          "id": "navigation-pagination--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "navigation-pagination--disabled": {
+          "id": "navigation-pagination--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "navigation-pagination--single-page": {
+          "id": "navigation-pagination--single-page",
+          "name": "Single Page",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "navigation-pagination--empty": {
+          "id": "navigation-pagination--empty",
+          "name": "Empty",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

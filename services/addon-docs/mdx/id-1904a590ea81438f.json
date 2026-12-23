@@ -1,0 +1,18 @@
+{
+  "components": {
+    "overview-设计规范--docs": {
+      "id": "overview-设计规范--docs",
+      "name": "overview-设计规范--docs",
+      "docs": {
+        "overview-设计规范--docs": {
+          "id": "overview-设计规范--docs",
+          "name": "Docs",
+          "path": "./src/overview/DesignSystem.mdx",
+          "title": "Overview/设计规范",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"Overview/设计规范\" />\n\n# 设计规范\n\n完整规范以仓库 `docs/DESIGN-SYSTEM.md` 为准，以下为核心速查。\n\n## 中性哑光表面色阶\n\n<table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13.5px', border: '1px solid #272936', borderRadius: '10px', overflow: 'hidden' }}>\n  <thead>\n    <tr style={{ background: '#14151c', textAlign: 'left' }}>\n      <th style={{ padding: '10px 14px', borderBottom: '1px solid #272936', color: '#989dad', fontWeight: 600 }}>角色变量</th>\n      <th style={{ padding: '10px 14px', borderBottom: '1px solid #272936', color: '#989dad', fontWeight: 600 }}>浅色模式</th>\n      <th style={{ padding: '10px 14px', borderBottom: '1px solid #272936', color: '#989dad', fontWeight: 600 }}>深色模式</th>\n      <th style={{ padding: '10px 14px', borderBottom: '1px solid #272936', color: '#989dad', fontWeight: 600 }}>用途</th>\n    </tr>\n  </thead>\n  <tbody>\n    {[\n      ['--moe-background', '#f6f7f9', '#0c0d12', '页面底布'],\n      ['--moe-surface', '#ffffff', '#14151c', '卡片、面板、顶栏、描边海报卡'],\n      ['--moe-surface-raised', '#f1f2f5', '#1b1d26', '凹槽单元格、悬停行、骨架底色'],\n      ['--moe-inset', '#e6e8ef', '#242734', '深凹槽与轨道'],\n      ['--moe-foreground', '#14161a', '#f3f4f6', '主文字'],\n      ['--moe-muted', '#5b6170', '#989dad', '辅助信息与时间戳'],\n      ['--moe-line', '#e4e6ec', '#272936', '常规发丝边框'],\n      ['--moe-line-strong', '#cfd3de', '#373b4d', '输入框与交互控件边框'],\n    ].map(([token, light, dark, usage], idx, list) => {\n      const borderBottom = idx < list.length - 1 ? '1px solid #272936' : 'none'\n      const swatch = color => ({ display: 'inline-block', width: '12px', height: '12px', borderRadius: '3px', background: color, border: '1px solid rgba(255,255,255,0.22)', verticalAlign: 'middle', marginRight: '8px' })\n      return (\n        <tr key={token}>\n          <td style={{ padding: '10px 14px', borderBottom }}><code>{token}</code></td>\n          <td style={{ padding: '10px 14px', borderBottom, whiteSpace: 'nowrap' }}><span style={swatch(light)} /><code>{light}</code></td>\n          <td style={{ padding: '10px 14px', borderBottom, whiteSpace: 'nowrap' }}><span style={swatch(dark)} /><code>{dark}</code></td>\n          <td style={{ padding: '10px 14px', borderBottom }}>{usage}</td>\n        </tr>\n      )\n    })}\n  </tbody>\n</table>\n\n## 圆角与密度\n\n- 控件圆角 `8px`（`--moe-radius-control`），面板圆角 `14px`（`--moe-radius-panel`），描边海报卡 `12px`，胶囊标签与圆角徽章 `999px`。\n- `comfortable` 控件高度 `32 / 36 / 44px`；`compact` 控件高度 `28 / 30 / 36px`；`pointer: coarse` 触摸环境主要操作最小 `44px`。\n- 日期、评分、计数、分页与价格统一使用 `tabular-nums`。\n\n## 交互与动效约束\n\n- 按钮悬停与按压采用半透明覆盖层 + `scale(0.98)`，不使用整体 `brightness` 滤镜。\n- 折叠箭头（`Select`、`Tree`、`Accordion`）统一使用内联 SVG 矢量图标配合弹簧曲线旋转，禁止使用纯文本 `>` / `v`。\n- `Dialog` 与 `Lightbox` 遮罩统一采用 `backdrop-filter: blur(8px)`。\n- 所有动画、位移与悬停缩放在 `@media (prefers-reduced-motion: reduce)` 下自动关闭。\n",
+          "summary": "# 设计规范 完整规范以仓库 `docs/DESIGN-SYSTEM.md` 为准，以下为核心速查。 ## 中性哑光表面色阶 角色变量 浅色模式 深色模式 用途 ## 圆角与密度 ..."
+        }
+      }
+    }
+  }
+}

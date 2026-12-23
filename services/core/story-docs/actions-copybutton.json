@@ -1,0 +1,58 @@
+{
+  "components": {
+    "actions-copybutton": {
+      "id": "actions-copybutton",
+      "name": "CopyButton",
+      "path": "./src/components/CopyButton.stories.ts",
+      "stories": {
+        "actions-copybutton--default": {
+          "id": "actions-copybutton--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport CopyButton from './CopyButton.vue';\n</script>\n\n<template>\n  <CopyButton\n    copiedLabel=\"已复制\"\n    errorLabel=\"复制失败\"\n    label=\"复制\"\n    value=\"GET /.well-known/openid-configuration\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport CopyButton from './CopyButton.vue';\n</script>\n\n<template>\n  <CopyButton",
+            {
+              "kind": "attr",
+              "arg": "copiedLabel",
+              "text": "\n    copiedLabel=\"已复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorLabel",
+              "text": "\n    errorLabel=\"复制失败\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"GET /.well-known/openid-configuration\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "copiedLabel",
+                "errorLabel"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

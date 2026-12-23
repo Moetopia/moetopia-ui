@@ -1,0 +1,16 @@
+{
+  "components": {
+    "feedback-状态与容器": {
+      "id": "feedback-状态与容器",
+      "name": "状态与容器",
+      "path": "./src/components/Feedback.stories.ts",
+      "stories": {
+        "feedback-状态与容器--default": {
+          "id": "feedback-状态与容器--default",
+          "name": "Default"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

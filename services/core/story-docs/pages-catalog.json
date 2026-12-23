@@ -1,0 +1,16 @@
+{
+  "components": {
+    "pages-catalog": {
+      "id": "pages-catalog",
+      "name": "Catalog",
+      "path": "./src/components/Catalog.stories.ts",
+      "stories": {
+        "pages-catalog--default": {
+          "id": "pages-catalog--default",
+          "name": "Default"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

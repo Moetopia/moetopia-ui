@@ -1,0 +1,165 @@
+{
+  "components": {
+    "feedback-avatar": {
+      "id": "feedback-avatar",
+      "name": "Component",
+      "path": "./src/components/Avatar.stories.ts",
+      "stories": {
+        "feedback-avatar--default": {
+          "id": "feedback-avatar--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component name=\"雨宫 澪\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"雨宫 澪\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "feedback-avatar--small": {
+          "id": "feedback-avatar--small",
+          "name": "Small",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component name=\"雨宫 澪\" size=\"sm\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"雨宫 澪\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "feedback-avatar--large": {
+          "id": "feedback-avatar--large",
+          "name": "Large",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component name=\"雨宫 澪\" size=\"lg\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"雨宫 澪\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "feedback-avatar--square": {
+          "id": "feedback-avatar--square",
+          "name": "Square",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component name=\"雨宫 澪\" shape=\"square\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"雨宫 澪\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"square\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "shape"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "feedback-avatar--broken-image": {
+          "id": "feedback-avatar--broken-image",
+          "name": "Broken Image",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component name=\"雨宫 澪\" src=\"/missing-avatar.png\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Avatar.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"雨宫 澪\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"/missing-avatar.png\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "src"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

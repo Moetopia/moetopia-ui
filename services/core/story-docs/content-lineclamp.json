@@ -1,0 +1,70 @@
+{
+  "components": {
+    "content-lineclamp": {
+      "id": "content-lineclamp",
+      "name": "LineClamp",
+      "path": "./src/components/LineClamp.stories.ts",
+      "stories": {
+        "content-lineclamp--default": {
+          "id": "content-lineclamp--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport LineClamp from './LineClamp.vue';\n</script>\n\n<template>\n  <LineClamp :lines=\"3\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport LineClamp from './LineClamp.vue';\n</script>\n\n<template>\n  <LineClamp",
+            {
+              "kind": "attr",
+              "arg": "lines",
+              "text": " :lines=\"3\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "lines"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `text: synopsis` could not be resolved statically."
+        },
+        "content-lineclamp--short": {
+          "id": "content-lineclamp--short",
+          "name": "Short",
+          "snippet": "<script lang=\"ts\" setup>\nimport LineClamp from './LineClamp.vue';\n</script>\n\n<template>\n  <LineClamp :lines=\"3\" text=\"简短的书籍介绍。\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport LineClamp from './LineClamp.vue';\n</script>\n\n<template>\n  <LineClamp",
+            {
+              "kind": "attr",
+              "arg": "lines",
+              "text": " :lines=\"3\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"简短的书籍介绍。\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "text",
+                "lines"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,143 @@
+{
+  "components": {
+    "controls-fileinput": {
+      "id": "controls-fileinput",
+      "name": "Component",
+      "path": "./src/components/FileInput.stories.ts",
+      "stories": {
+        "controls-fileinput--default": {
+          "id": "controls-fileinput--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    accept=\"image/*\"\n    description=\"只选择文件，不会上传。\"\n    label=\"选择图片\"\n  /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
+            {
+              "kind": "attr",
+              "arg": "accept",
+              "text": "\n    accept=\"image/*\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"只选择文件，不会上传。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"选择图片\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "accept",
+                "description"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  /></div>\n</template>"
+          ]
+        },
+        "controls-fileinput--multiple": {
+          "id": "controls-fileinput--multiple",
+          "name": "Multiple",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    accept=\"image/*\"\n    description=\"只选择文件，不会上传。\"\n    label=\"选择图片\"\n    multiple\n  /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
+            {
+              "kind": "attr",
+              "arg": "accept",
+              "text": "\n    accept=\"image/*\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"只选择文件，不会上传。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"选择图片\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": "\n    multiple",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "accept",
+                "description",
+                "multiple"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  /></div>\n</template>"
+          ]
+        },
+        "controls-fileinput--disabled": {
+          "id": "controls-fileinput--disabled",
+          "name": "Disabled",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    accept=\"image/*\"\n    description=\"只选择文件，不会上传。\"\n    disabled\n    label=\"选择图片\"\n  /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
+            {
+              "kind": "attr",
+              "arg": "accept",
+              "text": "\n    accept=\"image/*\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"只选择文件，不会上传。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"选择图片\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "accept",
+                "description",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  /></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

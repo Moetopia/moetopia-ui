@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";function t(e){let t=e.split(/([A-Z])/g),n=[],r=``,i=1;for(;i<t.length;i+=2)r=r.slice(0,t[i].charCodeAt(0)-65)+t[i+1],n.push(r);return n}function n(){return(n=e((()=>{})))()}export{n,t};

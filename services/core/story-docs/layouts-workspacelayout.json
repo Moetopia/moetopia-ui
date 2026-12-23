@@ -1,0 +1,20 @@
+{
+  "components": {
+    "layouts-workspacelayout": {
+      "id": "layouts-workspacelayout",
+      "name": "WorkspaceLayout",
+      "path": "./src/components/WorkspaceLayout.stories.ts",
+      "stories": {
+        "layouts-workspacelayout--default": {
+          "id": "layouts-workspacelayout--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\nimport PageHeading from './PageHeading.vue';\nimport Sidebar from './Sidebar.vue';\nimport WorkspaceLayout from './WorkspaceLayout.vue';\n</script>\n\n<template>\n  <WorkspaceLayout><template #sidebar><Sidebar label=\"工作区\" :groups=\"[{ label: '账号', items: [{ id: 'profile', label: '个人资料', href: '#profile', icon: 'user' }] }]\" active=\"profile\" /></template><div class=\"grid gap-6\"><PageHeading title=\"个人资料\" description=\"宽屏侧栏，窄屏由顶栏导航提供入口。\" /><Card title=\"基本资料\">工作区内容示例</Card></div></WorkspaceLayout>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\nimport PageHeading from './PageHeading.vue';\nimport Sidebar from './Sidebar.vue';\nimport WorkspaceLayout from './WorkspaceLayout.vue';\n</script>\n\n<template>\n  <WorkspaceLayout><template #sidebar><Sidebar label=\"工作区\" :groups=\"[{ label: '账号', items: [{ id: 'profile', label: '个人资料', href: '#profile', icon: 'user' }] }]\" active=\"profile\" /></template><div class=\"grid gap-6\"><PageHeading title=\"个人资料\" description=\"宽屏侧栏，窄屏由顶栏导航提供入口。\" /><Card title=\"基本资料\">工作区内容示例</Card></div></WorkspaceLayout>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

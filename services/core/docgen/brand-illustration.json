@@ -1,0 +1,463 @@
+{
+  "components": {
+    "brand-illustration": {
+      "id": "brand-illustration",
+      "name": "Component",
+      "path": "./src/components/Illustration.stories.ts",
+      "jsDocTags": {},
+      "vueComponentMeta": {
+        "exportName": "default",
+        "displayName": "Illustration",
+        "type": 1,
+        "props": [
+          {
+            "name": "name",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": true,
+            "type": "\"auth-welcome\" | \"no-applications\" | \"no-results\" | \"service-unavailable\" | \"developer-welcome\" | \"access-restricted\" | \"session-expired\" | \"no-records\" | \"complete\" | \"guide-helper\" | \"face-neutral\" | \"not-found\"",
+            "schema": {
+              "kind": "enum",
+              "type": "\"auth-welcome\" | \"no-applications\" | \"no-results\" | \"service-unavailable\" | \"developer-welcome\" | \"access-restricted\" | \"session-expired\" | \"no-records\" | \"complete\" | \"guide-helper\" | \"face-neutral\" | \"not-found\"",
+              "schema": [
+                "\"auth-welcome\"",
+                "\"no-applications\"",
+                "\"no-results\"",
+                "\"service-unavailable\"",
+                "\"developer-welcome\"",
+                "\"access-restricted\"",
+                "\"session-expired\"",
+                "\"no-records\"",
+                "\"complete\"",
+                "\"guide-helper\"",
+                "\"face-neutral\"",
+                "\"not-found\""
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "size",
+            "global": false,
+            "default": "\"md\"",
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "\"md\" | \"sm\" | \"lg\" | \"hero\" | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "\"md\" | \"sm\" | \"lg\" | \"hero\" | undefined",
+              "schema": [
+                "undefined",
+                "\"md\"",
+                "\"sm\"",
+                "\"lg\"",
+                "\"hero\""
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "alt",
+            "global": false,
+            "default": "\"\"",
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "desktopOnly",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "boolean | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "boolean | undefined",
+              "schema": [
+                "undefined",
+                "false",
+                "true"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "eager",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "boolean | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "boolean | undefined",
+              "schema": [
+                "undefined",
+                "false",
+                "true"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "key",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "PropertyKey | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "PropertyKey | undefined",
+              "schema": [
+                "undefined",
+                "string",
+                "number",
+                "symbol"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "ref",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeRef | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeRef | undefined",
+              "schema": [
+                "undefined",
+                "string",
+                "Ref<any, any>",
+                {
+                  "kind": "event",
+                  "type": "(ref: Element | ComponentPublicInstance<{}, {}, {}, {}, {}, {}, {}, {}, false, ComponentOptionsBase<any, any, any, any, any, any, any, any, any, {}, {}, string, {}, {}, {}, string, ComponentProvideOptions>, ... 4 more ..., any> | null, refs: Record<...>): void"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "ref_for",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "boolean | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "boolean | undefined",
+              "schema": [
+                "undefined",
+                "false",
+                "true"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "ref_key",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:beforeMount",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:mounted",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:beforeUpdate",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>, oldVNode: VNode<RendererNode, RendererElement, { ...; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeUpdateHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:updated",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>, oldVNode: VNode<RendererNode, RendererElement, { ...; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeUpdateHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:beforeUnmount",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:unmounted",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "class",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "unknown",
+            "schema": "unknown",
+            "declarations": []
+          },
+          {
+            "name": "style",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "unknown",
+            "schema": "unknown",
+            "declarations": []
+          }
+        ],
+        "events": [],
+        "slots": [],
+        "exposed": [],
+        "sourceFiles": "src/components/Illustration.vue"
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "name": "enum",
+            "value": [
+              "auth-welcome",
+              "no-applications",
+              "no-results",
+              "service-unavailable",
+              "developer-welcome",
+              "access-restricted",
+              "session-expired",
+              "no-records",
+              "complete",
+              "guide-helper",
+              "face-neutral",
+              "not-found"
+            ],
+            "required": true
+          },
+          "table": {
+            "type": {
+              "summary": "\"auth-welcome\" | \"no-applications\" | \"no-results\" | \"service-unavailable\" | \"developer-welcome\" | \"access-restricted\" | \"session-expired\" | \"no-records\" | \"complete\" | \"guide-helper\" | \"face-neutral\" | \"not-found\""
+            },
+            "category": "props"
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "sm",
+              "lg",
+              "hero"
+            ],
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"sm\" | \"lg\" | \"hero\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            },
+            "category": "props"
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "props"
+          }
+        },
+        "desktopOnly": {
+          "name": "desktopOnly",
+          "description": "",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "category": "props"
+          }
+        },
+        "eager": {
+          "name": "eager",
+          "description": "",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "category": "props"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type IllustrationProps = {\n  name: \"auth-welcome\" | \"no-applications\" | \"no-results\" | \"service-unavailable\" | \"developer-welcome\" | \"access-restricted\" | \"session-expired\" | \"no-records\" | \"complete\" | \"guide-helper\" | \"face-neutral\" | \"not-found\";\n  /** @default \"md\" */\n  size?: \"md\" | \"sm\" | \"lg\" | \"hero\";\n  /** @default \"\" */\n  alt?: string;\n  desktopOnly?: boolean;\n  eager?: boolean;\n}\n```",
+      "renderer": "vue3"
+    }
+  }
+}

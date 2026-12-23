@@ -1,0 +1,133 @@
+{
+  "components": {
+    "controls-pininput": {
+      "id": "controls-pininput",
+      "name": "Component",
+      "path": "./src/components/PinInput.stories.ts",
+      "stories": {
+        "controls-pininput--default": {
+          "id": "controls-pininput--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './PinInput.vue';\n</script>\n\n<template>\n  <Component label=\"验证码\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './PinInput.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"验证码\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "controls-pininput--disabled": {
+          "id": "controls-pininput--disabled",
+          "name": "Disabled",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './PinInput.vue';\n</script>\n\n<template>\n  <Component disabled label=\"验证码\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './PinInput.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"验证码\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "controls-pininput--error": {
+          "id": "controls-pininput--error",
+          "name": "Error",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './PinInput.vue';\n</script>\n\n<template>\n  <Component error=\"验证码已失效。\" label=\"验证码\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './PinInput.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": " error=\"验证码已失效。\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"验证码\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "error"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "controls-pininput--masked": {
+          "id": "controls-pininput--masked",
+          "name": "Masked",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './PinInput.vue';\n</script>\n\n<template>\n  <Component label=\"验证码\" mask />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './PinInput.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"验证码\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "mask",
+              "text": " mask",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "mask"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

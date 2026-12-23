@@ -1,0 +1,121 @@
+{
+  "components": {
+    "feedback-alert": {
+      "id": "feedback-alert",
+      "name": "Alert",
+      "path": "./src/components/Alert.stories.ts",
+      "stories": {
+        "feedback-alert--default": {
+          "id": "feedback-alert--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Alert from './Alert.vue';\n</script>\n\n<template>\n  <Alert color=\"info\" title=\"提示\">保留你的输入，可以稍后重试。</Alert>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Alert from './Alert.vue';\n</script>\n\n<template>\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"提示\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "color",
+                "default",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">保留你的输入，可以稍后重试。</Alert>\n</template>"
+          ]
+        },
+        "feedback-alert--danger": {
+          "id": "feedback-alert--danger",
+          "name": "Danger",
+          "snippet": "<script lang=\"ts\" setup>\nimport Alert from './Alert.vue';\n</script>\n\n<template>\n  <Alert announce color=\"danger\" title=\"操作失败\">保留你的输入，可以稍后重试。</Alert>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Alert from './Alert.vue';\n</script>\n\n<template>\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "announce",
+              "text": " announce",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"danger\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"操作失败\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "color",
+                "announce",
+                "default",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">保留你的输入，可以稍后重试。</Alert>\n</template>"
+          ]
+        },
+        "feedback-alert--success": {
+          "id": "feedback-alert--success",
+          "name": "Success",
+          "snippet": "<script lang=\"ts\" setup>\nimport Alert from './Alert.vue';\n</script>\n\n<template>\n  <Alert color=\"success\" title=\"操作完成\">保留你的输入，可以稍后重试。</Alert>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Alert from './Alert.vue';\n</script>\n\n<template>\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"操作完成\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "color",
+                "default",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">保留你的输入，可以稍后重试。</Alert>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

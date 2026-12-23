@@ -1,0 +1,1159 @@
+{
+  "v": 1,
+  "components": {
+    "controls-accordion": {
+      "id": "controls-accordion",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-accordion.json#/components/controls-accordion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-accordion.json#/components/controls-accordion"
+      }
+    },
+    "navigation-accountmenu": {
+      "id": "navigation-accountmenu",
+      "name": "AccountMenu",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-accountmenu.json#/components/navigation-accountmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-accountmenu.json#/components/navigation-accountmenu"
+      }
+    },
+    "patterns-actiongrid": {
+      "id": "patterns-actiongrid",
+      "name": "ActionGrid",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-actiongrid.json#/components/patterns-actiongrid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-actiongrid.json#/components/patterns-actiongrid"
+      }
+    },
+    "feedback-alert": {
+      "id": "feedback-alert",
+      "name": "Alert",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-alert.json#/components/feedback-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-alert.json#/components/feedback-alert"
+      }
+    },
+    "layouts-authlayout": {
+      "id": "layouts-authlayout",
+      "name": "AuthLayout",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-authlayout.json#/components/layouts-authlayout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-authlayout.json#/components/layouts-authlayout"
+      }
+    },
+    "layouts-authshell": {
+      "id": "layouts-authshell",
+      "name": "AuthShell",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-authshell.json#/components/layouts-authshell"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-authshell.json#/components/layouts-authshell"
+      }
+    },
+    "identity-authorizationhandshake": {
+      "id": "identity-authorizationhandshake",
+      "name": "AuthorizationHandshake",
+      "docgen": {
+        "$ref": "../services/core/docgen/identity-authorizationhandshake.json#/components/identity-authorizationhandshake"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/identity-authorizationhandshake.json#/components/identity-authorizationhandshake"
+      }
+    },
+    "pages-authorization": {
+      "id": "pages-authorization",
+      "name": "AuthShell",
+      "docgen": {
+        "$ref": "../services/core/docgen/pages-authorization.json#/components/pages-authorization"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-authorization.json#/components/pages-authorization"
+      }
+    },
+    "feedback-avatar": {
+      "id": "feedback-avatar",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-avatar.json#/components/feedback-avatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-avatar.json#/components/feedback-avatar"
+      }
+    },
+    "overlays-avatarcrop": {
+      "id": "overlays-avatarcrop",
+      "name": "AvatarCrop",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-avatarcrop.json#/components/overlays-avatarcrop"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-avatarcrop.json#/components/overlays-avatarcrop"
+      }
+    },
+    "feedback-avatargroup": {
+      "id": "feedback-avatargroup",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-avatargroup.json#/components/feedback-avatargroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-avatargroup.json#/components/feedback-avatargroup"
+      }
+    },
+    "feedback-badge": {
+      "id": "feedback-badge",
+      "name": "Badge",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-badge.json#/components/feedback-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-badge.json#/components/feedback-badge"
+      }
+    },
+    "brand-brandmark": {
+      "id": "brand-brandmark",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/brand-brandmark.json#/components/brand-brandmark"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/brand-brandmark.json#/components/brand-brandmark"
+      }
+    },
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-breadcrumbs.json#/components/navigation-breadcrumbs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-breadcrumbs.json#/components/navigation-breadcrumbs"
+      }
+    },
+    "foundation-button": {
+      "id": "foundation-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-button.json#/components/foundation-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-button.json#/components/foundation-button"
+      }
+    },
+    "foundation-buttongroup": {
+      "id": "foundation-buttongroup",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-buttongroup.json#/components/foundation-buttongroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-buttongroup.json#/components/foundation-buttongroup"
+      }
+    },
+    "feedback-card": {
+      "id": "feedback-card",
+      "name": "Card",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-card.json#/components/feedback-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-card.json#/components/feedback-card"
+      }
+    },
+    "media-carousel": {
+      "id": "media-carousel",
+      "name": "Carousel",
+      "docgen": {
+        "$ref": "../services/core/docgen/media-carousel.json#/components/media-carousel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/media-carousel.json#/components/media-carousel"
+      }
+    },
+    "pages-catalog": {
+      "id": "pages-catalog",
+      "name": "Catalog",
+      "docgen": {
+        "$ref": "../services/core/docgen/pages-catalog.json#/components/pages-catalog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-catalog.json#/components/pages-catalog"
+      }
+    },
+    "controls-checkbox": {
+      "id": "controls-checkbox",
+      "name": "Checkbox",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-checkbox.json#/components/controls-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-checkbox.json#/components/controls-checkbox"
+      }
+    },
+    "controls-checkboxgroup": {
+      "id": "controls-checkboxgroup",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-checkboxgroup.json#/components/controls-checkboxgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-checkboxgroup.json#/components/controls-checkboxgroup"
+      }
+    },
+    "content-checkincard": {
+      "id": "content-checkincard",
+      "name": "CheckinCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-checkincard.json#/components/content-checkincard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-checkincard.json#/components/content-checkincard"
+      }
+    },
+    "content-codeblock": {
+      "id": "content-codeblock",
+      "name": "CodeBlock",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-codeblock.json#/components/content-codeblock"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-codeblock.json#/components/content-codeblock"
+      }
+    },
+    "controls-combobox": {
+      "id": "controls-combobox",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-combobox.json#/components/controls-combobox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-combobox.json#/components/controls-combobox"
+      }
+    },
+    "library-complete": {
+      "id": "library-complete",
+      "name": "Complete",
+      "docgen": {
+        "$ref": "../services/core/docgen/library-complete.json#/components/library-complete"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/library-complete.json#/components/library-complete"
+      }
+    },
+    "identity-consentdetails": {
+      "id": "identity-consentdetails",
+      "name": "ConsentDetails",
+      "docgen": {
+        "$ref": "../services/core/docgen/identity-consentdetails.json#/components/identity-consentdetails"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/identity-consentdetails.json#/components/identity-consentdetails"
+      }
+    },
+    "layouts-consolelayout": {
+      "id": "layouts-consolelayout",
+      "name": "ConsoleLayout",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-consolelayout.json#/components/layouts-consolelayout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-consolelayout.json#/components/layouts-consolelayout"
+      }
+    },
+    "actions-copybutton": {
+      "id": "actions-copybutton",
+      "name": "CopyButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-copybutton.json#/components/actions-copybutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-copybutton.json#/components/actions-copybutton"
+      }
+    },
+    "content-currency": {
+      "id": "content-currency",
+      "name": "Currency",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-currency.json#/components/content-currency"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-currency.json#/components/content-currency"
+      }
+    },
+    "feedback-dangerzone": {
+      "id": "feedback-dangerzone",
+      "name": "DangerZone",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-dangerzone.json#/components/feedback-dangerzone"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-dangerzone.json#/components/feedback-dangerzone"
+      }
+    },
+    "controls-dateinput": {
+      "id": "controls-dateinput",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-dateinput.json#/components/controls-dateinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-dateinput.json#/components/controls-dateinput"
+      }
+    },
+    "feedback-descriptionlist": {
+      "id": "feedback-descriptionlist",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-descriptionlist.json#/components/feedback-descriptionlist"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-descriptionlist.json#/components/feedback-descriptionlist"
+      }
+    },
+    "foundation-dialog": {
+      "id": "foundation-dialog",
+      "name": "Dialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-dialog.json#/components/foundation-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-dialog.json#/components/foundation-dialog"
+      }
+    },
+    "foundation-divider": {
+      "id": "foundation-divider",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-divider.json#/components/foundation-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-divider.json#/components/foundation-divider"
+      }
+    },
+    "layouts-docslayout": {
+      "id": "layouts-docslayout",
+      "name": "DocsLayout",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-docslayout.json#/components/layouts-docslayout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-docslayout.json#/components/layouts-docslayout"
+      }
+    },
+    "documentation-documentlayout": {
+      "id": "documentation-documentlayout",
+      "name": "DocumentLayout",
+      "docgen": {
+        "$ref": "../services/core/docgen/documentation-documentlayout.json#/components/documentation-documentlayout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/documentation-documentlayout.json#/components/documentation-documentlayout"
+      }
+    },
+    "overlays-drawer": {
+      "id": "overlays-drawer",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-drawer.json#/components/overlays-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-drawer.json#/components/overlays-drawer"
+      }
+    },
+    "overlays-dropdown": {
+      "id": "overlays-dropdown",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-dropdown.json#/components/overlays-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-dropdown.json#/components/overlays-dropdown"
+      }
+    },
+    "feedback-emptystate": {
+      "id": "feedback-emptystate",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-emptystate.json#/components/feedback-emptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-emptystate.json#/components/feedback-emptystate"
+      }
+    },
+    "documentation-endpointlist": {
+      "id": "documentation-endpointlist",
+      "name": "EndpointList",
+      "docgen": {
+        "$ref": "../services/core/docgen/documentation-endpointlist.json#/components/documentation-endpointlist"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/documentation-endpointlist.json#/components/documentation-endpointlist"
+      }
+    },
+    "pages-expanded-library": {
+      "id": "pages-expanded-library",
+      "name": "ExpandedShowcase",
+      "docgen": {
+        "$ref": "../services/core/docgen/pages-expanded-library.json#/components/pages-expanded-library"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/pages-expanded-library.json#/components/pages-expanded-library"
+      }
+    },
+    "layouts-featuregrid": {
+      "id": "layouts-featuregrid",
+      "name": "FeatureGrid",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-featuregrid.json#/components/layouts-featuregrid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-featuregrid.json#/components/layouts-featuregrid"
+      }
+    },
+    "feedback-状态与容器": {
+      "id": "feedback-状态与容器",
+      "name": "状态与容器",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-d0e858e3428be512.json#/components/feedback-状态与容器"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-d0e858e3428be512.json#/components/feedback-状态与容器"
+      }
+    },
+    "controls-fileinput": {
+      "id": "controls-fileinput",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-fileinput.json#/components/controls-fileinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-fileinput.json#/components/controls-fileinput"
+      }
+    },
+    "documentation-httpmethod": {
+      "id": "documentation-httpmethod",
+      "name": "HttpMethod",
+      "docgen": {
+        "$ref": "../services/core/docgen/documentation-httpmethod.json#/components/documentation-httpmethod"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/documentation-httpmethod.json#/components/documentation-httpmethod"
+      }
+    },
+    "foundation-icon": {
+      "id": "foundation-icon",
+      "name": "Icon",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-icon.json#/components/foundation-icon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-icon.json#/components/foundation-icon"
+      }
+    },
+    "brand-illustration": {
+      "id": "brand-illustration",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/brand-illustration.json#/components/brand-illustration"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/brand-illustration.json#/components/brand-illustration"
+      }
+    },
+    "media-image": {
+      "id": "media-image",
+      "name": "Image",
+      "docgen": {
+        "$ref": "../services/core/docgen/media-image.json#/components/media-image"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/media-image.json#/components/media-image"
+      }
+    },
+    "foundation-input": {
+      "id": "foundation-input",
+      "name": "Input",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-input.json#/components/foundation-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-input.json#/components/foundation-input"
+      }
+    },
+    "foundation-kbd": {
+      "id": "foundation-kbd",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-kbd.json#/components/foundation-kbd"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-kbd.json#/components/foundation-kbd"
+      }
+    },
+    "layouts-landinglayout": {
+      "id": "layouts-landinglayout",
+      "name": "LandingLayout",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-landinglayout.json#/components/layouts-landinglayout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-landinglayout.json#/components/layouts-landinglayout"
+      }
+    },
+    "navigation-languagepicker": {
+      "id": "navigation-languagepicker",
+      "name": "LanguagePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-languagepicker.json#/components/navigation-languagepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-languagepicker.json#/components/navigation-languagepicker"
+      }
+    },
+    "media-lightbox": {
+      "id": "media-lightbox",
+      "name": "Lightbox",
+      "docgen": {
+        "$ref": "../services/core/docgen/media-lightbox.json#/components/media-lightbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/media-lightbox.json#/components/media-lightbox"
+      }
+    },
+    "content-lineclamp": {
+      "id": "content-lineclamp",
+      "name": "LineClamp",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-lineclamp.json#/components/content-lineclamp"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-lineclamp.json#/components/content-lineclamp"
+      }
+    },
+    "foundation-link": {
+      "id": "foundation-link",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-link.json#/components/foundation-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-link.json#/components/foundation-link"
+      }
+    },
+    "content-markdowneditor": {
+      "id": "content-markdowneditor",
+      "name": "MarkdownEditor",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-markdowneditor.json#/components/content-markdowneditor"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-markdowneditor.json#/components/content-markdowneditor"
+      }
+    },
+    "navigation-navitem": {
+      "id": "navigation-navitem",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-navitem.json#/components/navigation-navitem"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-navitem.json#/components/navigation-navitem"
+      }
+    },
+    "navigation-navbar": {
+      "id": "navigation-navbar",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-navbar.json#/components/navigation-navbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-navbar.json#/components/navigation-navbar"
+      }
+    },
+    "feedback-navigationprogress": {
+      "id": "feedback-navigationprogress",
+      "name": "NavigationProgress",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-navigationprogress.json#/components/feedback-navigationprogress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-navigationprogress.json#/components/feedback-navigationprogress"
+      }
+    },
+    "documentation-navigationtree": {
+      "id": "documentation-navigationtree",
+      "name": "NavigationTree",
+      "docgen": {
+        "$ref": "../services/core/docgen/documentation-navigationtree.json#/components/documentation-navigationtree"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/documentation-navigationtree.json#/components/documentation-navigationtree"
+      }
+    },
+    "controls-numberinput": {
+      "id": "controls-numberinput",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-numberinput.json#/components/controls-numberinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-numberinput.json#/components/controls-numberinput"
+      }
+    },
+    "layouts-pageframe": {
+      "id": "layouts-pageframe",
+      "name": "PageFrame",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-pageframe.json#/components/layouts-pageframe"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-pageframe.json#/components/layouts-pageframe"
+      }
+    },
+    "layouts-pageheading": {
+      "id": "layouts-pageheading",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-pageheading.json#/components/layouts-pageheading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-pageheading.json#/components/layouts-pageheading"
+      }
+    },
+    "navigation-pagination": {
+      "id": "navigation-pagination",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-pagination.json#/components/navigation-pagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-pagination.json#/components/navigation-pagination"
+      }
+    },
+    "patterns-passwordfeedback": {
+      "id": "patterns-passwordfeedback",
+      "name": "PasswordFeedback",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-passwordfeedback.json#/components/patterns-passwordfeedback"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-passwordfeedback.json#/components/patterns-passwordfeedback"
+      }
+    },
+    "controls-passwordinput": {
+      "id": "controls-passwordinput",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-passwordinput.json#/components/controls-passwordinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-passwordinput.json#/components/controls-passwordinput"
+      }
+    },
+    "controls-pininput": {
+      "id": "controls-pininput",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-pininput.json#/components/controls-pininput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-pininput.json#/components/controls-pininput"
+      }
+    },
+    "overlays-popover": {
+      "id": "overlays-popover",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-popover.json#/components/overlays-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-popover.json#/components/overlays-popover"
+      }
+    },
+    "content-postercard": {
+      "id": "content-postercard",
+      "name": "PosterCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-postercard.json#/components/content-postercard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-postercard.json#/components/content-postercard"
+      }
+    },
+    "layouts-profilelayout": {
+      "id": "layouts-profilelayout",
+      "name": "ProfileLayout",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-profilelayout.json#/components/layouts-profilelayout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-profilelayout.json#/components/layouts-profilelayout"
+      }
+    },
+    "layouts-profilesummary": {
+      "id": "layouts-profilesummary",
+      "name": "ProfileSummary",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-profilesummary.json#/components/layouts-profilesummary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-profilesummary.json#/components/layouts-profilesummary"
+      }
+    },
+    "feedback-progress": {
+      "id": "feedback-progress",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-progress.json#/components/feedback-progress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-progress.json#/components/feedback-progress"
+      }
+    },
+    "foundation-provider": {
+      "id": "foundation-provider",
+      "name": "Provider",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-provider.json#/components/foundation-provider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-provider.json#/components/foundation-provider"
+      }
+    },
+    "patterns-qrcode": {
+      "id": "patterns-qrcode",
+      "name": "QrCode",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-qrcode.json#/components/patterns-qrcode"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-qrcode.json#/components/patterns-qrcode"
+      }
+    },
+    "controls-radiogroup": {
+      "id": "controls-radiogroup",
+      "name": "RadioGroup",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-radiogroup.json#/components/controls-radiogroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-radiogroup.json#/components/controls-radiogroup"
+      }
+    },
+    "controls-repeatableinput": {
+      "id": "controls-repeatableinput",
+      "name": "RepeatableInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-repeatableinput.json#/components/controls-repeatableinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-repeatableinput.json#/components/controls-repeatableinput"
+      }
+    },
+    "documentation-requestpanel": {
+      "id": "documentation-requestpanel",
+      "name": "RequestPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/documentation-requestpanel.json#/components/documentation-requestpanel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/documentation-requestpanel.json#/components/documentation-requestpanel"
+      }
+    },
+    "patterns-resourcecard": {
+      "id": "patterns-resourcecard",
+      "name": "ResourceCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-resourcecard.json#/components/patterns-resourcecard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-resourcecard.json#/components/patterns-resourcecard"
+      }
+    },
+    "patterns-resourcesummary": {
+      "id": "patterns-resourcesummary",
+      "name": "ResourceSummary",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-resourcesummary.json#/components/patterns-resourcesummary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-resourcesummary.json#/components/patterns-resourcesummary"
+      }
+    },
+    "content-schedulestrip": {
+      "id": "content-schedulestrip",
+      "name": "ScheduleStrip",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-schedulestrip.json#/components/content-schedulestrip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-schedulestrip.json#/components/content-schedulestrip"
+      }
+    },
+    "documentation-schemafields": {
+      "id": "documentation-schemafields",
+      "name": "SchemaFields",
+      "docgen": {
+        "$ref": "../services/core/docgen/documentation-schemafields.json#/components/documentation-schemafields"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/documentation-schemafields.json#/components/documentation-schemafields"
+      }
+    },
+    "foundation-scrollarea": {
+      "id": "foundation-scrollarea",
+      "name": "ScrollArea",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-scrollarea.json#/components/foundation-scrollarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-scrollarea.json#/components/foundation-scrollarea"
+      }
+    },
+    "navigation-searchpalette": {
+      "id": "navigation-searchpalette",
+      "name": "SearchPalette",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-searchpalette.json#/components/navigation-searchpalette"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-searchpalette.json#/components/navigation-searchpalette"
+      }
+    },
+    "patterns-secretdisplay": {
+      "id": "patterns-secretdisplay",
+      "name": "SecretDisplay",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-secretdisplay.json#/components/patterns-secretdisplay"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-secretdisplay.json#/components/patterns-secretdisplay"
+      }
+    },
+    "patterns-sectionpanel": {
+      "id": "patterns-sectionpanel",
+      "name": "SectionPanel",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-sectionpanel.json#/components/patterns-sectionpanel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-sectionpanel.json#/components/patterns-sectionpanel"
+      }
+    },
+    "controls-select": {
+      "id": "controls-select",
+      "name": "Select",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-select.json#/components/controls-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-select.json#/components/controls-select"
+      }
+    },
+    "layouts-settingrow": {
+      "id": "layouts-settingrow",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-settingrow.json#/components/layouts-settingrow"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-settingrow.json#/components/layouts-settingrow"
+      }
+    },
+    "navigation-sidebar": {
+      "id": "navigation-sidebar",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-sidebar.json#/components/navigation-sidebar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-sidebar.json#/components/navigation-sidebar"
+      }
+    },
+    "feedback-skeleton": {
+      "id": "feedback-skeleton",
+      "name": "Skeleton",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-skeleton.json#/components/feedback-skeleton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-skeleton.json#/components/feedback-skeleton"
+      }
+    },
+    "controls-slider": {
+      "id": "controls-slider",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-slider.json#/components/controls-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-slider.json#/components/controls-slider"
+      }
+    },
+    "feedback-spinner": {
+      "id": "feedback-spinner",
+      "name": "Spinner",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-spinner.json#/components/feedback-spinner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-spinner.json#/components/feedback-spinner"
+      }
+    },
+    "content-spoiler": {
+      "id": "content-spoiler",
+      "name": "Spoiler",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-spoiler.json#/components/content-spoiler"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-spoiler.json#/components/content-spoiler"
+      }
+    },
+    "controls-starrating": {
+      "id": "controls-starrating",
+      "name": "StarRating",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-starrating.json#/components/controls-starrating"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-starrating.json#/components/controls-starrating"
+      }
+    },
+    "data-statgrid": {
+      "id": "data-statgrid",
+      "name": "StatGrid",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-statgrid.json#/components/data-statgrid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-statgrid.json#/components/data-statgrid"
+      }
+    },
+    "feedback-statusindicator": {
+      "id": "feedback-statusindicator",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-statusindicator.json#/components/feedback-statusindicator"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-statusindicator.json#/components/feedback-statusindicator"
+      }
+    },
+    "feedback-statuspage": {
+      "id": "feedback-statuspage",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-statuspage.json#/components/feedback-statuspage"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-statuspage.json#/components/feedback-statuspage"
+      }
+    },
+    "navigation-steps": {
+      "id": "navigation-steps",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-steps.json#/components/navigation-steps"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-steps.json#/components/navigation-steps"
+      }
+    },
+    "controls-switch": {
+      "id": "controls-switch",
+      "name": "Switch",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-switch.json#/components/controls-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-switch.json#/components/controls-switch"
+      }
+    },
+    "feedback-table": {
+      "id": "feedback-table",
+      "name": "Table",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-table.json#/components/feedback-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-table.json#/components/feedback-table"
+      }
+    },
+    "controls-tabs": {
+      "id": "controls-tabs",
+      "name": "Tabs",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-tabs.json#/components/controls-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-tabs.json#/components/controls-tabs"
+      }
+    },
+    "feedback-tag": {
+      "id": "feedback-tag",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-tag.json#/components/feedback-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-tag.json#/components/feedback-tag"
+      }
+    },
+    "controls-textarea": {
+      "id": "controls-textarea",
+      "name": "Textarea",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-textarea.json#/components/controls-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-textarea.json#/components/controls-textarea"
+      }
+    },
+    "foundation-dynamic-theme": {
+      "id": "foundation-dynamic-theme",
+      "name": "Dynamictheme",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundation-dynamic-theme.json#/components/foundation-dynamic-theme"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundation-dynamic-theme.json#/components/foundation-dynamic-theme"
+      }
+    },
+    "navigation-themepicker": {
+      "id": "navigation-themepicker",
+      "name": "ThemePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-themepicker.json#/components/navigation-themepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-themepicker.json#/components/navigation-themepicker"
+      }
+    },
+    "patterns-timeserieschart": {
+      "id": "patterns-timeserieschart",
+      "name": "TimeSeriesChart",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-timeserieschart.json#/components/patterns-timeserieschart"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-timeserieschart.json#/components/patterns-timeserieschart"
+      }
+    },
+    "content-timeline": {
+      "id": "content-timeline",
+      "name": "Timeline",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-timeline.json#/components/content-timeline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-timeline.json#/components/content-timeline"
+      }
+    },
+    "feedback-toast": {
+      "id": "feedback-toast",
+      "name": "Toast",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-toast.json#/components/feedback-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-toast.json#/components/feedback-toast"
+      }
+    },
+    "overlays-tooltip": {
+      "id": "overlays-tooltip",
+      "name": "Tooltip",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-tooltip.json#/components/overlays-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-tooltip.json#/components/overlays-tooltip"
+      }
+    },
+    "feedback-userchip": {
+      "id": "feedback-userchip",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-userchip.json#/components/feedback-userchip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-userchip.json#/components/feedback-userchip"
+      }
+    },
+    "foundation-尺寸与变体": {
+      "id": "foundation-尺寸与变体",
+      "name": "尺寸与变体",
+      "docgen": {
+        "$ref": "../services/core/docgen/id-b31c0084cc959ff5.json#/components/foundation-尺寸与变体"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/id-b31c0084cc959ff5.json#/components/foundation-尺寸与变体"
+      }
+    },
+    "layouts-workspacelayout": {
+      "id": "layouts-workspacelayout",
+      "name": "WorkspaceLayout",
+      "docgen": {
+        "$ref": "../services/core/docgen/layouts-workspacelayout.json#/components/layouts-workspacelayout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layouts-workspacelayout.json#/components/layouts-workspacelayout"
+      }
+    },
+    "overview-brand": {
+      "id": "overview-brand",
+      "name": "BrandGallery",
+      "docgen": {
+        "$ref": "../services/core/docgen/overview-brand.json#/components/overview-brand"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overview-brand.json#/components/overview-brand"
+      }
+    },
+    "overview-components": {
+      "id": "overview-components",
+      "name": "ComponentGallery",
+      "docgen": {
+        "$ref": "../services/core/docgen/overview-components.json#/components/overview-components"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overview-components.json#/components/overview-components"
+      }
+    },
+    "overview-essentials": {
+      "id": "overview-essentials",
+      "name": "EssentialsGallery",
+      "docgen": {
+        "$ref": "../services/core/docgen/overview-essentials.json#/components/overview-essentials"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overview-essentials.json#/components/overview-essentials"
+      }
+    },
+    "overview-navigation": {
+      "id": "overview-navigation",
+      "name": "NavigationGallery",
+      "docgen": {
+        "$ref": "../services/core/docgen/overview-navigation.json#/components/overview-navigation"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overview-navigation.json#/components/overview-navigation"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "vue-component-meta",
+    "durationMs": 0
+  }
+}

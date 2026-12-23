@@ -1,0 +1,65 @@
+{
+  "components": {
+    "content-codeblock": {
+      "id": "content-codeblock",
+      "name": "CodeBlock",
+      "path": "./src/components/CodeBlock.stories.ts",
+      "stories": {
+        "content-codeblock--default": {
+          "id": "content-codeblock--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport CodeBlock from './CodeBlock.vue';\n</script>\n\n<template>\n  <CodeBlock\n    code=\"GET /.well-known/openid-configuration\"\n    copiedLabel=\"已复制\"\n    copyLabel=\"复制\"\n    errorLabel=\"复制失败\"\n    title=\"Discovery\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport CodeBlock from './CodeBlock.vue';\n</script>\n\n<template>\n  <CodeBlock",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code=\"GET /.well-known/openid-configuration\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "copiedLabel",
+              "text": "\n    copiedLabel=\"已复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "copyLabel",
+              "text": "\n    copyLabel=\"复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorLabel",
+              "text": "\n    errorLabel=\"复制失败\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Discovery\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "code",
+                "copyLabel",
+                "copiedLabel",
+                "errorLabel"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

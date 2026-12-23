@@ -1,0 +1,151 @@
+{
+  "components": {
+    "foundation-button": {
+      "id": "foundation-button",
+      "name": "Button",
+      "path": "./src/components/Button.stories.ts",
+      "stories": {
+        "foundation-button--primary": {
+          "id": "foundation-button--primary",
+          "name": "Primary",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\n</script>\n\n<template>\n  <Button variant=\"primary\">继续 · Continue</Button>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\n</script>\n\n<template>\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "variant",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">继续 · Continue</Button>\n</template>"
+          ]
+        },
+        "foundation-button--secondary": {
+          "id": "foundation-button--secondary",
+          "name": "Secondary",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\n</script>\n\n<template>\n  <Button variant=\"secondary\">继续 · Continue</Button>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\n</script>\n\n<template>\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "variant",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">继续 · Continue</Button>\n</template>"
+          ]
+        },
+        "foundation-button--loading": {
+          "id": "foundation-button--loading",
+          "name": "Loading",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\n</script>\n\n<template>\n  <Button loading>继续 · Continue</Button>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\n</script>\n\n<template>\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "loading",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">继续 · Continue</Button>\n</template>"
+          ]
+        },
+        "foundation-button--disabled": {
+          "id": "foundation-button--disabled",
+          "name": "Disabled",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\n</script>\n\n<template>\n  <Button disabled>继续 · Continue</Button>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\n</script>\n\n<template>\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "disabled",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">继续 · Continue</Button>\n</template>"
+          ]
+        },
+        "foundation-button--icon-only": {
+          "id": "foundation-button--icon-only",
+          "name": "Icon Only",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Button size=\"icon\" variant=\"quiet\" aria-label=\"切换主题 · Change theme\"><Icon name=\"moon\" /></Button>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"icon\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"quiet\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "aria-label",
+                "ariaLabel",
+                "size",
+                "variant",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"切换主题 · Change theme\"><Icon name=\"moon\" /></Button>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

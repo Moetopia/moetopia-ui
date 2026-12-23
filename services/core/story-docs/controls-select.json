@@ -1,0 +1,27 @@
+{
+  "components": {
+    "controls-select": {
+      "id": "controls-select",
+      "name": "Select",
+      "path": "./src/components/Select.stories.ts",
+      "stories": {
+        "controls-select--default": {
+          "id": "controls-select--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-select--disabled": {
+          "id": "controls-select--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-select--error": {
+          "id": "controls-select--error",
+          "name": "Error",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

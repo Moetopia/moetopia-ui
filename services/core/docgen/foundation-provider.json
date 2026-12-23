@@ -1,0 +1,504 @@
+{
+  "components": {
+    "foundation-provider": {
+      "id": "foundation-provider",
+      "name": "Provider",
+      "path": "./src/components/Provider.stories.ts",
+      "jsDocTags": {},
+      "vueComponentMeta": {
+        "exportName": "default",
+        "displayName": "Provider",
+        "type": 1,
+        "props": [
+          {
+            "name": "locale",
+            "global": false,
+            "default": "\"zh-CN\"",
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "theme",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "MoeTheme | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "MoeTheme | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "object",
+                  "type": "MoeTheme"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "mode",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "MoeThemeMode | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "MoeThemeMode | undefined",
+              "schema": [
+                "undefined",
+                "\"light\"",
+                "\"dark\"",
+                "\"system\""
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "density",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "MoeDensity | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "MoeDensity | undefined",
+              "schema": [
+                "undefined",
+                "\"compact\"",
+                "\"comfortable\""
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "pattern",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "MoePattern | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "MoePattern | undefined",
+              "schema": [
+                "undefined",
+                "\"none\"",
+                "\"dots\""
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "translations",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "Partial<Translations> | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "Partial<Translations> | undefined",
+              "schema": [
+                "undefined",
+                "Partial<Translations>"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "key",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "PropertyKey | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "PropertyKey | undefined",
+              "schema": [
+                "undefined",
+                "string",
+                "number",
+                "symbol"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "ref",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeRef | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeRef | undefined",
+              "schema": [
+                "undefined",
+                "string",
+                "Ref<any, any>",
+                {
+                  "kind": "event",
+                  "type": "(ref: Element | ComponentPublicInstance<{}, {}, {}, {}, {}, {}, {}, {}, false, ComponentOptionsBase<any, any, any, any, any, any, any, any, any, {}, {}, string, {}, {}, {}, string, ComponentProvideOptions>, ... 4 more ..., any> | null, refs: Record<...>): void"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "ref_for",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "boolean | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "boolean | undefined",
+              "schema": [
+                "undefined",
+                "false",
+                "true"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "ref_key",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:beforeMount",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:mounted",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:beforeUpdate",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>, oldVNode: VNode<RendererNode, RendererElement, { ...; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeUpdateHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:updated",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>, oldVNode: VNode<RendererNode, RendererElement, { ...; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeUpdateHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:beforeUnmount",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:unmounted",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "class",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "unknown",
+            "schema": "unknown",
+            "declarations": []
+          },
+          {
+            "name": "style",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "unknown",
+            "schema": "unknown",
+            "declarations": []
+          }
+        ],
+        "events": [],
+        "slots": [
+          {
+            "name": "default",
+            "type": "{}",
+            "description": "",
+            "tags": [],
+            "schema": {
+              "kind": "object",
+              "type": "{}"
+            },
+            "declarations": []
+          }
+        ],
+        "exposed": [],
+        "sourceFiles": "src/components/Provider.vue"
+      },
+      "argTypes": {
+        "locale": {
+          "name": "locale",
+          "description": "",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"zh-CN\""
+            },
+            "category": "props"
+          }
+        },
+        "theme": {
+          "name": "theme",
+          "description": "",
+          "type": {
+            "name": "object",
+            "value": {},
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "MoeTheme",
+              "detail": "MoeTheme {\n  light: Record<string, string>\n  dark: Record<string, string>\n}"
+            },
+            "category": "props"
+          }
+        },
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "name": "enum",
+            "value": [
+              "light",
+              "dark",
+              "system"
+            ],
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "MoeThemeMode"
+            },
+            "category": "props"
+          }
+        },
+        "density": {
+          "name": "density",
+          "description": "",
+          "type": {
+            "name": "enum",
+            "value": [
+              "compact",
+              "comfortable"
+            ],
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "MoeDensity"
+            },
+            "category": "props"
+          }
+        },
+        "pattern": {
+          "name": "pattern",
+          "description": "",
+          "type": {
+            "name": "enum",
+            "value": [
+              "none",
+              "dots"
+            ],
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "MoePattern"
+            },
+            "category": "props"
+          }
+        },
+        "translations": {
+          "name": "translations",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "Partial<Translations> | undefined",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Translations>"
+            },
+            "category": "props"
+          }
+        },
+        "default": {
+          "name": "default",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "{}"
+          },
+          "table": {
+            "type": {
+              "summary": "{}"
+            },
+            "category": "slots"
+          }
+        }
+      },
+      "apiDescription": "## Props\n\n```\nexport type ProviderProps = {\n  /** @default \"zh-CN\" */\n  locale?: string;\n  theme?: MoeTheme;\n  mode?: MoeThemeMode;\n  density?: MoeDensity;\n  pattern?: MoePattern;\n  translations?: Partial<Translations>;\n}\n```\n\n## Slots\n\nEach slot is typed with the props it passes to its content.\n\n```\nexport type ProviderSlots = {\n  default: {};\n}\n```",
+      "renderer": "vue3"
+    }
+  }
+}

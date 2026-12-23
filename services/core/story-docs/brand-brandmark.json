@@ -1,0 +1,87 @@
+{
+  "components": {
+    "brand-brandmark": {
+      "id": "brand-brandmark",
+      "name": "Component",
+      "path": "./src/components/BrandMark.stories.ts",
+      "stories": {
+        "brand-brandmark--default": {
+          "id": "brand-brandmark--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './BrandMark.vue';\n</script>\n\n<template>\n  <Component size=\"md\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './BrandMark.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "brand-brandmark--small": {
+          "id": "brand-brandmark--small",
+          "name": "Small",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './BrandMark.vue';\n</script>\n\n<template>\n  <Component size=\"sm\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './BrandMark.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "brand-brandmark--large": {
+          "id": "brand-brandmark--large",
+          "name": "Large",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './BrandMark.vue';\n</script>\n\n<template>\n  <Component size=\"lg\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './BrandMark.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

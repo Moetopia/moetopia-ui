@@ -1,0 +1,108 @@
+{
+  "components": {
+    "documentation-schemafields": {
+      "id": "documentation-schemafields",
+      "name": "SchemaFields",
+      "path": "./src/components/SchemaFields.stories.ts",
+      "stories": {
+        "documentation-schemafields--nested": {
+          "id": "documentation-schemafields--nested",
+          "name": "Nested",
+          "snippet": "<script lang=\"ts\" setup>\nimport SchemaFields from './SchemaFields.vue';\n\nconst fields = [{ name: 'grant_type', type: 'string', required: true, description: '使用的授权流程', constraints: ['enum: authorization_code, refresh_token'] }, { name: 'config', type: 'object', required: true, description: '应用配置', children: [{ name: 'redirect_uris', type: 'array', required: true, constraints: ['maxItems: 5'], children: [{ name: '[]', type: 'string', required: false, constraints: ['format: uri'] }] }] }];\n</script>\n\n<template>\n  <SchemaFields\n    emptyLabel=\"无字段\"\n    :fields=\"fields\"\n    optionalLabel=\"可选\"\n    requiredLabel=\"必填\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport SchemaFields from './SchemaFields.vue';\n\nconst fields = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "fields",
+              "text": "[{ name: 'grant_type', type: 'string', required: true, description: '使用的授权流程', constraints: ['enum: authorization_code, refresh_token'] }, { name: 'config', type: 'object', required: true, description: '应用配置', children: [{ name: 'redirect_uris', type: 'array', required: true, constraints: ['maxItems: 5'], children: [{ name: '[]', type: 'string', required: false, constraints: ['format: uri'] }] }] }]"
+            },
+            ";\n</script>\n\n<template>\n  <SchemaFields",
+            {
+              "kind": "attr",
+              "arg": "emptyLabel",
+              "text": "\n    emptyLabel=\"无字段\"",
+              "space": "\n    "
+            },
+            "\n    :fields=\"fields\"",
+            {
+              "kind": "attr",
+              "arg": "optionalLabel",
+              "text": "\n    optionalLabel=\"可选\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "requiredLabel",
+              "text": "\n    requiredLabel=\"必填\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "requiredLabel",
+                "optionalLabel",
+                "emptyLabel",
+                "fields"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "documentation-schemafields--empty": {
+          "id": "documentation-schemafields--empty",
+          "name": "Empty",
+          "snippet": "<script lang=\"ts\" setup>\nimport SchemaFields from './SchemaFields.vue';\n\nconst fields = [];\n</script>\n\n<template>\n  <SchemaFields\n    emptyLabel=\"无字段\"\n    :fields=\"fields\"\n    optionalLabel=\"可选\"\n    requiredLabel=\"必填\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport SchemaFields from './SchemaFields.vue';\n\nconst fields = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "fields",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <SchemaFields",
+            {
+              "kind": "attr",
+              "arg": "emptyLabel",
+              "text": "\n    emptyLabel=\"无字段\"",
+              "space": "\n    "
+            },
+            "\n    :fields=\"fields\"",
+            {
+              "kind": "attr",
+              "arg": "optionalLabel",
+              "text": "\n    optionalLabel=\"可选\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "requiredLabel",
+              "text": "\n    requiredLabel=\"必填\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "requiredLabel",
+                "optionalLabel",
+                "emptyLabel",
+                "fields"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

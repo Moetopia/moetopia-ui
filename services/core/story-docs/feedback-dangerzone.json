@@ -1,0 +1,56 @@
+{
+  "components": {
+    "feedback-dangerzone": {
+      "id": "feedback-dangerzone",
+      "name": "DangerZone",
+      "path": "./src/components/DangerZone.stories.ts",
+      "stories": {
+        "feedback-dangerzone--default": {
+          "id": "feedback-dangerzone--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport DangerZone from './DangerZone.vue';\n</script>\n\n<template>\n  <DangerZone description=\"危险操作必须由实际服务确认，示例不会删除数据。\" title=\"注销账号\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport DangerZone from './DangerZone.vue';\n</script>\n\n<template>\n  <DangerZone",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"危险操作必须由实际服务确认，示例不会删除数据。\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"注销账号\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "default"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "DangerZone",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,359 @@
+{
+  "components": {
+    "content-currency": {
+      "id": "content-currency",
+      "name": "Currency",
+      "path": "./src/components/Currency.stories.ts",
+      "stories": {
+        "content-currency--default": {
+          "id": "content-currency--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency amount=\"1234.56\" currency=\"CNY\" locale=\"zh-CN\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency",
+            {
+              "kind": "attr",
+              "arg": "amount",
+              "text": " amount=\"1234.56\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "currency",
+              "text": " currency=\"CNY\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": " locale=\"zh-CN\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "amount",
+                "currency",
+                "locale",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "icon"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Currency",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        },
+        "content-currency--exact-negative": {
+          "id": "content-currency--exact-negative",
+          "name": "Exact Negative",
+          "snippet": "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency\n    amount=\"-9007199254740993.01234567890123456789\"\n    currency=\"TWD\"\n    locale=\"en-US\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency",
+            {
+              "kind": "attr",
+              "arg": "amount",
+              "text": "\n    amount=\"-9007199254740993.01234567890123456789\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "currency",
+              "text": "\n    currency=\"TWD\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": "\n    locale=\"en-US\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "amount",
+                "currency",
+                "locale",
+                "icon"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ",
+            {
+              "kind": "slots",
+              "slots": [
+                "icon"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Currency",
+              "closing": "/>",
+              "text": "/>"
+            },
+            "\n</template>"
+          ]
+        },
+        "content-currency--zero": {
+          "id": "content-currency--zero",
+          "name": "Zero",
+          "snippet": "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency :amount=\"0\" currency=\"JPY\" locale=\"zh-CN\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency",
+            {
+              "kind": "attr",
+              "arg": "amount",
+              "text": " :amount=\"0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "currency",
+              "text": " currency=\"JPY\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": " locale=\"zh-CN\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "amount",
+                "currency",
+                "locale",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "icon"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Currency",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        },
+        "content-currency--unknown": {
+          "id": "content-currency--unknown",
+          "name": "Unknown",
+          "snippet": "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency :amount=\"null\" currency=\"CNY\" locale=\"zh-CN\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency",
+            {
+              "kind": "attr",
+              "arg": "amount",
+              "text": " :amount=\"null\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "currency",
+              "text": " currency=\"CNY\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": " locale=\"zh-CN\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "amount",
+                "currency",
+                "locale",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "icon"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Currency",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        },
+        "content-currency--invalid": {
+          "id": "content-currency--invalid",
+          "name": "Invalid",
+          "snippet": "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency amount=\"not-an-amount\" currency=\"CNY\" locale=\"zh-CN\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency",
+            {
+              "kind": "attr",
+              "arg": "amount",
+              "text": " amount=\"not-an-amount\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "currency",
+              "text": " currency=\"CNY\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": " locale=\"zh-CN\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "amount",
+                "currency",
+                "locale",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "icon"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Currency",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        },
+        "content-currency--german": {
+          "id": "content-currency--german",
+          "name": "German",
+          "snippet": "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency amount=\"1234.5678\" currency=\"EUR\" locale=\"de-DE\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency",
+            {
+              "kind": "attr",
+              "arg": "amount",
+              "text": " amount=\"1234.5678\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "currency",
+              "text": " currency=\"EUR\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": " locale=\"de-DE\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "amount",
+                "currency",
+                "locale",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "icon"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Currency",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        },
+        "content-currency--decorative-icon": {
+          "id": "content-currency--decorative-icon",
+          "name": "Decorative Icon",
+          "snippet": "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency amount=\"1234.56\" currency=\"CNY\" locale=\"zh-CN\"><template #icon>◇</template></Currency>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Currency from './Currency.vue';\n</script>\n\n<template>\n  <Currency",
+            {
+              "kind": "attr",
+              "arg": "amount",
+              "text": " amount=\"1234.56\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "currency",
+              "text": " currency=\"CNY\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "locale",
+              "text": " locale=\"zh-CN\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "amount",
+                "currency",
+                "locale",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><template #icon>◇</template></Currency>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

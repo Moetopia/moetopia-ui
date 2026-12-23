@@ -1,0 +1,128 @@
+{
+  "components": {
+    "controls-combobox": {
+      "id": "controls-combobox",
+      "name": "Component",
+      "path": "./src/components/Combobox.stories.ts",
+      "stories": {
+        "controls-combobox--default": {
+          "id": "controls-combobox--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Combobox.vue';\n\nconst options = [{\"value\":\"community\",\"label\":\"Moetopia Community\"},{\"value\":\"gallery\",\"label\":\"Personal Gallery\"},{\"value\":\"disabled\",\"label\":\"Archived\",\"disabled\":true}];\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component label=\"选择应用\" :options=\"options\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Combobox.vue';\n\nconst options = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "options",
+              "text": "[{\"value\":\"community\",\"label\":\"Moetopia Community\"},{\"value\":\"gallery\",\"label\":\"Personal Gallery\"},{\"value\":\"disabled\",\"label\":\"Archived\",\"disabled\":true}]"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"选择应用\"",
+              "space": " "
+            },
+            " :options=\"options\"",
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "options"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        },
+        "controls-combobox--disabled": {
+          "id": "controls-combobox--disabled",
+          "name": "Disabled",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Combobox.vue';\n\nconst options = [{\"value\":\"community\",\"label\":\"Moetopia Community\"},{\"value\":\"gallery\",\"label\":\"Personal Gallery\"},{\"value\":\"disabled\",\"label\":\"Archived\",\"disabled\":true}];\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component disabled label=\"选择应用\" :options=\"options\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Combobox.vue';\n\nconst options = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "options",
+              "text": "[{\"value\":\"community\",\"label\":\"Moetopia Community\"},{\"value\":\"gallery\",\"label\":\"Personal Gallery\"},{\"value\":\"disabled\",\"label\":\"Archived\",\"disabled\":true}]"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"选择应用\"",
+              "space": " "
+            },
+            " :options=\"options\"",
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "options",
+                "disabled"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        },
+        "controls-combobox--error": {
+          "id": "controls-combobox--error",
+          "name": "Error",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Combobox.vue';\n\nconst options = [{\"value\":\"community\",\"label\":\"Moetopia Community\"},{\"value\":\"gallery\",\"label\":\"Personal Gallery\"},{\"value\":\"disabled\",\"label\":\"Archived\",\"disabled\":true}];\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    error=\"请选择一个应用。\"\n    label=\"选择应用\"\n    :options=\"options\"\n  /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Combobox.vue';\n\nconst options = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "options",
+              "text": "[{\"value\":\"community\",\"label\":\"Moetopia Community\"},{\"value\":\"gallery\",\"label\":\"Personal Gallery\"},{\"value\":\"disabled\",\"label\":\"Archived\",\"disabled\":true}]"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"请选择一个应用。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"选择应用\"",
+              "space": "\n    "
+            },
+            "\n    :options=\"options\"",
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "options",
+                "error"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  /></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

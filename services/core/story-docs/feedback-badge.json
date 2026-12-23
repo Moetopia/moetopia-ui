@@ -1,0 +1,104 @@
+{
+  "components": {
+    "feedback-badge": {
+      "id": "feedback-badge",
+      "name": "Badge",
+      "path": "./src/components/Badge.stories.ts",
+      "stories": {
+        "feedback-badge--default": {
+          "id": "feedback-badge--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Badge from './Badge.vue';\n</script>\n\n<template>\n  <Badge color=\"primary\">待审核 · Pending</Badge>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Badge from './Badge.vue';\n</script>\n\n<template>\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "color",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">待审核 · Pending</Badge>\n</template>"
+          ]
+        },
+        "feedback-badge--bordered": {
+          "id": "feedback-badge--bordered",
+          "name": "Bordered",
+          "snippet": "<script lang=\"ts\" setup>\nimport Badge from './Badge.vue';\n</script>\n\n<template>\n  <Badge color=\"warning\" variant=\"bordered\">待审核 · Pending</Badge>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Badge from './Badge.vue';\n</script>\n\n<template>\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"bordered\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "color",
+                "variant",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">待审核 · Pending</Badge>\n</template>"
+          ]
+        },
+        "feedback-badge--solid": {
+          "id": "feedback-badge--solid",
+          "name": "Solid",
+          "snippet": "<script lang=\"ts\" setup>\nimport Badge from './Badge.vue';\n</script>\n\n<template>\n  <Badge color=\"success\" variant=\"solid\">待审核 · Pending</Badge>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Badge from './Badge.vue';\n</script>\n\n<template>\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"solid\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "color",
+                "variant",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">待审核 · Pending</Badge>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

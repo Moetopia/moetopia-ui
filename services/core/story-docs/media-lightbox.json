@@ -1,0 +1,17 @@
+{
+  "components": {
+    "media-lightbox": {
+      "id": "media-lightbox",
+      "name": "Lightbox",
+      "path": "./src/components/Lightbox.stories.ts",
+      "stories": {
+        "media-lightbox--default": {
+          "id": "media-lightbox--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

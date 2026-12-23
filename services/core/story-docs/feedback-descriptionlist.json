@@ -1,0 +1,38 @@
+{
+  "components": {
+    "feedback-descriptionlist": {
+      "id": "feedback-descriptionlist",
+      "name": "Component",
+      "path": "./src/components/DescriptionList.stories.ts",
+      "stories": {
+        "feedback-descriptionlist--default": {
+          "id": "feedback-descriptionlist--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './DescriptionList.vue';\n\nconst items = [{\"key\":\"name\",\"label\":\"昵称\",\"value\":\"演示用户\"},{\"key\":\"email\",\"label\":\"邮箱\",\"value\":\"demo@example.com\"}];\n</script>\n\n<template>\n  <div class=\"max-w-lg\"><Component :items=\"items\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './DescriptionList.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{\"key\":\"name\",\"label\":\"昵称\",\"value\":\"演示用户\"},{\"key\":\"email\",\"label\":\"邮箱\",\"value\":\"demo@example.com\"}]"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-lg\"><Component :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

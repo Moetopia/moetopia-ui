@@ -1,0 +1,29 @@
+{
+  "components": {
+    "overview-brand": {
+      "id": "overview-brand",
+      "name": "BrandGallery",
+      "path": "./src/stories/Brand.stories.ts",
+      "stories": {
+        "overview-brand--default": {
+          "id": "overview-brand--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport BrandGallery from './BrandGallery.vue';\n</script>\n\n<template>\n  <BrandGallery />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport BrandGallery from './BrandGallery.vue';\n</script>\n\n<template>\n  <BrandGallery",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

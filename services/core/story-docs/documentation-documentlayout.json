@@ -1,0 +1,47 @@
+{
+  "components": {
+    "documentation-documentlayout": {
+      "id": "documentation-documentlayout",
+      "name": "DocumentLayout",
+      "path": "./src/components/DocumentLayout.stories.ts",
+      "stories": {
+        "documentation-documentlayout--default": {
+          "id": "documentation-documentlayout--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport DocumentLayout from './DocumentLayout.vue';\n\nconst items = [{ id: 'start', label: '创建应用' }, { id: 'callback', label: '验证回调' }];\n</script>\n\n<template>\n  <DocumentLayout :items=\"items\" label=\"本页内容\"><h1 class=\"text-2xl font-semibold\">授权码登录</h1><section id=\"start\"><h2>创建应用</h2><p>使用标准 OIDC 客户端，按最小权限注册回调与所需范围。</p></section><section id=\"callback\"><h2>验证回调</h2><p>检查 state、nonce、issuer、签名与时效，再建立应用会话。</p></section></DocumentLayout>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport DocumentLayout from './DocumentLayout.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ id: 'start', label: '创建应用' }, { id: 'callback', label: '验证回调' }]"
+            },
+            ";\n</script>\n\n<template>\n  <DocumentLayout :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"本页内容\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "items",
+                "default",
+                "aside"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><h1 class=\"text-2xl font-semibold\">授权码登录</h1><section id=\"start\"><h2>创建应用</h2><p>使用标准 OIDC 客户端，按最小权限注册回调与所需范围。</p></section><section id=\"callback\"><h2>验证回调</h2><p>检查 state、nonce、issuer、签名与时效，再建立应用会话。</p></section></DocumentLayout>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

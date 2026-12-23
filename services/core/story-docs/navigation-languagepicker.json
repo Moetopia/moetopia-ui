@@ -1,0 +1,22 @@
+{
+  "components": {
+    "navigation-languagepicker": {
+      "id": "navigation-languagepicker",
+      "name": "LanguagePicker",
+      "path": "./src/components/LanguagePicker.stories.ts",
+      "stories": {
+        "navigation-languagepicker--default": {
+          "id": "navigation-languagepicker--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "navigation-languagepicker--disabled": {
+          "id": "navigation-languagepicker--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

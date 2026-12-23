@@ -1,0 +1,29 @@
+{
+  "components": {
+    "foundation-divider": {
+      "id": "foundation-divider",
+      "name": "Component",
+      "path": "./src/components/Divider.stories.ts",
+      "stories": {
+        "foundation-divider--default": {
+          "id": "foundation-divider--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Divider.vue';\n</script>\n\n<template>\n  <div class=\"grid w-60 gap-5\"><span>上方内容</span><Component /><span>下方内容</span></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Divider.vue';\n</script>\n\n<template>\n  <div class=\"grid w-60 gap-5\"><span>上方内容</span><Component",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /><span>下方内容</span></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

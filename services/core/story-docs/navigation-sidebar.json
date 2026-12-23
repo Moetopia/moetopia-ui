@@ -1,0 +1,123 @@
+{
+  "components": {
+    "navigation-sidebar": {
+      "id": "navigation-sidebar",
+      "name": "Component",
+      "path": "./src/components/Sidebar.stories.ts",
+      "stories": {
+        "navigation-sidebar--default": {
+          "id": "navigation-sidebar--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Sidebar.vue';\n\nconst groups = [{\"label\":\"账号\",\"items\":[{\"id\":\"profile\",\"label\":\"个人资料\",\"href\":\"#profile\",\"icon\":\"user\"},{\"id\":\"security\",\"label\":\"安全与登录\",\"href\":\"#security\",\"icon\":\"shield\"}]}];\n</script>\n\n<template>\n  <Component active=\"profile\" collapsible :groups=\"groups\" label=\"个人空间\"><template #header><span class=\"text-sm font-medium\">个人空间</span></template></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Sidebar.vue';\n\nconst groups = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "groups",
+              "text": "[{\"label\":\"账号\",\"items\":[{\"id\":\"profile\",\"label\":\"个人资料\",\"href\":\"#profile\",\"icon\":\"user\"},{\"id\":\"security\",\"label\":\"安全与登录\",\"href\":\"#security\",\"icon\":\"shield\"}]}]"
+            },
+            ";\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active=\"profile\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsible",
+              "text": " collapsible",
+              "space": " "
+            },
+            " :groups=\"groups\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"个人空间\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "groups",
+                "active",
+                "collapsible",
+                "brand-icon",
+                "header",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><template #header><span class=\"text-sm font-medium\">个人空间</span></template></Component>\n</template>"
+          ]
+        },
+        "navigation-sidebar--collapsed": {
+          "id": "navigation-sidebar--collapsed",
+          "name": "Collapsed",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport Component from './Sidebar.vue';\n\nconst collapsed = ref(true);\n\nconst groups = [{\"label\":\"账号\",\"items\":[{\"id\":\"profile\",\"label\":\"个人资料\",\"href\":\"#profile\",\"icon\":\"user\"},{\"id\":\"security\",\"label\":\"安全与登录\",\"href\":\"#security\",\"icon\":\"shield\"}]}];\n</script>\n\n<template>\n  <Component\n    active=\"profile\"\n    v-model:collapsed=\"collapsed\"\n    collapsible\n    :groups=\"groups\"\n    label=\"个人空间\"\n  ><template #header><span class=\"text-sm font-medium\">个人空间</span></template></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport Component from './Sidebar.vue';\n\nconst collapsed = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "collapsed",
+              "text": "true"
+            },
+            ");\n\nconst groups = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "groups",
+              "text": "[{\"label\":\"账号\",\"items\":[{\"id\":\"profile\",\"label\":\"个人资料\",\"href\":\"#profile\",\"icon\":\"user\"},{\"id\":\"security\",\"label\":\"安全与登录\",\"href\":\"#security\",\"icon\":\"shield\"}]}]"
+            },
+            ";\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n    active=\"profile\"",
+              "space": "\n    "
+            },
+            "\n    v-model:collapsed=\"collapsed\"",
+            {
+              "kind": "attr",
+              "arg": "collapsible",
+              "text": "\n    collapsible",
+              "space": "\n    "
+            },
+            "\n    :groups=\"groups\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"个人空间\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "groups",
+                "active",
+                "collapsible",
+                "collapsed",
+                "brand-icon",
+                "header",
+                "footer"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><template #header><span class=\"text-sm font-medium\">个人空间</span></template></Component>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

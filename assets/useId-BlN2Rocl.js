@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{Kt as t,Q as n,f as r,p as i}from"./iframe-Ch26IyVN.js";function a(e,n=`reka`){if(e)return e;let r=i({useId:void 0}),a=r.useId?r.useId():t();return n?`${n}-${a}`:a}function o(){return(o=e((()=>{r(),n()})))()}export{a as n,o as t};

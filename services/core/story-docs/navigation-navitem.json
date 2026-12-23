@@ -1,0 +1,124 @@
+{
+  "components": {
+    "navigation-navitem": {
+      "id": "navigation-navitem",
+      "name": "Component",
+      "path": "./src/components/NavItem.stories.ts",
+      "stories": {
+        "navigation-navitem--default": {
+          "id": "navigation-navitem--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './NavItem.vue';\n\nconst item = {\"id\":\"account\",\"label\":\"账号中心\",\"href\":\"#account\",\"icon\":\"user\"};\n</script>\n\n<template>\n  <div class=\"max-w-xs\"><Component active :item=\"item\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './NavItem.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\"id\":\"account\",\"label\":\"账号中心\",\"href\":\"#account\",\"icon\":\"user\"}"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-xs\"><Component",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active",
+              "space": " "
+            },
+            " :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "active",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        },
+        "navigation-navitem--disabled": {
+          "id": "navigation-navitem--disabled",
+          "name": "Disabled",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './NavItem.vue';\n\nconst item = {\"id\":\"disabled\",\"label\":\"暂不可用\",\"href\":\"#disabled\",\"icon\":\"grid\",\"disabled\":true};\n</script>\n\n<template>\n  <div class=\"max-w-xs\"><Component active :item=\"item\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './NavItem.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\"id\":\"disabled\",\"label\":\"暂不可用\",\"href\":\"#disabled\",\"icon\":\"grid\",\"disabled\":true}"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-xs\"><Component",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active",
+              "space": " "
+            },
+            " :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "active",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        },
+        "navigation-navitem--compact": {
+          "id": "navigation-navitem--compact",
+          "name": "Compact",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './NavItem.vue';\n\nconst item = {\"id\":\"account\",\"label\":\"账号中心\",\"href\":\"#account\",\"icon\":\"user\"};\n</script>\n\n<template>\n  <div class=\"max-w-xs\"><Component active compact :item=\"item\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './NavItem.vue';\n\nconst item = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "item",
+              "text": "{\"id\":\"account\",\"label\":\"账号中心\",\"href\":\"#account\",\"icon\":\"user\"}"
+            },
+            ";\n</script>\n\n<template>\n  <div class=\"max-w-xs\"><Component",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "compact",
+              "text": " compact",
+              "space": " "
+            },
+            " :item=\"item\"",
+            {
+              "kind": "props",
+              "except": [
+                "item",
+                "active",
+                "compact",
+                "icon"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

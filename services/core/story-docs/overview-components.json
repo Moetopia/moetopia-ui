@@ -1,0 +1,29 @@
+{
+  "components": {
+    "overview-components": {
+      "id": "overview-components",
+      "name": "ComponentGallery",
+      "path": "./src/stories/Components.stories.ts",
+      "stories": {
+        "overview-components--default": {
+          "id": "overview-components--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport ComponentGallery from './ComponentGallery.vue';\n</script>\n\n<template>\n  <ComponentGallery />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport ComponentGallery from './ComponentGallery.vue';\n</script>\n\n<template>\n  <ComponentGallery",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

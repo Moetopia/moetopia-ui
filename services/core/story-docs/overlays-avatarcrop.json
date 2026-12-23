@@ -1,0 +1,17 @@
+{
+  "components": {
+    "overlays-avatarcrop": {
+      "id": "overlays-avatarcrop",
+      "name": "AvatarCrop",
+      "path": "./src/components/AvatarCrop.stories.ts",
+      "stories": {
+        "overlays-avatarcrop--default": {
+          "id": "overlays-avatarcrop--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

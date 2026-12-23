@@ -1,0 +1,101 @@
+{
+  "components": {
+    "layouts-settingrow": {
+      "id": "layouts-settingrow",
+      "name": "Component",
+      "path": "./src/components/SettingRow.stories.ts",
+      "stories": {
+        "layouts-settingrow--default": {
+          "id": "layouts-settingrow--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './SettingRow.vue';\n</script>\n\n<template>\n  <div class=\"max-w-xl\"><Component\n    description=\"最近的账号中心会话。\"\n    icon=\"shield\"\n    title=\"当前会话\"\n  ><template #actions><Button variant=\"light\" color=\"danger\">结束会话</Button></template></Component></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './SettingRow.vue';\n</script>\n\n<template>\n  <div class=\"max-w-xl\"><Component",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"最近的账号中心会话。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"shield\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"当前会话\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "icon",
+                "default",
+                "actions"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><template #actions><Button variant=\"light\" color=\"danger\">结束会话</Button></template></Component></div>\n</template>"
+          ]
+        },
+        "layouts-settingrow--inset": {
+          "id": "layouts-settingrow--inset",
+          "name": "Inset",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './SettingRow.vue';\n</script>\n\n<template>\n  <div class=\"max-w-xl\"><Component\n    description=\"最近的账号中心会话。\"\n    icon=\"shield\"\n    inset\n    title=\"当前会话\"\n  ><template #actions><Button variant=\"light\" color=\"danger\">结束会话</Button></template></Component></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './SettingRow.vue';\n</script>\n\n<template>\n  <div class=\"max-w-xl\"><Component",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"最近的账号中心会话。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon=\"shield\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inset",
+              "text": "\n    inset",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"当前会话\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "icon",
+                "inset",
+                "default",
+                "actions"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><template #actions><Button variant=\"light\" color=\"danger\">结束会话</Button></template></Component></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

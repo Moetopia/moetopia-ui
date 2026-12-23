@@ -1,0 +1,45 @@
+{
+  "components": {
+    "feedback-userchip": {
+      "id": "feedback-userchip",
+      "name": "Component",
+      "path": "./src/components/UserChip.stories.ts",
+      "stories": {
+        "feedback-userchip--default": {
+          "id": "feedback-userchip--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './UserChip.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component description=\"个人账号\" name=\"雨宫 澪\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './UserChip.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"个人账号\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"雨宫 澪\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "description",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

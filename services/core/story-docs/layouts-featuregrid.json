@@ -1,0 +1,38 @@
+{
+  "components": {
+    "layouts-featuregrid": {
+      "id": "layouts-featuregrid",
+      "name": "FeatureGrid",
+      "path": "./src/components/FeatureGrid.stories.ts",
+      "stories": {
+        "layouts-featuregrid--default": {
+          "id": "layouts-featuregrid--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport FeatureGrid from './FeatureGrid.vue';\n\nconst items = [{ id: 'identity', title: '应用信息', description: '让用户识别你的应用。', icon: 'grid' }, { id: 'callback', title: '回调地址', description: '预先注册正确的回调。', icon: 'code' }, { id: 'scopes', title: '最小权限', description: '只申请需要的权限。', icon: 'shield' }];\n</script>\n\n<template>\n  <FeatureGrid :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport FeatureGrid from './FeatureGrid.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ id: 'identity', title: '应用信息', description: '让用户识别你的应用。', icon: 'grid' }, { id: 'callback', title: '回调地址', description: '预先注册正确的回调。', icon: 'code' }, { id: 'scopes', title: '最小权限', description: '只申请需要的权限。', icon: 'shield' }]"
+            },
+            ";\n</script>\n\n<template>\n  <FeatureGrid :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

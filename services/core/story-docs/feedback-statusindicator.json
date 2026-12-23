@@ -1,0 +1,115 @@
+{
+  "components": {
+    "feedback-statusindicator": {
+      "id": "feedback-statusindicator",
+      "name": "Component",
+      "path": "./src/components/StatusIndicator.stories.ts",
+      "stories": {
+        "feedback-statusindicator--default": {
+          "id": "feedback-statusindicator--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './StatusIndicator.vue';\n</script>\n\n<template>\n  <Component label=\"服务正常\" state=\"positive\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './StatusIndicator.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"服务正常\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"positive\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "state"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "feedback-statusindicator--pending": {
+          "id": "feedback-statusindicator--pending",
+          "name": "Pending",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './StatusIndicator.vue';\n</script>\n\n<template>\n  <Component label=\"正在连接\" state=\"pending\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './StatusIndicator.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"正在连接\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"pending\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "state"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "feedback-statusindicator--unavailable": {
+          "id": "feedback-statusindicator--unavailable",
+          "name": "Unavailable",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './StatusIndicator.vue';\n</script>\n\n<template>\n  <Component announce label=\"连接暂不可用\" state=\"negative\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './StatusIndicator.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "announce",
+              "text": " announce",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"连接暂不可用\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"negative\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "state",
+                "announce"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,98 @@
+{
+  "components": {
+    "patterns-resourcesummary": {
+      "id": "patterns-resourcesummary",
+      "name": "ResourceSummary",
+      "path": "./src/components/ResourceSummary.stories.ts",
+      "stories": {
+        "patterns-resourcesummary--default": {
+          "id": "patterns-resourcesummary--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport ResourceSummary from './ResourceSummary.vue';\n\nconst items = [{ key: 'type', label: '客户端类型', value: 'Public' }, { key: 'status', label: '状态', value: '测试中' }, { key: 'version', label: '版本', value: '1' }, { key: 'created', label: '创建时间', value: '2026-10-19' }];\n</script>\n\n<template>\n  <ResourceSummary\n    copiedLabel=\"已复制\"\n    copyLabel=\"复制\"\n    description=\"社区统一登录\"\n    errorLabel=\"复制失败\"\n    identifier=\"example-client-id\"\n    :items=\"items\"\n    title=\"Moetopia community\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport ResourceSummary from './ResourceSummary.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ key: 'type', label: '客户端类型', value: 'Public' }, { key: 'status', label: '状态', value: '测试中' }, { key: 'version', label: '版本', value: '1' }, { key: 'created', label: '创建时间', value: '2026-10-19' }]"
+            },
+            ";\n</script>\n\n<template>\n  <ResourceSummary",
+            {
+              "kind": "attr",
+              "arg": "copiedLabel",
+              "text": "\n    copiedLabel=\"已复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "copyLabel",
+              "text": "\n    copyLabel=\"复制\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"社区统一登录\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "errorLabel",
+              "text": "\n    errorLabel=\"复制失败\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "identifier",
+              "text": "\n    identifier=\"example-client-id\"",
+              "space": "\n    "
+            },
+            "\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Moetopia community\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "identifier",
+                "copyLabel",
+                "copiedLabel",
+                "errorLabel",
+                "items",
+                "badges",
+                "actions",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ",
+            {
+              "kind": "slots",
+              "slots": [
+                "badges",
+                "actions",
+                "default"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "ResourceSummary",
+              "closing": "/>",
+              "text": "/>"
+            },
+            "\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

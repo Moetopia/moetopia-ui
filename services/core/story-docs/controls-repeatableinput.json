@@ -1,0 +1,22 @@
+{
+  "components": {
+    "controls-repeatableinput": {
+      "id": "controls-repeatableinput",
+      "name": "RepeatableInput",
+      "path": "./src/components/RepeatableInput.stories.ts",
+      "stories": {
+        "controls-repeatableinput--default": {
+          "id": "controls-repeatableinput--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-repeatableinput--disabled": {
+          "id": "controls-repeatableinput--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,70 @@
+{
+  "components": {
+    "layouts-pageframe": {
+      "id": "layouts-pageframe",
+      "name": "PageFrame",
+      "path": "./src/components/PageFrame.stories.ts",
+      "stories": {
+        "layouts-pageframe--default": {
+          "id": "layouts-pageframe--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Navbar from './Navbar.vue';\nimport PageFrame from './PageFrame.vue';\nimport PageHeading from './PageHeading.vue';\nimport StatusIndicator from './StatusIndicator.vue';\n</script>\n\n<template>\n  <PageFrame skipLabel=\"跳转到主要内容\"><template #header><Navbar label=\"示例导航\" brand=\"Moetopia\" subtitle=\"账号中心\" :items=\"[]\" /></template><PageHeading title=\"页面标题\" description=\"页框只负责公共结构，不包含路由或账号请求。\" /><template #footer><span>© Moetopia</span><StatusIndicator label=\"演示状态\" state=\"positive\" /></template></PageFrame>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Navbar from './Navbar.vue';\nimport PageFrame from './PageFrame.vue';\nimport PageHeading from './PageHeading.vue';\nimport StatusIndicator from './StatusIndicator.vue';\n</script>\n\n<template>\n  <PageFrame",
+            {
+              "kind": "attr",
+              "arg": "skipLabel",
+              "text": " skipLabel=\"跳转到主要内容\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "skipLabel",
+                "sidebar",
+                "header",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><template #header><Navbar label=\"示例导航\" brand=\"Moetopia\" subtitle=\"账号中心\" :items=\"[]\" /></template><PageHeading title=\"页面标题\" description=\"页框只负责公共结构，不包含路由或账号请求。\" /><template #footer><span>© Moetopia</span><StatusIndicator label=\"演示状态\" state=\"positive\" /></template></PageFrame>\n</template>"
+          ]
+        },
+        "layouts-pageframe--with-sidebar": {
+          "id": "layouts-pageframe--with-sidebar",
+          "name": "With Sidebar",
+          "snippet": "<script lang=\"ts\" setup>\nimport PageFrame from './PageFrame.vue';\nimport PageHeading from './PageHeading.vue';\nimport Sidebar from './Sidebar.vue';\n</script>\n\n<template>\n  <PageFrame skipLabel=\"跳转到主要内容\"><template #sidebar><Sidebar label=\"管理导航\" title=\"Moetopia\" :groups=\"[{label: '管理台', items: [{id: 'overview', label: '概览', href: '#overview', icon: 'home'}]}]\" active=\"overview\" collapsible /></template><PageHeading title=\"管理控制台\" description=\"侧栏使用完整视口高度，内容区域独立排列。\" /></PageFrame>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport PageFrame from './PageFrame.vue';\nimport PageHeading from './PageHeading.vue';\nimport Sidebar from './Sidebar.vue';\n</script>\n\n<template>\n  <PageFrame",
+            {
+              "kind": "attr",
+              "arg": "skipLabel",
+              "text": " skipLabel=\"跳转到主要内容\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "skipLabel",
+                "sidebar",
+                "header",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><template #sidebar><Sidebar label=\"管理导航\" title=\"Moetopia\" :groups=\"[{label: '管理台', items: [{id: 'overview', label: '概览', href: '#overview', icon: 'home'}]}]\" active=\"overview\" collapsible /></template><PageHeading title=\"管理控制台\" description=\"侧栏使用完整视口高度，内容区域独立排列。\" /></PageFrame>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

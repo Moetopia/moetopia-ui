@@ -1,0 +1,42 @@
+{
+  "components": {
+    "controls-radiogroup": {
+      "id": "controls-radiogroup",
+      "name": "RadioGroup",
+      "path": "./src/components/RadioGroup.stories.ts",
+      "stories": {
+        "controls-radiogroup--default": {
+          "id": "controls-radiogroup--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-radiogroup--disabled": {
+          "id": "controls-radiogroup--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-radiogroup--segmented": {
+          "id": "controls-radiogroup--segmented",
+          "name": "Segmented",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-radiogroup--pills": {
+          "id": "controls-radiogroup--pills",
+          "name": "Pills",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-radiogroup--segmented-disabled": {
+          "id": "controls-radiogroup--segmented-disabled",
+          "name": "Segmented Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-radiogroup--long-labels": {
+          "id": "controls-radiogroup--long-labels",
+          "name": "Long Labels",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

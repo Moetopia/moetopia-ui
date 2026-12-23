@@ -1,0 +1,22 @@
+{
+  "components": {
+    "controls-switch": {
+      "id": "controls-switch",
+      "name": "Switch",
+      "path": "./src/components/Switch.stories.ts",
+      "stories": {
+        "controls-switch--default": {
+          "id": "controls-switch--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-switch--disabled": {
+          "id": "controls-switch--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

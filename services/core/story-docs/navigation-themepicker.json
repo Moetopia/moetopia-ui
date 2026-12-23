@@ -1,0 +1,17 @@
+{
+  "components": {
+    "navigation-themepicker": {
+      "id": "navigation-themepicker",
+      "name": "ThemePicker",
+      "path": "./src/components/ThemePicker.stories.ts",
+      "stories": {
+        "navigation-themepicker--default": {
+          "id": "navigation-themepicker--default",
+          "name": "Default",
+          "warning": "No static snippet: the `render` function could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

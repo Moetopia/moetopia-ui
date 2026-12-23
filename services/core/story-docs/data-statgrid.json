@@ -1,0 +1,38 @@
+{
+  "components": {
+    "data-statgrid": {
+      "id": "data-statgrid",
+      "name": "StatGrid",
+      "path": "./src/components/StatGrid.stories.ts",
+      "stories": {
+        "data-statgrid--unavailable": {
+          "id": "data-statgrid--unavailable",
+          "name": "Unavailable",
+          "snippet": "<script lang=\"ts\" setup>\nimport StatGrid from './StatGrid.vue';\n\nconst items = [{ id: 'users', label: '账号', icon: 'user' }, { id: 'apps', label: '应用', icon: 'grid' }, { id: 'reviews', label: '审核', icon: 'shield' }];\n</script>\n\n<template>\n  <StatGrid :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport StatGrid from './StatGrid.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ id: 'users', label: '账号', icon: 'user' }, { id: 'apps', label: '应用', icon: 'grid' }, { id: 'reviews', label: '审核', icon: 'shield' }]"
+            },
+            ";\n</script>\n\n<template>\n  <StatGrid :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

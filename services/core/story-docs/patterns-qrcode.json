@@ -1,0 +1,51 @@
+{
+  "components": {
+    "patterns-qrcode": {
+      "id": "patterns-qrcode",
+      "name": "QrCode",
+      "path": "./src/components/QrCode.stories.ts",
+      "stories": {
+        "patterns-qrcode--default": {
+          "id": "patterns-qrcode--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport QrCode from './QrCode.vue';\n</script>\n\n<template>\n  <QrCode\n    errorLabel=\"无法生成二维码 · QR generation failed\"\n    label=\"示例二维码 · Example QR code\"\n    value=\"https://example.com\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport QrCode from './QrCode.vue';\n</script>\n\n<template>\n  <QrCode",
+            {
+              "kind": "attr",
+              "arg": "errorLabel",
+              "text": "\n    errorLabel=\"无法生成二维码 · QR generation failed\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"示例二维码 · Example QR code\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"https://example.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "value",
+                "label",
+                "errorLabel"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

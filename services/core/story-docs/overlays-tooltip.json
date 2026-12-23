@@ -1,0 +1,64 @@
+{
+  "components": {
+    "overlays-tooltip": {
+      "id": "overlays-tooltip",
+      "name": "Tooltip",
+      "path": "./src/components/Tooltip.stories.ts",
+      "stories": {
+        "overlays-tooltip--default": {
+          "id": "overlays-tooltip--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Tooltip from './Tooltip.vue';\n</script>\n\n<template>\n  <Tooltip text=\"鼠标悬停或键盘聚焦均可显示\"><Button variant=\"bordered\">查看提示</Button></Tooltip>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Tooltip from './Tooltip.vue';\n</script>\n\n<template>\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"鼠标悬停或键盘聚焦均可显示\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "text",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><Button variant=\"bordered\">查看提示</Button></Tooltip>\n</template>"
+          ]
+        },
+        "overlays-tooltip--long-text": {
+          "id": "overlays-tooltip--long-text",
+          "name": "Long Text",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Tooltip from './Tooltip.vue';\n</script>\n\n<template>\n  <Tooltip text=\"说明较长时应换行，不超出屏幕边缘。A long description wraps within the viewport.\"><Button variant=\"bordered\">查看提示</Button></Tooltip>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Tooltip from './Tooltip.vue';\n</script>\n\n<template>\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "text",
+              "text": " text=\"说明较长时应换行，不超出屏幕边缘。A long description wraps within the viewport.\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "text",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><Button variant=\"bordered\">查看提示</Button></Tooltip>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

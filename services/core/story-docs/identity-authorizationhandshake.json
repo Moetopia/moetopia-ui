@@ -1,0 +1,76 @@
+{
+  "components": {
+    "identity-authorizationhandshake": {
+      "id": "identity-authorizationhandshake",
+      "name": "AuthorizationHandshake",
+      "path": "./src/components/AuthorizationHandshake.stories.ts",
+      "stories": {
+        "identity-authorizationhandshake--default": {
+          "id": "identity-authorizationhandshake--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport AuthorizationHandshake from './AuthorizationHandshake.vue';\n</script>\n\n<template>\n  <AuthorizationHandshake application=\"同人图书馆\" provider=\"Moetopia\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport AuthorizationHandshake from './AuthorizationHandshake.vue';\n</script>\n\n<template>\n  <AuthorizationHandshake",
+            {
+              "kind": "attr",
+              "arg": "application",
+              "text": " application=\"同人图书馆\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "provider",
+              "text": " provider=\"Moetopia\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "application",
+                "provider"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "identity-authorizationhandshake--branded": {
+          "id": "identity-authorizationhandshake--branded",
+          "name": "Branded",
+          "snippet": "<script lang=\"ts\" setup>\nimport AuthorizationHandshake from './AuthorizationHandshake.vue';\nimport BrandMark from './BrandMark.vue';\n</script>\n\n<template>\n  <AuthorizationHandshake application=\"同人图书馆\" provider=\"Moetopia\"><template #provider><BrandMark size=\"lg\" /></template></AuthorizationHandshake>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport AuthorizationHandshake from './AuthorizationHandshake.vue';\nimport BrandMark from './BrandMark.vue';\n</script>\n\n<template>\n  <AuthorizationHandshake",
+            {
+              "kind": "attr",
+              "arg": "application",
+              "text": " application=\"同人图书馆\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "provider",
+              "text": " provider=\"Moetopia\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "application",
+                "provider"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><template #provider><BrandMark size=\"lg\" /></template></AuthorizationHandshake>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

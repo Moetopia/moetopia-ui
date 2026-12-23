@@ -1,0 +1,47 @@
+{
+  "components": {
+    "overlays-dropdown": {
+      "id": "overlays-dropdown",
+      "name": "Component",
+      "path": "./src/components/Dropdown.stories.ts",
+      "stories": {
+        "overlays-dropdown--default": {
+          "id": "overlays-dropdown--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './Dropdown.vue';\n\nconst items = [{\"id\":\"profile\",\"label\":\"个人资料\",\"icon\":\"user\"},{\"id\":\"disabled\",\"label\":\"暂不可用\",\"disabled\":true},{\"id\":\"delete\",\"label\":\"移除应用\",\"danger\":true,\"separatorBefore\":true}];\n</script>\n\n<template>\n  <Component :items=\"items\" label=\"操作菜单\"><Button variant=\"bordered\">更多操作</Button></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './Dropdown.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{\"id\":\"profile\",\"label\":\"个人资料\",\"icon\":\"user\"},{\"id\":\"disabled\",\"label\":\"暂不可用\",\"disabled\":true},{\"id\":\"delete\",\"label\":\"移除应用\",\"danger\":true,\"separatorBefore\":true}]"
+            },
+            ";\n</script>\n\n<template>\n  <Component :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"操作菜单\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "items",
+                "default",
+                "header"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><Button variant=\"bordered\">更多操作</Button></Component>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

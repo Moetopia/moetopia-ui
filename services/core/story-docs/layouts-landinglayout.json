@@ -1,0 +1,48 @@
+{
+  "components": {
+    "layouts-landinglayout": {
+      "id": "layouts-landinglayout",
+      "name": "LandingLayout",
+      "path": "./src/components/LandingLayout.stories.ts",
+      "stories": {
+        "layouts-landinglayout--default": {
+          "id": "layouts-landinglayout--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\nimport LandingLayout from './LandingLayout.vue';\nimport Link from './Link.vue';\n</script>\n\n<template>\n  <LandingLayout description=\"让用户使用同一个账号登录你的站点。\" title=\"把你的应用，接入 Moetopia。\"><template #actions><Link href=\"#guide\">阅读接入说明</Link></template><Card id=\"guide\" title=\"接入流程\">先准备应用名称、回调地址与需要的权限。</Card></LandingLayout>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\nimport LandingLayout from './LandingLayout.vue';\nimport Link from './Link.vue';\n</script>\n\n<template>\n  <LandingLayout",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"让用户使用同一个账号登录你的站点。\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"把你的应用，接入 Moetopia。\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "badge",
+                "actions",
+                "preview",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><template #actions><Link href=\"#guide\">阅读接入说明</Link></template><Card id=\"guide\" title=\"接入流程\">先准备应用名称、回调地址与需要的权限。</Card></LandingLayout>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

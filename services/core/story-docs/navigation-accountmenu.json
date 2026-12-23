@@ -1,0 +1,115 @@
+{
+  "components": {
+    "navigation-accountmenu": {
+      "id": "navigation-accountmenu",
+      "name": "AccountMenu",
+      "path": "./src/components/AccountMenu.stories.ts",
+      "stories": {
+        "navigation-accountmenu--default": {
+          "id": "navigation-accountmenu--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport AccountMenu from './AccountMenu.vue';\n\nconst items = [{ id: 'profile', label: '个人资料', icon: 'user' }, { id: 'sessions', label: '登录会话', icon: 'shield' }, { id: 'logout', label: '退出登录', icon: 'logout', danger: true, separatorBefore: true }];\n</script>\n\n<template>\n  <AccountMenu\n    email=\"preview@example.com\"\n    :items=\"items\"\n    label=\"你的账号\"\n    name=\"示例用户\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport AccountMenu from './AccountMenu.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ id: 'profile', label: '个人资料', icon: 'user' }, { id: 'sessions', label: '登录会话', icon: 'shield' }, { id: 'logout', label: '退出登录', icon: 'logout', danger: true, separatorBefore: true }]"
+            },
+            ";\n</script>\n\n<template>\n  <AccountMenu",
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email=\"preview@example.com\"",
+              "space": "\n    "
+            },
+            "\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"你的账号\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"示例用户\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "name",
+                "email",
+                "items"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        },
+        "navigation-accountmenu--unavailable-avatar": {
+          "id": "navigation-accountmenu--unavailable-avatar",
+          "name": "Unavailable Avatar",
+          "snippet": "<script lang=\"ts\" setup>\nimport AccountMenu from './AccountMenu.vue';\n\nconst items = [{ id: 'profile', label: '个人资料', icon: 'user' }, { id: 'sessions', label: '登录会话', icon: 'shield' }, { id: 'logout', label: '退出登录', icon: 'logout', danger: true, separatorBefore: true }];\n</script>\n\n<template>\n  <AccountMenu\n    email=\"preview@example.com\"\n    :items=\"items\"\n    label=\"你的账号\"\n    name=\"示例用户\"\n    src=\"/example-unavailable-avatar.png\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport AccountMenu from './AccountMenu.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ id: 'profile', label: '个人资料', icon: 'user' }, { id: 'sessions', label: '登录会话', icon: 'shield' }, { id: 'logout', label: '退出登录', icon: 'logout', danger: true, separatorBefore: true }]"
+            },
+            ";\n</script>\n\n<template>\n  <AccountMenu",
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email=\"preview@example.com\"",
+              "space": "\n    "
+            },
+            "\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"你的账号\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"示例用户\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src=\"/example-unavailable-avatar.png\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "name",
+                "email",
+                "items",
+                "src"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

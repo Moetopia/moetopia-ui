@@ -1,0 +1,14 @@
+{
+  "components": {
+    "pages-catalog": {
+      "id": "pages-catalog",
+      "name": "Catalog",
+      "path": "./src/components/Catalog.stories.ts",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/components/Catalog.stories.ts: (14:0)\n> 14 | const meta = {\n     | ^\n\n./src/components/Catalog.stories.ts:\nimport type { Meta, StoryObj } from '@storybook/vue3-vite'\nimport { ref } from 'vue'\nimport Carousel from './Carousel.vue'\nimport Lightbox from './Lightbox.vue'\nimport Timeline from './Timeline.vue'\nimport LineClamp from './LineClamp.vue'\nimport Spoiler from './Spoiler.vue'\nimport Card from './Card.vue'\nimport Badge from './Badge.vue'\nimport Button from './Button.vue'\nimport StarRating from './StarRating.vue'\nimport { galleryItems, timelineItems, synopsis } from '../story-fixtures/catalog'\n\nconst meta = {\n  title: 'Pages/Catalog',\n  tags: ['autodocs'],\n  render: () => ({\n    components: { Carousel, Lightbox, Timeline, LineClamp, Spoiler, Card, Badge, Button, StarRating },\n    setup: () => ({ galleryItems, timelineItems, synopsis, open: ref(false), index: ref(0) }),\n    template: `\n      <main class=\"moe-catalog-demo\">\n        <header class=\"flex flex-wrap items-end justify-between gap-4\">\n          <div>\n            <Badge>作品资料</Badge>\n            <h1 class=\"mt-3 text-3xl font-bold tracking-tight\">星图与远行记录</h1>\n            <p class=\"mt-2 text-sm text-muted\">插画：青羽 Sora · 企划：白夜编辑部 · 游戏与书籍信息站组合示例</p>\n          </div>\n          <Button @click=\"open = true\">放大查看</Button>\n        </header>\n        <div class=\"moe-catalog-grid\">\n          <div class=\"grid content-start gap-6\">\n            <Carousel v-model:index=\"index\" label=\"作品截图\" :items=\"galleryItems\" />\n            <Card title=\"作品简介\">\n              <LineClamp :text=\"synopsis\" :lines=\"3\" />\n              <div class=\"mt-4\">\n                <Spoiler><p>以下为终章讨论：记录者终于找到了星图的原作者。</p></Spoiler>\n              </div>\n            </Card>\n          </div>\n          <div class=\"grid content-start gap-6\">\n            <Card title=\"读者评分\">\n              <StarRating label=\"社区评分\" :model-value=\"4\" :max=\"5\" readonly />\n            </Card>\n            <Card title=\"发行记录\">\n              <Timeline label=\"发行时间线\" :items=\"timelineItems\" />\n            </Card>\n          </div>\n        </div>\n        <Lightbox v-model:open=\"open\" v-model:index=\"index\" title=\"作品截图\" :items=\"galleryItems\" />\n      </main>\n    `,\n  }),\n} satisfies Meta\nexport default meta\ntype Story = StoryObj<typeof meta>\nexport const Default: Story = {}\n"
+      }
+    }
+  }
+}

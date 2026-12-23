@@ -1,0 +1,237 @@
+{
+  "components": {
+    "foundation-icon": {
+      "id": "foundation-icon",
+      "name": "Icon",
+      "path": "./src/components/Icon.stories.ts",
+      "stories": {
+        "foundation-icon--default": {
+          "id": "foundation-icon--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon name=\"moon\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"moon\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "foundation-icon--sun": {
+          "id": "foundation-icon--sun",
+          "name": "Sun",
+          "snippet": "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon name=\"sun\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"sun\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "foundation-icon--eye": {
+          "id": "foundation-icon--eye",
+          "name": "Eye",
+          "snippet": "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon name=\"eye\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"eye\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "foundation-icon--eye-off": {
+          "id": "foundation-icon--eye-off",
+          "name": "Eye Off",
+          "snippet": "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon name=\"eye-off\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"eye-off\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "foundation-icon--arrow": {
+          "id": "foundation-icon--arrow",
+          "name": "Arrow",
+          "snippet": "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon name=\"arrow-right\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"arrow-right\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "foundation-icon--users": {
+          "id": "foundation-icon--users",
+          "name": "Users",
+          "snippet": "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon name=\"users\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"users\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "foundation-icon--key": {
+          "id": "foundation-icon--key",
+          "name": "Key",
+          "snippet": "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon name=\"key\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"key\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "foundation-icon--activity": {
+          "id": "foundation-icon--activity",
+          "name": "Activity",
+          "snippet": "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon name=\"activity\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"activity\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "foundation-icon--chart": {
+          "id": "foundation-icon--chart",
+          "name": "Chart",
+          "snippet": "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon name=\"chart\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Icon from './Icon.vue';\n</script>\n\n<template>\n  <Icon",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"chart\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

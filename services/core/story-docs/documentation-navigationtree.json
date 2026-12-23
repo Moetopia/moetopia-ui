@@ -1,0 +1,61 @@
+{
+  "components": {
+    "documentation-navigationtree": {
+      "id": "documentation-navigationtree",
+      "name": "NavigationTree",
+      "path": "./src/components/NavigationTree.stories.ts",
+      "stories": {
+        "documentation-navigationtree--default": {
+          "id": "documentation-navigationtree--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport NavigationTree from './NavigationTree.vue';\n\nconst expanded = ref(['api', 'oauth']);\n\nconst items = [{ id: 'api', label: 'API 参考', children: [{ id: 'oauth', label: 'OAuth / OIDC', children: [{ id: 'token', method: 'POST', label: '兑换令牌', description: '/oauth/token', href: '#token' }, { id: 'userinfo', method: 'GET', label: '用户资料', description: '/oauth/userinfo', href: '#userinfo' }] }] }];\n</script>\n\n<template>\n  <NavigationTree\n    active=\"token\"\n    v-model:expanded=\"expanded\"\n    :items=\"items\"\n    label=\"文档目录\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport NavigationTree from './NavigationTree.vue';\n\nconst expanded = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "expanded",
+              "text": "['api', 'oauth']"
+            },
+            ");\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{ id: 'api', label: 'API 参考', children: [{ id: 'oauth', label: 'OAuth / OIDC', children: [{ id: 'token', method: 'POST', label: '兑换令牌', description: '/oauth/token', href: '#token' }, { id: 'userinfo', method: 'GET', label: '用户资料', description: '/oauth/userinfo', href: '#userinfo' }] }] }]"
+            },
+            ";\n</script>\n\n<template>\n  <NavigationTree",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n    active=\"token\"",
+              "space": "\n    "
+            },
+            "\n    v-model:expanded=\"expanded\"\n    :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"文档目录\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "active",
+                "expanded",
+                "items"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

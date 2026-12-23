@@ -1,0 +1,88 @@
+{
+  "components": {
+    "brand-illustration": {
+      "id": "brand-illustration",
+      "name": "Component",
+      "path": "./src/components/Illustration.stories.ts",
+      "stories": {
+        "brand-illustration--default": {
+          "id": "brand-illustration--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Illustration.vue';\n</script>\n\n<template>\n  <Component name=\"auth-welcome\" size=\"hero\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Illustration.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"auth-welcome\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"hero\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "brand-illustration--gallery": {
+          "id": "brand-illustration--gallery",
+          "name": "Gallery",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "brand-illustration--desktop-only": {
+          "id": "brand-illustration--desktop-only",
+          "name": "Desktop Only",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Illustration.vue';\n</script>\n\n<template>\n  <Component desktopOnly name=\"auth-welcome\" size=\"hero\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Illustration.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "desktopOnly",
+              "text": " desktopOnly",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"auth-welcome\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"hero\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "size",
+                "desktopOnly"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

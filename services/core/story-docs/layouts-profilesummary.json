@@ -1,0 +1,52 @@
+{
+  "components": {
+    "layouts-profilesummary": {
+      "id": "layouts-profilesummary",
+      "name": "ProfileSummary",
+      "path": "./src/components/ProfileSummary.stories.ts",
+      "stories": {
+        "layouts-profilesummary--default": {
+          "id": "layouts-profilesummary--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport ProfileSummary from './ProfileSummary.vue';\n</script>\n\n<template>\n  <div style=\"max-width:304px\"><ProfileSummary\n    description=\"使用这个账号登录 Moetopia 与已接入的应用。\"\n    email=\"preview@example.com\"\n    name=\"预览用户\"\n  /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport ProfileSummary from './ProfileSummary.vue';\n</script>\n\n<template>\n  <div style=\"max-width:304px\"><ProfileSummary",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"使用这个账号登录 Moetopia 与已接入的应用。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "email",
+              "text": "\n    email=\"preview@example.com\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"预览用户\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "email",
+                "description",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  /></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

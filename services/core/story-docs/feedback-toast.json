@@ -1,0 +1,22 @@
+{
+  "components": {
+    "feedback-toast": {
+      "id": "feedback-toast",
+      "name": "Toast",
+      "path": "./src/components/Toast.stories.ts",
+      "stories": {
+        "feedback-toast--default": {
+          "id": "feedback-toast--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "feedback-toast--error": {
+          "id": "feedback-toast--error",
+          "name": "Error",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

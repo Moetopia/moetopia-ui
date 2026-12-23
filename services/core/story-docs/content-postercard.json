@@ -1,0 +1,27 @@
+{
+  "components": {
+    "content-postercard": {
+      "id": "content-postercard",
+      "name": "PosterCard",
+      "path": "./src/components/PosterCard.stories.ts",
+      "stories": {
+        "content-postercard--framed": {
+          "id": "content-postercard--framed",
+          "name": "Framed",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-postercard--blurred-spoiler": {
+          "id": "content-postercard--blurred-spoiler",
+          "name": "Blurred Spoiler",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-postercard--borderless-calendar": {
+          "id": "content-postercard--borderless-calendar",
+          "name": "Borderless Calendar",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

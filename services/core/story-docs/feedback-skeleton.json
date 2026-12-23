@@ -1,0 +1,87 @@
+{
+  "components": {
+    "feedback-skeleton": {
+      "id": "feedback-skeleton",
+      "name": "Skeleton",
+      "path": "./src/components/Skeleton.stories.ts",
+      "stories": {
+        "feedback-skeleton--default": {
+          "id": "feedback-skeleton--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Skeleton from './Skeleton.vue';\n</script>\n\n<template>\n  <div class=\"w-64\"><Skeleton shape=\"line\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Skeleton from './Skeleton.vue';\n</script>\n\n<template>\n  <div class=\"w-64\"><Skeleton",
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"line\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "shape"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        },
+        "feedback-skeleton--avatar": {
+          "id": "feedback-skeleton--avatar",
+          "name": "Avatar",
+          "snippet": "<script lang=\"ts\" setup>\nimport Skeleton from './Skeleton.vue';\n</script>\n\n<template>\n  <div class=\"w-64\"><Skeleton shape=\"avatar\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Skeleton from './Skeleton.vue';\n</script>\n\n<template>\n  <div class=\"w-64\"><Skeleton",
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"avatar\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "shape"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        },
+        "feedback-skeleton--block": {
+          "id": "feedback-skeleton--block",
+          "name": "Block",
+          "snippet": "<script lang=\"ts\" setup>\nimport Skeleton from './Skeleton.vue';\n</script>\n\n<template>\n  <div class=\"w-64\"><Skeleton shape=\"block\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Skeleton from './Skeleton.vue';\n</script>\n\n<template>\n  <div class=\"w-64\"><Skeleton",
+            {
+              "kind": "attr",
+              "arg": "shape",
+              "text": " shape=\"block\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "shape"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " /></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

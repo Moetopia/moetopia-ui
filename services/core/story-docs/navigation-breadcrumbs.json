@@ -1,0 +1,38 @@
+{
+  "components": {
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "name": "Component",
+      "path": "./src/components/Breadcrumbs.stories.ts",
+      "stories": {
+        "navigation-breadcrumbs--default": {
+          "id": "navigation-breadcrumbs--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Breadcrumbs.vue';\n\nconst items = [{\"label\":\"首页\",\"href\":\"#home\"},{\"label\":\"账号中心\",\"href\":\"#account\"},{\"label\":\"安全与登录\"}];\n</script>\n\n<template>\n  <Component :items=\"items\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Breadcrumbs.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[{\"label\":\"首页\",\"href\":\"#home\"},{\"label\":\"账号中心\",\"href\":\"#account\"},{\"label\":\"安全与登录\"}]"
+            },
+            ";\n</script>\n\n<template>\n  <Component :items=\"items\"",
+            {
+              "kind": "props",
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

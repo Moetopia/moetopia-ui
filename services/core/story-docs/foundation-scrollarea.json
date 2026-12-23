@@ -1,0 +1,45 @@
+{
+  "components": {
+    "foundation-scrollarea": {
+      "id": "foundation-scrollarea",
+      "name": "ScrollArea",
+      "path": "./src/components/ScrollArea.stories.ts",
+      "stories": {
+        "foundation-scrollarea--default": {
+          "id": "foundation-scrollarea--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport ScrollArea from './ScrollArea.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><ScrollArea height=\"240px\" label=\"示例长列表\"><ul class=\"divide-y divide-line\"><li v-for=\"index in 30\" :key=\"index\" class=\"px-4 py-3 text-sm\">示例条目 {{ index }}</li></ul></ScrollArea></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport ScrollArea from './ScrollArea.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><ScrollArea",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height=\"240px\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"示例长列表\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "height",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><ul class=\"divide-y divide-line\"><li v-for=\"index in 30\" :key=\"index\" class=\"px-4 py-3 text-sm\">示例条目 {{ index }}</li></ul></ScrollArea></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

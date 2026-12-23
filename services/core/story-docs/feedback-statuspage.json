@@ -1,0 +1,156 @@
+{
+  "components": {
+    "feedback-statuspage": {
+      "id": "feedback-statuspage",
+      "name": "Component",
+      "path": "./src/components/StatusPage.stories.ts",
+      "stories": {
+        "feedback-statuspage--not-found": {
+          "id": "feedback-statuspage--not-found",
+          "name": "Not Found",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './StatusPage.vue';\n</script>\n\n<template>\n  <Component\n    code=\"404\"\n    description=\"这个页面不存在，或地址已经改变。可以回首页重新出发。\"\n    illustration=\"not-found\"\n    title=\"好像走到未探索的地方了\"\n  ><template #header><span>Moetopia</span></template><Button>返回首页</Button></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './StatusPage.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code=\"404\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"这个页面不存在，或地址已经改变。可以回首页重新出发。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "illustration",
+              "text": "\n    illustration=\"not-found\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"好像走到未探索的地方了\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "code",
+                "title",
+                "description",
+                "illustration",
+                "header",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><template #header><span>Moetopia</span></template><Button>返回首页</Button></Component>\n</template>"
+          ]
+        },
+        "feedback-statuspage--restricted": {
+          "id": "feedback-statuspage--restricted",
+          "name": "Restricted",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './StatusPage.vue';\n</script>\n\n<template>\n  <Component\n    code=\"403\"\n    description=\"当前账号没有访问这个页面的权限。\"\n    illustration=\"access-restricted\"\n    title=\"暂时无法进入这里\"\n  ><template #header><span>Moetopia</span></template><Button>返回首页</Button></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './StatusPage.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code=\"403\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"当前账号没有访问这个页面的权限。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "illustration",
+              "text": "\n    illustration=\"access-restricted\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"暂时无法进入这里\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "code",
+                "title",
+                "description",
+                "illustration",
+                "header",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><template #header><span>Moetopia</span></template><Button>返回首页</Button></Component>\n</template>"
+          ]
+        },
+        "feedback-statuspage--unavailable": {
+          "id": "feedback-statuspage--unavailable",
+          "name": "Unavailable",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './StatusPage.vue';\n</script>\n\n<template>\n  <Component\n    code=\"503\"\n    description=\"请求未能完成，可以稍后重新尝试。\"\n    illustration=\"service-unavailable\"\n    title=\"暂时没能打开这个页面\"\n  ><template #header><span>Moetopia</span></template><Button>返回首页</Button></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './StatusPage.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code=\"503\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"请求未能完成，可以稍后重新尝试。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "illustration",
+              "text": "\n    illustration=\"service-unavailable\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"暂时没能打开这个页面\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "code",
+                "title",
+                "description",
+                "illustration",
+                "header",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><template #header><span>Moetopia</span></template><Button>返回首页</Button></Component>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

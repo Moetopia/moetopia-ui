@@ -1,0 +1,71 @@
+{
+  "components": {
+    "foundation-link": {
+      "id": "foundation-link",
+      "name": "Component",
+      "path": "./src/components/Link.stories.ts",
+      "stories": {
+        "foundation-link--default": {
+          "id": "foundation-link--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Link.vue';\n</script>\n\n<template>\n  <Component href=\"#example\">查看指南</Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Link.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#example\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "href",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">查看指南</Component>\n</template>"
+          ]
+        },
+        "foundation-link--external": {
+          "id": "foundation-link--external",
+          "name": "External",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Link.vue';\n</script>\n\n<template>\n  <Component external href=\"https://ui.kungal.com\">查看指南</Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Component from './Link.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "external",
+              "text": " external",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"https://ui.kungal.com\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "href",
+                "external",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            ">查看指南</Component>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

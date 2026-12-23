@@ -1,0 +1,89 @@
+{
+  "components": {
+    "overlays-drawer": {
+      "id": "overlays-drawer",
+      "name": "Component",
+      "path": "./src/components/Drawer.stories.ts",
+      "stories": {
+        "overlays-drawer--default": {
+          "id": "overlays-drawer--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './Drawer.vue';\n</script>\n\n<template>\n  <Component description=\"保留当前页面上下文。\" title=\"应用详情\"><template #trigger><Button variant=\"bordered\">打开抽屉</Button></template><p class=\"text-sm leading-7\">抽屉内容可滚动，Escape 关闭，焦点返回触发按钮。</p><template #footer=\"{ close }\"><Button @click=\"close\">完成</Button></template></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './Drawer.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"保留当前页面上下文。\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"应用详情\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "trigger",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><template #trigger><Button variant=\"bordered\">打开抽屉</Button></template><p class=\"text-sm leading-7\">抽屉内容可滚动，Escape 关闭，焦点返回触发按钮。</p><template #footer=\"{ close }\"><Button @click=\"close\">完成</Button></template></Component>\n</template>"
+          ]
+        },
+        "overlays-drawer--left": {
+          "id": "overlays-drawer--left",
+          "name": "Left",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './Drawer.vue';\n</script>\n\n<template>\n  <Component description=\"保留当前页面上下文。\" side=\"left\" title=\"应用详情\"><template #trigger><Button variant=\"bordered\">打开抽屉</Button></template><p class=\"text-sm leading-7\">抽屉内容可滚动，Escape 关闭，焦点返回触发按钮。</p><template #footer=\"{ close }\"><Button @click=\"close\">完成</Button></template></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './Drawer.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"保留当前页面上下文。\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"left\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"应用详情\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "side",
+                "trigger",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><template #trigger><Button variant=\"bordered\">打开抽屉</Button></template><p class=\"text-sm leading-7\">抽屉内容可滚动，Escape 关闭，焦点返回触发按钮。</p><template #footer=\"{ close }\"><Button @click=\"close\">完成</Button></template></Component>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

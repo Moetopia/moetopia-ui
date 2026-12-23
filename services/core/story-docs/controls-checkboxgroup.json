@@ -1,0 +1,27 @@
+{
+  "components": {
+    "controls-checkboxgroup": {
+      "id": "controls-checkboxgroup",
+      "name": "Component",
+      "path": "./src/components/CheckboxGroup.stories.ts",
+      "stories": {
+        "controls-checkboxgroup--default": {
+          "id": "controls-checkboxgroup--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-checkboxgroup--disabled": {
+          "id": "controls-checkboxgroup--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-checkboxgroup--cards": {
+          "id": "controls-checkboxgroup--cards",
+          "name": "Cards",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

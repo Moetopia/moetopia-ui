@@ -1,0 +1,193 @@
+{
+  "components": {
+    "content-markdowneditor": {
+      "id": "content-markdowneditor",
+      "name": "MarkdownEditor",
+      "path": "./src/components/MarkdownEditor.stories.ts",
+      "stories": {
+        "content-markdowneditor--default": {
+          "id": "content-markdowneditor--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-markdowneditor--entity-injection": {
+          "id": "content-markdowneditor--entity-injection",
+          "name": "Entity Injection",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-markdowneditor--error-and-retry": {
+          "id": "content-markdowneditor--error-and-retry",
+          "name": "Error And Retry",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-markdowneditor--async-safety": {
+          "id": "content-markdowneditor--async-safety",
+          "name": "Async Safety",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        },
+        "content-markdowneditor--pagination": {
+          "id": "content-markdowneditor--pagination",
+          "name": "Pagination",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-markdowneditor--external-update": {
+          "id": "content-markdowneditor--external-update",
+          "name": "External Update",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-markdowneditor--empty": {
+          "id": "content-markdowneditor--empty",
+          "name": "Empty",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-markdowneditor--lifecycle": {
+          "id": "content-markdowneditor--lifecycle",
+          "name": "Lifecycle",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport Button from './Button.vue';\nimport MarkdownEditor from './MarkdownEditor.vue';\n\nconst entityKinds = [{ key: 'docs', label: '引用文档' }];\n\nconst modelValue = ref('Hello world');\n\nconst serializeEntity = (item, kind) => `[[${kind}:${item.key}]] `;\n\nconst visible = ref(true)\nconst started = ref(0)\nconst aborted = ref(0)\nconst submits = ref(0)\nconst search: MoeEditorEntitySearch = ({ signal }) => new Promise(resolve => {\n  started.value++\n  signal.addEventListener('abort', () => { aborted.value++; resolve({ items: [] }) }, { once: true })\n})\n</script>\n\n<template>\n  <form @submit.prevent=\"submits++\"><MarkdownEditor\n    v-if=\"visible\"\n    :debounceMs=\"0\"\n    :entityKinds=\"entityKinds\"\n    label=\"正文\"\n    v-model=\"modelValue\"\n    :serializeEntity=\"serializeEntity\"\n    :search-entities=\"search\"\n  /><Button @click=\"visible = false\">移除编辑器</Button></form><output aria-label=\"请求已开始\">{{ started }}</output><output aria-label=\"请求已取消\">{{ aborted }}</output><output aria-label=\"表单提交次数\">{{ submits }}</output>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport Button from './Button.vue';\nimport MarkdownEditor from './MarkdownEditor.vue';\n\nconst entityKinds = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "entityKinds",
+              "text": "[{ key: 'docs', label: '引用文档' }]"
+            },
+            ";\n\nconst modelValue = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "modelValue",
+              "text": "'Hello world'"
+            },
+            ");\n\nconst serializeEntity = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "serializeEntity",
+              "text": "(item, kind) => `[[${kind}:${item.key}]] `"
+            },
+            ";\n\nconst visible = ref(true)\nconst started = ref(0)\nconst aborted = ref(0)\nconst submits = ref(0)\nconst search: MoeEditorEntitySearch = ({ signal }) => new Promise(resolve => {\n  started.value++\n  signal.addEventListener('abort', () => { aborted.value++; resolve({ items: [] }) }, { once: true })\n})\n</script>\n\n<template>\n  <form @submit.prevent=\"submits++\"><MarkdownEditor\n    v-if=\"visible\"",
+            {
+              "kind": "attr",
+              "arg": "debounceMs",
+              "text": "\n    :debounceMs=\"0\"",
+              "space": "\n    "
+            },
+            "\n    :entityKinds=\"entityKinds\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"正文\"",
+              "space": "\n    "
+            },
+            "\n    v-model=\"modelValue\"\n    :serializeEntity=\"serializeEntity\"",
+            {
+              "kind": "props",
+              "except": [
+                "search-entities",
+                "searchEntities",
+                "label",
+                "modelValue",
+                "debounceMs",
+                "entityKinds",
+                "serializeEntity",
+                "actions",
+                "entity",
+                "preview"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    :search-entities=\"search\"\n  /><Button @click=\"visible = false\">移除编辑器</Button></form><output aria-label=\"请求已开始\">{{ started }}</output><output aria-label=\"请求已取消\">{{ aborted }}</output><output aria-label=\"表单提交次数\">{{ submits }}</output>\n</template>"
+          ],
+          "warning": "Incomplete snippet: `searchEntities: async ({ query }) => ({ items: entities.filter(item => !query || item.label.toLowerCase().includes(query.toLowerCase())) })`, `entities` could not be resolved statically."
+        },
+        "content-markdowneditor--serialize-failure": {
+          "id": "content-markdowneditor--serialize-failure",
+          "name": "Serialize Failure",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-markdowneditor--readonly": {
+          "id": "content-markdowneditor--readonly",
+          "name": "Readonly",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-markdowneditor--disabled": {
+          "id": "content-markdowneditor--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "content-markdowneditor--safe-fallback": {
+          "id": "content-markdowneditor--safe-fallback",
+          "name": "Safe Fallback",
+          "snippet": "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MarkdownEditor from './MarkdownEditor.vue';\n\nconst entityKinds = [];\n\nconst modelValue = ref('<img src=x onerror=\"alert(1)\"> **纯文本**');\n\nconst serializeEntity = (item, kind) => `[[${kind}:${item.key}]] `;\n</script>\n\n<template>\n  <MarkdownEditor\n    :debounceMs=\"0\"\n    :entityKinds=\"entityKinds\"\n    label=\"正文\"\n    v-model=\"modelValue\"\n    :serializeEntity=\"serializeEntity\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { ref } from \"vue\";\nimport MarkdownEditor from './MarkdownEditor.vue';\n\nconst entityKinds = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "entityKinds",
+              "text": "[]"
+            },
+            ";\n\nconst modelValue = ref(",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "modelValue",
+              "text": "'<img src=x onerror=\"alert(1)\"> **纯文本**'"
+            },
+            ");\n\nconst serializeEntity = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "serializeEntity",
+              "text": "(item, kind) => `[[${kind}:${item.key}]] `"
+            },
+            ";\n</script>\n\n<template>\n  <MarkdownEditor",
+            {
+              "kind": "attr",
+              "arg": "debounceMs",
+              "text": "\n    :debounceMs=\"0\"",
+              "space": "\n    "
+            },
+            "\n    :entityKinds=\"entityKinds\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"正文\"",
+              "space": "\n    "
+            },
+            "\n    v-model=\"modelValue\"\n    :serializeEntity=\"serializeEntity\"",
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "modelValue",
+                "debounceMs",
+                "entityKinds",
+                "serializeEntity",
+                "actions",
+                "entity",
+                "preview"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ],
+          "warning": "Incomplete snippet: `searchEntities: async ({ query }) => ({ items: entities.filter(item => !query || item.label.toLowerCase().includes(query.toLowerCase())) })`, `entities` could not be resolved statically."
+        },
+        "content-markdowneditor--narrow": {
+          "id": "content-markdowneditor--narrow",
+          "name": "Narrow",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

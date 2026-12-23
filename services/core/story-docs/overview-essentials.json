@@ -1,0 +1,29 @@
+{
+  "components": {
+    "overview-essentials": {
+      "id": "overview-essentials",
+      "name": "EssentialsGallery",
+      "path": "./src/stories/Essentials.stories.ts",
+      "stories": {
+        "overview-essentials--default": {
+          "id": "overview-essentials--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport EssentialsGallery from './EssentialsGallery.vue';\n</script>\n\n<template>\n  <EssentialsGallery />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport EssentialsGallery from './EssentialsGallery.vue';\n</script>\n\n<template>\n  <EssentialsGallery",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,54 @@
+{
+  "components": {
+    "foundation-dialog": {
+      "id": "foundation-dialog",
+      "name": "Dialog",
+      "path": "./src/components/Dialog.stories.ts",
+      "stories": {
+        "foundation-dialog--default": {
+          "id": "foundation-dialog--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Dialog from './Dialog.vue';\n</script>\n\n<template>\n  <Dialog\n    closeLabel=\"关闭 · Close\"\n    description=\"请确认应用请求的权限。Review the permissions requested by this application.\"\n    title=\"授权说明 · Authorization\"\n  ><template #trigger><Button>打开 · Open</Button></template></Dialog>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Dialog from './Dialog.vue';\n</script>\n\n<template>\n  <Dialog",
+            {
+              "kind": "attr",
+              "arg": "closeLabel",
+              "text": "\n    closeLabel=\"关闭 · Close\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"请确认应用请求的权限。Review the permissions requested by this application.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"授权说明 · Authorization\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "closeLabel",
+                "trigger",
+                "default",
+                "footer"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><template #trigger><Button>打开 · Open</Button></template></Dialog>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

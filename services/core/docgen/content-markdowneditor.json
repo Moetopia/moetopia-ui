@@ -1,0 +1,963 @@
+{
+  "components": {
+    "content-markdowneditor": {
+      "id": "content-markdowneditor",
+      "name": "MarkdownEditor",
+      "path": "./src/components/MarkdownEditor.stories.ts",
+      "jsDocTags": {},
+      "vueComponentMeta": {
+        "exportName": "default",
+        "displayName": "MarkdownEditor",
+        "type": 1,
+        "props": [
+          {
+            "name": "label",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": true,
+            "type": "string",
+            "schema": "string",
+            "declarations": []
+          },
+          {
+            "name": "placeholder",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "description",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "error",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "disabled",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "boolean | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "boolean | undefined",
+              "schema": [
+                "undefined",
+                "false",
+                "true"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "readonly",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "boolean | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "boolean | undefined",
+              "schema": [
+                "undefined",
+                "false",
+                "true"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "rows",
+            "global": false,
+            "default": "8",
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "number | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "number | undefined",
+              "schema": [
+                "undefined",
+                "number"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "entityKinds",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "MoeEditorEntityKind[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "MoeEditorEntityKind[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "array",
+                  "type": "MoeEditorEntityKind[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "searchEntities",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "MoeEditorEntitySearch | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "MoeEditorEntitySearch | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(request: MoeEditorSearchRequest): Promise<MoeEditorSearchResult>"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "serializeEntity",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "MoeEditorEntitySerializer | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "MoeEditorEntitySerializer | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(item: MoeEditorEntity, kind: string): string"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "debounceMs",
+            "global": false,
+            "default": "150",
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "number | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "number | undefined",
+              "schema": [
+                "undefined",
+                "number"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "labels",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "Partial<MoeMarkdownEditorLabels> | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "Partial<MoeMarkdownEditorLabels> | undefined",
+              "schema": [
+                "undefined",
+                "Partial<MoeMarkdownEditorLabels>"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "countLabel",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "((count: number) => string) | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "((count: number) => string) | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(count: number): string"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "modelValue",
+            "global": false,
+            "default": "\"\"",
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "mode",
+            "global": false,
+            "default": "\"split\"",
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "MoeEditorMode | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "MoeEditorMode | undefined",
+              "schema": [
+                "undefined",
+                "\"write\"",
+                "\"split\"",
+                "\"preview\""
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "key",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "PropertyKey | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "PropertyKey | undefined",
+              "schema": [
+                "undefined",
+                "string",
+                "number",
+                "symbol"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "ref",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeRef | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeRef | undefined",
+              "schema": [
+                "undefined",
+                "string",
+                "Ref<any, any>",
+                {
+                  "kind": "event",
+                  "type": "(ref: Element | ComponentPublicInstance<{}, {}, {}, {}, {}, {}, {}, {}, false, ComponentOptionsBase<any, any, any, any, any, any, any, any, any, {}, {}, string, {}, {}, {}, string, ComponentProvideOptions>, ... 4 more ..., any> | null, refs: Record<...>): void"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "ref_for",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "boolean | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "boolean | undefined",
+              "schema": [
+                "undefined",
+                "false",
+                "true"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "ref_key",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:beforeMount",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:mounted",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:beforeUpdate",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>, oldVNode: VNode<RendererNode, RendererElement, { ...; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeUpdateHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:updated",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeUpdateHook | VNodeUpdateHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>, oldVNode: VNode<RendererNode, RendererElement, { ...; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeUpdateHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:beforeUnmount",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "onVue:unmounted",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "VNodeMountHook | VNodeMountHook[] | undefined",
+              "schema": [
+                "undefined",
+                {
+                  "kind": "event",
+                  "type": "(vnode: VNode<RendererNode, RendererElement, { [key: string]: any; }>): void"
+                },
+                {
+                  "kind": "array",
+                  "type": "VNodeMountHook[]"
+                }
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "class",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "unknown",
+            "schema": "unknown",
+            "declarations": []
+          },
+          {
+            "name": "style",
+            "global": true,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "unknown",
+            "schema": "unknown",
+            "declarations": []
+          }
+        ],
+        "events": [
+          {
+            "name": "update:modelValue",
+            "description": "",
+            "tags": [],
+            "type": "[value: string]",
+            "signature": "(event: \"update:modelValue\", value: string): void",
+            "schema": [
+              "string"
+            ],
+            "declarations": []
+          },
+          {
+            "name": "update:mode",
+            "description": "",
+            "tags": [],
+            "type": "[value: MoeEditorMode]",
+            "signature": "(event: \"update:mode\", value: MoeEditorMode): void",
+            "schema": [
+              {
+                "kind": "enum",
+                "type": "MoeEditorMode",
+                "schema": [
+                  "\"write\"",
+                  "\"split\"",
+                  "\"preview\""
+                ]
+              }
+            ],
+            "declarations": []
+          }
+        ],
+        "slots": [
+          {
+            "name": "actions",
+            "type": "{ insertText: (text: string) => Promise<void>; disabled: boolean; }",
+            "description": "",
+            "tags": [],
+            "schema": {
+              "kind": "object",
+              "type": "{ insertText: (text: string) => Promise<void>; disabled: boolean; }"
+            },
+            "declarations": []
+          },
+          {
+            "name": "entity",
+            "type": "{ item: { key: string; label: string; description?: string | undefined; }; kind: string; }",
+            "description": "",
+            "tags": [],
+            "schema": {
+              "kind": "object",
+              "type": "{ item: { key: string; label: string; description?: string | undefined; }; kind: string; }"
+            },
+            "declarations": []
+          },
+          {
+            "name": "preview",
+            "type": "{ source: string; }",
+            "description": "",
+            "tags": [],
+            "schema": {
+              "kind": "object",
+              "type": "{ source: string; }"
+            },
+            "declarations": []
+          }
+        ],
+        "exposed": [
+          {
+            "name": "focus",
+            "type": "() => void | undefined",
+            "description": "",
+            "tags": [],
+            "schema": {
+              "kind": "event",
+              "type": "(): void | undefined"
+            },
+            "declarations": []
+          },
+          {
+            "name": "insertText",
+            "type": "(text: string) => Promise<void>",
+            "description": "",
+            "tags": [],
+            "schema": {
+              "kind": "event",
+              "type": "(text: string): Promise<void>"
+            },
+            "declarations": []
+          }
+        ],
+        "sourceFiles": "src/components/MarkdownEditor.vue"
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "category": "props"
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "category": "props"
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "category": "props"
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "category": "props"
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "category": "props"
+          }
+        },
+        "readonly": {
+          "name": "readonly",
+          "description": "",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "category": "props"
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "8"
+            },
+            "category": "props"
+          }
+        },
+        "entityKinds": {
+          "name": "entityKinds",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "MoeEditorEntityKind[] | undefined",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "MoeEditorEntityKind[]"
+            },
+            "category": "props"
+          }
+        },
+        "searchEntities": {
+          "name": "searchEntities",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "MoeEditorEntitySearch | undefined",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "MoeEditorEntitySearch"
+            },
+            "category": "props"
+          }
+        },
+        "serializeEntity": {
+          "name": "serializeEntity",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "MoeEditorEntitySerializer | undefined",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "MoeEditorEntitySerializer"
+            },
+            "category": "props"
+          }
+        },
+        "debounceMs": {
+          "name": "debounceMs",
+          "description": "",
+          "type": {
+            "name": "number",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "150"
+            },
+            "category": "props"
+          }
+        },
+        "labels": {
+          "name": "labels",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "Partial<MoeMarkdownEditorLabels> | undefined",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<MoeMarkdownEditorLabels>"
+            },
+            "category": "props"
+          }
+        },
+        "countLabel": {
+          "name": "countLabel",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "((count: number) => string) | undefined",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "((count: number) => string)"
+            },
+            "category": "props"
+          }
+        },
+        "modelValue": {
+          "name": "modelValue",
+          "description": "",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            },
+            "category": "props"
+          }
+        },
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "name": "enum",
+            "value": [
+              "write",
+              "split",
+              "preview"
+            ],
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "MoeEditorMode"
+            },
+            "defaultValue": {
+              "summary": "\"split\""
+            },
+            "category": "props"
+          }
+        },
+        "update:modelValue": {
+          "name": "update:modelValue",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "[value: string]"
+          },
+          "table": {
+            "type": {
+              "summary": "[value: string]"
+            },
+            "category": "events"
+          },
+          "control": {
+            "disable": true
+          }
+        },
+        "update:mode": {
+          "name": "update:mode",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "[value: MoeEditorMode]"
+          },
+          "table": {
+            "type": {
+              "summary": "[value: MoeEditorMode]"
+            },
+            "category": "events"
+          },
+          "control": {
+            "disable": true
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "{ insertText: (text: string) => Promise<void>; disabled: boolean; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ insertText: (text: string) => Promise<void>; disabled: boolean; }"
+            },
+            "category": "slots"
+          }
+        },
+        "entity": {
+          "name": "entity",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "{ item: { key: string; label: string; description?: string | undefined; }; kind: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ item: { key: string; label: string; description?: string; }; kind: string; }"
+            },
+            "category": "slots"
+          }
+        },
+        "preview": {
+          "name": "preview",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "{ source: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ source: string; }"
+            },
+            "category": "slots"
+          }
+        },
+        "focus": {
+          "name": "focus",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "() => void | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            },
+            "category": "exposed"
+          },
+          "control": {
+            "disable": true
+          }
+        },
+        "insertText": {
+          "name": "insertText",
+          "description": "",
+          "type": {
+            "name": "other",
+            "value": "(text: string) => Promise<void>"
+          },
+          "table": {
+            "type": {
+              "summary": "(text: string) => Promise<void>"
+            },
+            "category": "exposed"
+          },
+          "control": {
+            "disable": true
+          }
+        }
+      },
+      "apiDescription": "## Models\n\nTwo-way bindings. Bind each one with the `v-model` syntax shown next to it — do not pass the prop and listen to its `update:` event separately.\n\n```\nexport type MarkdownEditorModels = {\n  /** @default \"\" */\n  modelValue?: string; // v-model=\"...\"\n  /** @default \"split\" */\n  mode?: MoeEditorMode; // v-model:mode=\"...\"\n}\n```\n\n## Props\n\n```\nexport type MarkdownEditorProps = {\n  label: string;\n  placeholder?: string;\n  description?: string;\n  error?: string;\n  disabled?: boolean;\n  readonly?: boolean;\n  /** @default 8 */\n  rows?: number;\n  entityKinds?: MoeEditorEntityKind[];\n  searchEntities?: MoeEditorEntitySearch;\n  serializeEntity?: MoeEditorEntitySerializer;\n  /** @default 150 */\n  debounceMs?: number;\n  labels?: Partial<MoeMarkdownEditorLabels>;\n  countLabel?: ((count: number) => string);\n}\n```\n\n## Events\n\n```\nexport type MarkdownEditorEvents = {\n  \"update:modelValue\": [value: string];\n  \"update:mode\": [value: MoeEditorMode];\n}\n```\n\n## Slots\n\nEach slot is typed with the props it passes to its content.\n\n```\nexport type MarkdownEditorSlots = {\n  actions: { insertText: (text: string) => Promise<void>; disabled: boolean; };\n  entity: { item: { key: string; label: string; description?: string | undefined; }; kind: string; };\n  preview: { source: string; };\n}\n```\n\n## Exposed\n\nAvailable on the component instance through a template ref.\n\n```\nexport type MarkdownEditorExposed = {\n  focus: () => void | undefined;\n  insertText: (text: string) => Promise<void>;\n}\n```",
+      "renderer": "vue3"
+    }
+  }
+}

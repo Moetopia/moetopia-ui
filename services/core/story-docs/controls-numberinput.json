@@ -1,0 +1,27 @@
+{
+  "components": {
+    "controls-numberinput": {
+      "id": "controls-numberinput",
+      "name": "Component",
+      "path": "./src/components/NumberInput.stories.ts",
+      "stories": {
+        "controls-numberinput--default": {
+          "id": "controls-numberinput--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-numberinput--disabled": {
+          "id": "controls-numberinput--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-numberinput--error": {
+          "id": "controls-numberinput--error",
+          "name": "Error",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

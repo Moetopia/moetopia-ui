@@ -1,0 +1,110 @@
+{
+  "components": {
+    "feedback-card": {
+      "id": "feedback-card",
+      "name": "Card",
+      "path": "./src/components/Card.stories.ts",
+      "stories": {
+        "feedback-card--default": {
+          "id": "feedback-card--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\n</script>\n\n<template>\n  <Card description=\"独立的标题、内容和操作区域。\" title=\"应用资料\"><p class=\"text-sm\">这里是展示内容。</p></Card>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\n</script>\n\n<template>\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"独立的标题、内容和操作区域。\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"应用资料\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "header",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><p class=\"text-sm\">这里是展示内容。</p></Card>\n</template>"
+          ]
+        },
+        "feedback-card--plain": {
+          "id": "feedback-card--plain",
+          "name": "Plain",
+          "snippet": "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\n</script>\n\n<template>\n  <Card><p class=\"text-sm\">这里是展示内容。</p></Card>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\n</script>\n\n<template>\n  <Card",
+            {
+              "kind": "props",
+              "except": [
+                "header",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><p class=\"text-sm\">这里是展示内容。</p></Card>\n</template>"
+          ]
+        },
+        "feedback-card--form": {
+          "id": "feedback-card--form",
+          "name": "Form",
+          "snippet": "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\n</script>\n\n<template>\n  <Card description=\"表单分区使用内嵌标题，不额外分隔标题栏。\" layout=\"form\" title=\"基本资料\"><p class=\"text-sm\">这里是展示内容。</p></Card>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Card from './Card.vue';\n</script>\n\n<template>\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"表单分区使用内嵌标题，不额外分隔标题栏。\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": " layout=\"form\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"基本资料\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "layout",
+                "header",
+                "default",
+                "footer"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><p class=\"text-sm\">这里是展示内容。</p></Card>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "content-checkincard": {
+      "id": "content-checkincard",
+      "name": "CheckinCard",
+      "path": "./src/components/CheckinCard.stories.ts",
+      "stories": {
+        "content-checkincard--default": {
+          "id": "content-checkincard--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` function could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

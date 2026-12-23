@@ -1,0 +1,27 @@
+{
+  "components": {
+    "controls-checkbox": {
+      "id": "controls-checkbox",
+      "name": "Checkbox",
+      "path": "./src/components/Checkbox.stories.ts",
+      "stories": {
+        "controls-checkbox--default": {
+          "id": "controls-checkbox--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-checkbox--disabled": {
+          "id": "controls-checkbox--disabled",
+          "name": "Disabled",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        },
+        "controls-checkbox--indeterminate": {
+          "id": "controls-checkbox--indeterminate",
+          "name": "Indeterminate",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

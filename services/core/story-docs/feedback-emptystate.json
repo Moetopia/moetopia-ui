@@ -1,0 +1,132 @@
+{
+  "components": {
+    "feedback-emptystate": {
+      "id": "feedback-emptystate",
+      "name": "Component",
+      "path": "./src/components/EmptyState.stories.ts",
+      "stories": {
+        "feedback-emptystate--default": {
+          "id": "feedback-emptystate--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './EmptyState.vue';\n</script>\n\n<template>\n  <Component description=\"创建第一个应用，开始接入 Moetopia。\" title=\"还没有创建应用\"><Button size=\"sm\">创建应用</Button></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './EmptyState.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": " description=\"创建第一个应用，开始接入 Moetopia。\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"还没有创建应用\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "default"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            "><Button size=\"sm\">创建应用</Button></Component>\n</template>"
+          ]
+        },
+        "feedback-emptystate--illustrated": {
+          "id": "feedback-emptystate--illustrated",
+          "name": "Illustrated",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './EmptyState.vue';\n</script>\n\n<template>\n  <Component\n    description=\"创建第一个应用，开始接入 Moetopia。\"\n    illustration=\"no-applications\"\n    title=\"还没有创建应用\"\n  ><Button size=\"sm\">创建应用</Button></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './EmptyState.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"创建第一个应用，开始接入 Moetopia。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "illustration",
+              "text": "\n    illustration=\"no-applications\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"还没有创建应用\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "illustration",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><Button size=\"sm\">创建应用</Button></Component>\n</template>"
+          ]
+        },
+        "feedback-emptystate--no-results": {
+          "id": "feedback-emptystate--no-results",
+          "name": "No Results",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './EmptyState.vue';\n</script>\n\n<template>\n  <Component\n    description=\"试试其他搜索条件。\"\n    illustration=\"no-results\"\n    illustrationSize=\"sm\"\n    title=\"没有匹配的结果\"\n  ><Button size=\"sm\">创建应用</Button></Component>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from './Button.vue';\nimport Component from './EmptyState.vue';\n</script>\n\n<template>\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"试试其他搜索条件。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "illustration",
+              "text": "\n    illustration=\"no-results\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "illustrationSize",
+              "text": "\n    illustrationSize=\"sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"没有匹配的结果\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "title",
+                "description",
+                "illustration",
+                "illustrationSize",
+                "default"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  ><Button size=\"sm\">创建应用</Button></Component>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

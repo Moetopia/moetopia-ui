@@ -1,0 +1,14 @@
+{
+  "components": {
+    "feedback-table": {
+      "id": "feedback-table",
+      "name": "Table",
+      "path": "./src/components/Table.stories.ts",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/components/Table.stories.ts: (3:0)\n> 3 | const meta = {\n    | ^\n\n./src/components/Table.stories.ts:\nimport type { Meta, StoryObj } from '@storybook/vue3-vite'\nimport Table from './Table.vue'\nconst meta = {\n  title: 'Feedback/Table', tags: ['autodocs'], args: { loading: false, empty: false },\n  render: args => ({ components: { Table }, setup: () => ({ args, columns: [{ key: 'name', label: '名称' }, { key: 'status', label: '状态' }], rows: [{ id: '1', name: '示例应用', status: '已批准' }, { id: '2', name: '开发预览', status: '审核中' }] }), template: '<Table caption=\"应用列表\" row-key=\"id\" :columns=\"columns\" :rows=\"args.empty ? [] : rows\" :loading=\"args.loading\" empty-title=\"还没有应用\" empty-description=\"创建应用后会显示在这里。\" />' }),\n} satisfies Meta<{ loading: boolean; empty: boolean }>\nexport default meta\ntype Story = StoryObj<typeof meta>\nexport const Default: Story = {}\nexport const Empty: Story = { args: { empty: true } }\nexport const Loading: Story = { args: { loading: true } }\n"
+      }
+    }
+  }
+}

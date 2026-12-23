@@ -1,0 +1,139 @@
+{
+  "components": {
+    "media-carousel": {
+      "id": "media-carousel",
+      "name": "Carousel",
+      "path": "./src/components/Carousel.stories.ts",
+      "stories": {
+        "media-carousel--default": {
+          "id": "media-carousel--default",
+          "name": "Default",
+          "snippet": "<script lang=\"ts\" setup>\nimport Carousel from './Carousel.vue';\n</script>\n\n<template>\n  <Carousel label=\"游戏截图\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Carousel from './Carousel.vue';\n</script>\n\n<template>\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"游戏截图\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "default",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "default",
+                "actions"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Carousel",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: galleryItems` could not be resolved statically."
+        },
+        "media-carousel--empty": {
+          "id": "media-carousel--empty",
+          "name": "Empty",
+          "snippet": "<script lang=\"ts\" setup>\nimport Carousel from './Carousel.vue';\n\nconst items = [];\n</script>\n\n<template>\n  <Carousel :items=\"items\" label=\"游戏截图\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Carousel from './Carousel.vue';\n\nconst items = ",
+            {
+              "kind": "value",
+              "in": "script",
+              "arg": "items",
+              "text": "[]"
+            },
+            ";\n</script>\n\n<template>\n  <Carousel :items=\"items\"",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"游戏截图\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "items",
+                "default",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "default",
+                "actions"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Carousel",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ]
+        },
+        "media-carousel--single": {
+          "id": "media-carousel--single",
+          "name": "Single",
+          "snippet": "<script lang=\"ts\" setup>\nimport Carousel from './Carousel.vue';\n</script>\n\n<template>\n  <Carousel label=\"游戏截图\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Carousel from './Carousel.vue';\n</script>\n\n<template>\n  <Carousel",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"游戏截图\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "label",
+                "default",
+                "actions"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            {
+              "kind": "slots",
+              "slots": [
+                "default",
+                "actions"
+              ],
+              "indent": "    ",
+              "spread": true,
+              "tag": "Carousel",
+              "closing": " />",
+              "text": " />"
+            },
+            "\n</template>"
+          ],
+          "warning": "Incomplete snippet: `items: galleryItems.slice(0, 1)` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

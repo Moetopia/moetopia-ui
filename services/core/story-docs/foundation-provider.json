@@ -1,0 +1,17 @@
+{
+  "components": {
+    "foundation-provider": {
+      "id": "foundation-provider",
+      "name": "Provider",
+      "path": "./src/components/Provider.stories.ts",
+      "stories": {
+        "foundation-provider--default": {
+          "id": "foundation-provider--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

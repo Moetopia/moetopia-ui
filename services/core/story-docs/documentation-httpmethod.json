@@ -1,0 +1,87 @@
+{
+  "components": {
+    "documentation-httpmethod": {
+      "id": "documentation-httpmethod",
+      "name": "HttpMethod",
+      "path": "./src/components/HttpMethod.stories.ts",
+      "stories": {
+        "documentation-httpmethod--get": {
+          "id": "documentation-httpmethod--get",
+          "name": "Get",
+          "snippet": "<script lang=\"ts\" setup>\nimport HttpMethod from './HttpMethod.vue';\n</script>\n\n<template>\n  <HttpMethod method=\"GET\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport HttpMethod from './HttpMethod.vue';\n</script>\n\n<template>\n  <HttpMethod",
+            {
+              "kind": "attr",
+              "arg": "method",
+              "text": " method=\"GET\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "method"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "documentation-httpmethod--post": {
+          "id": "documentation-httpmethod--post",
+          "name": "Post",
+          "snippet": "<script lang=\"ts\" setup>\nimport HttpMethod from './HttpMethod.vue';\n</script>\n\n<template>\n  <HttpMethod method=\"POST\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport HttpMethod from './HttpMethod.vue';\n</script>\n\n<template>\n  <HttpMethod",
+            {
+              "kind": "attr",
+              "arg": "method",
+              "text": " method=\"POST\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "method"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "documentation-httpmethod--delete": {
+          "id": "documentation-httpmethod--delete",
+          "name": "Delete",
+          "snippet": "<script lang=\"ts\" setup>\nimport HttpMethod from './HttpMethod.vue';\n</script>\n\n<template>\n  <HttpMethod method=\"DELETE\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport HttpMethod from './HttpMethod.vue';\n</script>\n\n<template>\n  <HttpMethod",
+            {
+              "kind": "attr",
+              "arg": "method",
+              "text": " method=\"DELETE\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "method"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

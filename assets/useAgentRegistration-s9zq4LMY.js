@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";function t(e,t,n,r,a){i.root?.(e,t,n,r,a)}function n(e,t,n,r){i.item?.(e,t,n,r)}var r,i;function a(){return(a=e((()=>{r=Symbol.for(`reka-ui:agent`),i=globalThis[r]||={}})))()}export{t as i,a as n,n as r,i as t};

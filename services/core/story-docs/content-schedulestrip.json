@@ -1,0 +1,17 @@
+{
+  "components": {
+    "content-schedulestrip": {
+      "id": "content-schedulestrip",
+      "name": "ScheduleStrip",
+      "path": "./src/components/ScheduleStrip.stories.ts",
+      "stories": {
+        "content-schedulestrip--default": {
+          "id": "content-schedulestrip--default",
+          "name": "Default",
+          "warning": "No static snippet: the `setup` return value could not be read statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
