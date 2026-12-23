@@ -24,6 +24,7 @@ on:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   publish:
@@ -40,8 +41,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
-          registry-url: 'https://registry.npmjs.org'
+          node-version: 24
           cache: pnpm
 
       - name: Install dependencies
@@ -65,11 +65,4 @@ jobs:
 
       - name: Publish to npm
         if: ${{ !inputs.dry_run }}
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: |
-          if [ -z "$NODE_AUTH_TOKEN" ]; then
-            echo "Error: NPM_TOKEN secret is not configured in repository settings." >&2
-            exit 1
-          fi
-          pnpm publish --no-git-checks --access public --tag "${{ inputs.tag }}"
+        run: pnpm publish --no-git-checks --access public --tag "${{ inputs.tag }}"
