@@ -26,7 +26,7 @@ export const posterItems = [
 export const timelineItems: MoeTimelineItem[] = [
   { id: 'announced', title: '企划公开', date: '2026 年 3 月', datetime: '2026-03', description: '世界观与角色设定公开。', state: 'complete' },
   { id: 'released', title: '第一卷发行', date: '2026 年 12 月', datetime: '2026-12', description: '纸质与电子版同步发行。', state: 'current' },
-  { id: 'next', title: '后续计划', description: '日期待定，不推测尚未公布的发行时间。' },
+  { id: 'next', title: '后续计划', description: '后续卷次筹备中，日期待定。' },
 ]
 
 export const synopsis = '在漫长的旅途中，记录者沿着失落的星图寻找各地的故事。每一座城镇都收藏着不同的记忆，每一次相遇都会改变接下来的方向。'.repeat(8)

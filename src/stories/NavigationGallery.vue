@@ -8,14 +8,14 @@ const collapsed = ref(false)
 const page = ref(1)
 const message = ref('选择导航或菜单查看交互。')
 const navigate = (event: MouseEvent, item: MoeNavItem) => { event.preventDefault(); active.value = item.id; message.value = `当前导航：${item.label}` }
-const select = (item: MoeMenuItem) => { message.value = `已选择：${item.label}（仅演示，不执行账号操作）` }
+const select = (item: MoeMenuItem) => { message.value = `已选择：${item.label}` }
 </script>
 <template>
   <div class="mx-auto grid max-w-6xl gap-8 text-foreground">
-    <header class="grid gap-2"><h1 class="text-2xl font-semibold">导航组件工作台</h1><p class="text-sm leading-6 text-muted">顶栏、侧栏是独立组件。缩小窗口查看移动导航；当前内容均为静态演示。</p></header>
+    <header class="grid gap-2"><h1 class="text-2xl font-semibold">导航组件工作台</h1><p class="text-sm leading-6 text-muted">顶栏、侧栏、面包屑、分页与步骤导航。</p></header>
     <section aria-label="顶栏预览" class="overflow-hidden rounded-xl border border-line">
       <MoeNavbar brand="Moetopia" label="主导航" :items="navigationItems" :active="active" brand-href="#" @navigate="navigate">
-        <template #actions><MoeButton icon-only variant="light" color="default" aria-label="搜索" @click="message = '搜索入口展示示例'"><MoeIcon name="search" /></MoeButton><MoeDropdown label="用户菜单" heading="演示账号" :items="menuItems" @select="select"><button type="button" class="moe-focus rounded-full" aria-label="打开用户菜单"><MoeAvatar name="雨宫 澪" size="sm" /></button></MoeDropdown></template>
+        <template #actions><MoeButton icon-only variant="light" color="default" aria-label="搜索" @click="message = '搜索入口展示示例'"><MoeIcon name="search" /></MoeButton><MoeDropdown label="用户菜单" heading="当前账号" :items="menuItems" @select="select"><button type="button" class="moe-focus rounded-full" aria-label="打开用户菜单"><MoeAvatar name="雨宫 澪" size="sm" /></button></MoeDropdown></template>
         <template #mobile-footer><p class="text-xs text-muted">Moetopia · 与喜欢的世界相连</p></template>
       </MoeNavbar>
       <div class="p-5"><MoeBreadcrumbs :items="[{ label: '个人空间', href: '#space' }, { label: '账号中心', href: '#account' }, { label: '个人资料' }]" /><p class="mt-6 text-sm text-muted" role="status">{{ message }}</p></div>

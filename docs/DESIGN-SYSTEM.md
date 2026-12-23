@@ -1,14 +1,14 @@
 # Moetopia UI Design System
 
-This document defines the visual language and component design rules for `@moetopia/ui`. All new components, layout updates, and consumer pages built with this library should follow these guidelines so both human contributors and AI agents produce a cohesive, handcrafted ACG platform aesthetic rather than generic SaaS dashboards or AI-generated templates.
+This document defines the visual language and component design rules for `@moetopia/ui`. All new components, layout updates, and consumer pages built with this library should follow these guidelines to maintain a cohesive ACG platform aesthetic.
 
-## 1. Visual Direction & References
+## 1. Visual Direction
 
-The unified aesthetic blends four real-world ACG platforms:
+The visual system rests on three pillars:
 
-- **Overall Base (Hikarinagi × 花火漫画)**: Flush translucent navigation, true neutral matte surfaces, rounded `14px–16px` task/panel cards with recessed inner tiles, borderless calendar strips where appropriate, and restrained accent usage.
-- **Schedule & Atmosphere (AniBT)**: Optional `20px` subtle dot-matrix canvas (`pattern="dots"`), compact 7-day update strip with a `今天` pill, slim timeline bar with labels placed cleanly **below** the track nodes, and crisp framed poster cards with accent highlight rings for featured items.
-- **Library Density & Data Overlay (鲲 Galgame)**: Tight 6-column vertical (`3:4`) poster grids, single-row pill filter bars, corner format/time tags, circular favorite toggles, subtle bottom gradient stat overlays, and click-to-reveal anti-spoiler blurred covers.
+- **Base Surfaces & Navigation**: Flush translucent navigation, true neutral matte surfaces, rounded `14px–16px` task/panel cards with recessed inner tiles, borderless calendar strips where appropriate, and restrained accent usage.
+- **Schedule & Atmosphere**: Optional `20px` subtle dot-matrix canvas (`pattern="dots"`), compact 7-day update strip with a `今天` pill, slim timeline bar with labels placed cleanly **below** the track nodes, and crisp framed poster cards with accent highlight rings for featured items.
+- **Library Density & Data Overlay**: Tight 6-column vertical (`3:4`) poster grids, single-row pill filter bars, corner format/time tags, circular favorite toggles, subtle bottom gradient stat overlays, and click-to-reveal anti-spoiler blurred covers.
 
 ## 2. Neutral Matte Surface Ladder
 
@@ -34,7 +34,7 @@ When consumers supply `neutralSeed` to `createMoeTheme()`, neutral roles derive 
 - **Surgical Accent Usage**: Reserve solid `--moe-primary` / semantic solids for primary CTAs, active navigation indicators, today badges, featured poster rings, progress rings/bars, and focus rings.
 - **Low-Chroma Soft Surfaces**: Soft containers (`--moe-accent`, `--moe-*-soft`) clamp HCT chroma to `<= 22` (light tone `93` / ink tone `24`; dark tone `19` / ink tone `86`) so vivid seeds like `#39c5bb` or `#f46685` stay calm, never neon, and always achieve `>= 4.5:1` foreground contrast.
 - **Recommended Seeds**: `#39c5bb` (cyan-mint), `#24796f` (default package static CSS deep mint), `#f46685` (sakura pink), `#3b82f6` (archive blue).
-- **Opt-In Dot-Matrix Pattern**: Pass `pattern="dots"` on `<MoeProvider>` (or set `data-pattern="dots"` on a container) to enable the subtle `1px` `20px × 20px` AniBT-style grid texture.
+- **Opt-In Dot-Matrix Pattern**: Pass `pattern="dots"` on `<MoeProvider>` (or set `data-pattern="dots"` on a container) to enable the subtle `1px` `20px × 20px` dot-matrix texture.
 
 ## 4. Geometry, Density & Typography
 

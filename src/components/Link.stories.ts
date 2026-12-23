@@ -11,5 +11,5 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 export const Default: Story = {}
-export const External: Story = {"args":{"href":"https://ui.kungal.com","external":true}}
+export const External: Story = {"args":{"href":"https://moetopia.org","external":true}}
 

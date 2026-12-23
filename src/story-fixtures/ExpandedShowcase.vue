@@ -58,7 +58,7 @@ function signToday() {
     <header class="moe-expanded-header">
       <div>
         <MoeHeading :level="1" size="xl">作品图鉴与日常更新</MoeHeading>
-        <MoeText tone="muted">融合哑光中性底色、克制强调色、高密度海报卡与紧凑日程组件。</MoeText>
+        <MoeText tone="muted">每日更新日程、海报墙、签到与资料筛选。</MoeText>
       </div>
       <MoeSplitButton label="保存资料" :items="[{ id: 'draft', label: '保存草稿' }, { id: 'copy', label: '另存副本' }]" />
     </header>
@@ -82,7 +82,7 @@ function signToday() {
     <MoeCheckinCard title="每日签到" badge="连续奖励" :status="signed ? '已连签 3 天' : '已连签 2 天'" :days="checkinDays" hint="连签满 7 天可额外获得画廊徽章">
       <template #action><MoeButton :disabled="signed" @click="signToday">{{ signed ? '今日已签' : '立即签到' }}</MoeButton></template>
     </MoeCheckinCard>
-    <MoeBanner title="扩展组件已就绪" description="以下为真实 Moe 组件组合；示例数据不会发送到外部服务。" color="primary" dismissible />
+    <MoeBanner title="扩展组件已就绪" description="当前页面聚合了日程、海报墙、表单与数据表格组件。" color="primary" dismissible />
     <MoeGrid :columns="2" align="start" gap="lg">
       <MoePanel>
         <MoeHeading :level="2" size="lg">作品录入</MoeHeading>
@@ -90,7 +90,7 @@ function signToday() {
         <MoeDatePicker v-model="date" label="发行日期" />
         <MoeTagsInput v-model="tags" label="资料标签" />
         <MoeInline gap="sm"><MoeChip v-model:selected="featured" label="精选作品" selectable /><MoeChip label="已有中文版本" /><MoeButton variant="light">查看预览</MoeButton></MoeInline>
-        <MoeCallout title="补充说明">表单只维护展示状态，验证与提交行为由应用接入。</MoeCallout>
+        <MoeCallout title="补充说明">修改标签或日期后可即时预览条目效果。</MoeCallout>
       </MoePanel>
       <MoePanel>
         <MoeHeading :level="2" size="lg">探索与筛选</MoeHeading>
@@ -109,6 +109,6 @@ function signToday() {
       <MoeHeading :level="2" size="lg">结构化资料</MoeHeading>
       <MoeDataTable label="资料列表" :rows="rows" :columns="columns" row-key="id" :page-size="5" selectable />
     </MoePanel>
-    <footer><MoeText tone="muted" size="sm">示例统计 <MoeNumberFormat :value="12345" /> · 所有颜色均由 Moe 主题角色提供。</MoeText></footer>
+    <footer><MoeText tone="muted" size="sm">共收录 <MoeNumberFormat :value="12345" /> 部作品</MoeText></footer>
   </main>
 </template>

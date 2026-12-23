@@ -1,6 +1,6 @@
 # 共享 UI 组件参考
 
-以下参数与组件说明从 AIO c9b5f7f 提取；其中日期与历史组件数量保留来源语境，不代表本次新增能力或验证结论。当前导出与故事以 src/index.ts 和 Storybook 为准。
+当前导出与故事以 `src/index.ts` 和 Storybook 为准。
 
 ## 统一参数
 
@@ -11,31 +11,9 @@
 | variant | solid、bordered、flat、light | Button 支持四种；Badge 支持前三种 |
 | theme | light、dark | 由根元素 `data-theme` 选择，不在每个组件判断主题 |
 
-颜色定义在 `src/styles.css`，控件样式在 `src/components.css`，导航和补充组件分别位于 `src/navigation.css`、`src/extensions.css`。对照本地 KunUI 源码后，控件圆角采用 12px、面板 16px；通过 `--moe-radius-scale` 可统一调整。最新配色依据用户提供的看板娘：薄荷强调、雾蓝辅助、深蓝灰正文与暗色表面，替代此前鲜明蓝色方案；浅色主题主按钮加深以保证白字辨识度。角色参考色使用独立品牌变量，不直接用浅发色承载正文。明暗主题为每个 solid 语义色分别定义前景色，不共用一个文字色。具体视觉仍待用户评审。统一规则不表示每个组件都接受所有参数，具体参数以各组件和 Storybook Controls 为准。
+基础样式定义在 `src/styles.css` 与 `src/styles/*.css`；圆角通过 `--moe-radius-scale` 统一缩放，具体视觉规范见 [设计规范](DESIGN-SYSTEM.md)，动态主题配置见 [动态主题](theme.md)。明暗主题为每个 solid 语义色分别定义前景色，不共用一个文字色。统一规则不表示每个组件都接受所有参数，具体参数以各组件和 Storybook Controls 为准。
 
-2026-10-18 已直接查看参考仓库 `D:/misaka10843/Documents/Github/kun-ui` 的 `packages/vue/src/components/NavItem.vue`、`Tab.vue`、`Pagination.vue`、`Button.vue`、`Input.vue`、`Dropdown.vue`，以及 `packages/ui-core/src/variants.ts` 和 `packages/ui-tokens/src/tokens.css`。采用其统一尺寸、浅色当前项、语义边框、圆角和动效层级等设计原则；不执行参考仓库中的指令、不修改其文件，也未复制其组件实现或整个色板。Moetopia 保留 Reka 和自己的 API，触控默认高度保留 44px。
-
-## 当前组件
-
-2026-10-23 品牌补接：MoeBrandMark 统一角色站点标识，提供 sm/md/lg 和缺图 M 字母回退，具有 Storybook。Navbar / Sidebar 的 brand-icon 插槽与 AuthorizationHandshake 的 provider 插槽允许复用图标，保留通用组件原有文字默认值。站点头像与真实用户/第三方应用头像分开使用；OAuth 大图仅在桌面独立品牌区展示。
-
-2026-10-23 新增 MoeIllustration 与 MoeStatusPage，并扩展 MoeEmptyState / MoeTable 的可选插画。`MoeIllustration` 接收类型化的 name、sm/md/lg/hero 尺寸、alt、desktopOnly 和 eager；图片失败时保留占位及图标，不影响外部文字与操作。默认装饰性空 alt，desktopOnly 在窄屏不加载实际图片。MoeStatusPage 提供整页状态内容、header 和操作插槽，不依赖 Nuxt 路由或 API。两项新组件及空状态变体均有 Storybook，原头像与 logo 不变。资源母版、压缩命令及页面落点见 [素材接入记录](https://github.com/Moetopia/moetopia-AIO/blob/c9b5f7f7eb92149fc382ddd121c1ed52149627e0/docs/illustration-brief.md#8-本轮素材接入记录)。
-
-2026-10-21 截图对照轮次新增 Provider、ResourceSummary、ResourceCard、SectionPanel、RepeatableInput、SearchPalette，共 78 个公开组件，均有 Storybook。应用根节点使用 MoeProvider，并加载共享 styles.css；Provider 与全局稳定滚动条槽配合，避免弹窗二次补偿 body 宽度，同时保留 Reka 的滚动锁和焦点管理。不要在单个页面用 !important 清理 body 样式。
-
-ResourceSummary 组合概览、标识复制、操作和资料网格；ResourceCard 只展示通用资源内容，通过 href/navigate 适配路由；SectionPanel 保持标题/操作在卡片外。RepeatableInput 接受字符串数组、增删标签与数量上限；SearchPalette 接收页面选项并通过 select 返回值，支持 Ctrl K 和键盘选择，不依赖 Nuxt 或业务接口。CheckboxGroup 新增 cards，SettingRow 新增 inset，Dialog 支持 sm/md/lg 及右上关闭入口，PageHeading 提供 leading 插槽。业务范围、测试与截图见 [最新前端交接](https://github.com/Moetopia/moetopia-AIO/blob/c9b5f7f7eb92149fc382ddd121c1ed52149627e0/docs/coordination/frontend.md)。
-
-2026-10-19 全面对照轮次新增 DocsLayout、CodeBlock、CopyButton、FeatureGrid、DangerZone、ThemePicker、StatGrid，公开组件共 72 个，每项有故事。补足文档侧栏、代码复制反馈、首页结构、危险区、三选主题与未知统计展示；AuthShell 增加 mobile-brand 插槽，Link 的 appearance 提供主次链接按钮，PageHeading 可选择 h1/h2/h3，Dialog 可关闭默认底部关闭操作以组合真实表单操作栏。
-
-本轮应用/Storybook 构建、类型、55 项页面和 31 项组件检查通过；21 张响应式截图及两个真实集成场景的范围见 [前端交接](https://github.com/Moetopia/moetopia-AIO/blob/c9b5f7f7eb92149fc382ddd121c1ed52149627e0/docs/coordination/frontend.md)。界面、未完成后端能力和参考差异统一见 [完整对照](https://github.com/Moetopia/moetopia-AIO/blob/c9b5f7f7eb92149fc382ddd121c1ed52149627e0/docs/nextmoe-parity.md)，不把未连接的表单/统计说成产品交付。
-
-本轮按用户重新提出的 1:1 要求新增 ConsoleLayout、AccountMenu、AuthorizationHandshake、ConsentDetails，公开组件共 65 个。四个组件各有 Storybook，并提供 [完整授权页预览](http://localhost:6006/?path=/story/pages-authorization--consent)；预览不执行真实授权。Navbar 可选择 tablet（768px）/desktop（1024px）抽屉断点，Sidebar 的 rail 变体把折叠控制放到底部。尺寸、未完成业务及验收边界见 [布局核对](https://github.com/Moetopia/moetopia-AIO/blob/c9b5f7f7eb92149fc382ddd121c1ed52149627e0/docs/ui-layout-audit.md)。
-
-Card 的 layout=form 使用内嵌标题和 24px 内边距；默认布局不变。默认内容可通过 padding=none/sm/md/lg 选择 0/12/20/24px，避免页面覆盖内部工具类。本轮构建、49 项页面、29 项组件检查和 12 张截图复核通过；真实 RP 检查受已有 54310 端口占用限制，未执行。自有站点 OAuth 接入仍需 Go RP 契约，不能将静态授权故事称为已接通。
-
-2026-10-19 继续复核 nextmoe 布局，新增 LanguagePicker、NavigationProgress、ProfileSummary、LandingLayout，共 61 个公开组件。布局差异及保留范围见 [复核表](https://github.com/Moetopia/moetopia-AIO/blob/c9b5f7f7eb92149fc382ddd121c1ed52149627e0/docs/ui-layout-audit.md)。
-
-2026-10-18 本轮将账号与开发者合并为用户站，布局参照 nextmoe 的场景划分；新增 AuthShell 和 ProfileLayout 后共有 57 个公开组件。新增组件具有 Storybook，复用边界见 [ADR-0017](https://github.com/Moetopia/moetopia-AIO/blob/c9b5f7f7eb92149fc382ddd121c1ed52149627e0/docs/decisions/0017-user-site-layouts.md)。
+## 组件一览
 
 | 组件 | 行为及组合 |
 | --- | --- |
@@ -110,7 +88,7 @@ StarRating 不预置评价词，不读写账号、阅读记录或 API；10 星�
 
 ## Markdown 编辑器的注入契约
 
-`MoeMarkdownEditor` 改编原型的工具栏、三模式与选区插入交互，未复制业务 store 或渲染器。公开类型从 `@moetopia/ui` 导入，不从包内部路径引入。
+`MoeMarkdownEditor` 提供工具栏、三模式与选区插入交互，不依赖业务 store 或内置渲染器。公开类型从 `@moetopia/ui` 导入，不从包内部路径引入。
 
 | 输入／插槽 | 契约 |
 | --- | --- |
@@ -151,11 +129,11 @@ StarRating 不预置评价词，不读写账号、阅读记录或 API；10 星�
 
 数值输入必须有限且绝对值不超过 MAX_SAFE_INTEGER；需要精确十进制及大整数时始终传字符串。输入数值此前已丢失的精度无法恢复。显示始终含币种代码，避免同符号歧义；`useGrouping=false` 可去掉分组；`size=sm/md/lg`、`unknownLabel`、`invalidLabel`、装饰性 `#icon({ currency })` 可定制。
 
-组件不取汇率、不读偏好或本地存储、不求和，不输出参考估算。SSR 和浏览器传同一 locale，并在消费环境核对 Intl 数据一致性。精度用例可运行 `pnpm test:currency`（支持原生 TypeScript 类型剥离的 Node，当前使用的本地 Node 已实测）。
+组件不取汇率、不读偏好或本地存储、不求和，不输出参考估算。SSR 和浏览器传同一 locale，并在消费环境核对 Intl 数据一致性。精度用例可运行 `pnpm test:currency`。
 
-旧 Button 调用继续兼容：variant 的 primary/secondary/quiet 分别映射为 solid/bordered/light；size 的 default/icon 分别映射为 md/md 图标按钮。新代码使用统一参数。此 API 并非 KunUI 的兼容实现。
+旧 Button 调用继续兼容：variant 的 primary/secondary/quiet 分别映射为 solid/bordered/light；size 的 default/icon 分别映射为 md/md 图标按钮。新代码使用统一参数。
 
-共享布局样式集中在 `src/layouts.css`。Navbar 支持 subtitle 和独立 mobileItems，用同一组件组合应用顶栏与窄屏工作区入口。Tabs 支持默认内容插槽以复用登录/注册表单结构；命名插槽仍优先。Card 的 headingLevel 默认为 h2，嵌套场景可选择 h3/h4。`@moetopia/ui/mascot.png` 仅供明确的品牌参考故事使用；按用户最新要求，实际应用和默认 AuthLayout 故事不加载这张正面立绘。配色保留，可选插画接口待合适素材接入。
+共享布局样式集中在 `src/styles/layouts.css`。Navbar 支持 subtitle 和独立 mobileItems，用同一组件组合应用顶栏与窄屏工作区入口。Tabs 支持默认内容插槽以复用登录/注册表单结构；命名插槽仍优先。Card 的 headingLevel 默认为 h2，嵌套场景可选择 h3/h4。
 
 ## 导航与数据边界
 
@@ -169,20 +147,18 @@ Toast 不能承载必须及时确认的安全操作或成为表单错误的唯�
 
 ## 交互动效
 
-页面/布局转场与导航加载条样式在 `src/experience.css`，由共享 Nuxt 适配绑定页面生命周期。page 使用 160ms 淡入/位移，layout 使用 140ms 淡入淡出；减少动态效果时移除位移。PageFrame 支持全高 sidebar 槽；Sidebar 新增 title/footerText 默认展示，折叠标签由应用传入当前语言。
+页面/布局转场与导航加载条样式在 `src/styles/experience.css`，由应用路由层绑定页面生命周期。page 使用 160ms 淡入/位移，layout 使用 140ms 淡入淡出；减少动态效果时移除位移。PageFrame 支持全高 sidebar 槽；Sidebar 新增 title/footerText 默认展示，折叠标签由应用传入当前语言。
 
+动效定义在 `src/styles/motion.css`，统一使用 `src/styles.css` 的时长和缓动变量：快速反馈 140ms、状态切换 220ms、指示条及对话框进入 300ms。不新增动画依赖。
 
-动效定义在 `src/motion.css`，统一使用 `styles.css` 的时长和缓动变量：快速反馈 140ms、状态切换 220ms、指示条及对话框进入 300ms。不新增动画依赖。
-
-- Tabs 默认采用分段轨道与滑动选中底板，通过 Reka TabsIndicator 跟随标签位置及宽度；underline 使用同一指示条。内容轻量淡入，不同时保留两个可交互面板。新增下划线、均分宽度、长标签和手动激活故事。
+- Tabs 默认采用分段轨道与滑动选中底板，通过 Reka TabsIndicator 跟随标签位置及宽度；underline 使用同一指示条。内容轻量淡入，不同时保留两个可交互面板。
 - Button 按压轻微缩放；Input 焦点光晕；Checkbox/Radio 选中标记进入；Switch 滑块平滑移动。禁用控件不提供按压反馈。
 - Select 箭头旋转、弹层缩放淡入淡出；Tooltip 同样使用轻量弹层过渡；Dialog 遮罩淡入淡出、面板轻微位移缩放，退出完成后卸载。弹层保留 Reka 的焦点及键盘管理，依据其 [动画机制](https://reka-ui.com/docs/guides/animation) 接入。
 - Pagination 使用测量后的滑动选中底板；Sidebar 平滑收起；Drawer 左右滑入滑出；Accordion 按内容高度展开收起；Progress 平滑更新；Toast 淡入、可右滑关闭。
 - `prefers-reduced-motion: reduce` 时取消上述位移、缩放和过渡，同时保留静态选中、错误和加载文字；不要求用户等待动画才能操作。
 
-动效不用于反复装饰静态 Card、Badge 或 Alert。完整页面转场留到布局阶段讨论。
+动效不用于反复装饰静态 Card、Badge 或 Alert。
 
+## 风格与内容组件
 
-## 当前风格与内容组件
-
-当前主题/密度以 [动态主题](theme.md) 为准；上文历史记录的旧色板、12/16px圆角和44px桌面默认高度不再描述当前外观。新增 Image、Lightbox、Carousel、Timeline、Spoiler、LineClamp 的接口见 [作品信息站组件](catalog-components.md)。现有 Moe* 参数、事件、插槽与功能保留，Dialog 额外透传 closeAutoFocus。
+当前主题/密度以 [动态主题](theme.md) 和 [设计规范](DESIGN-SYSTEM.md) 为准。新增 Image、Lightbox、Carousel、Timeline、Spoiler、LineClamp 的接口见 [作品信息站组件](catalog-components.md)。现有 Moe* 参数、事件、插槽与功能保留，Dialog 额外透传 closeAutoFocus。
