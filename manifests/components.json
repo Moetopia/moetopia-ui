@@ -311,6 +311,16 @@
         "$ref": "../services/core/story-docs/controls-dateinput.json#/components/controls-dateinput"
       }
     },
+    "controls-datepicker": {
+      "id": "controls-datepicker",
+      "name": "DatePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/controls-datepicker.json#/components/controls-datepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/controls-datepicker.json#/components/controls-datepicker"
+      }
+    },
     "feedback-descriptionlist": {
       "id": "feedback-descriptionlist",
       "name": "Component",
@@ -1109,16 +1119,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/layouts-workspacelayout.json#/components/layouts-workspacelayout"
-      }
-    },
-    "overview-brand": {
-      "id": "overview-brand",
-      "name": "BrandGallery",
-      "docgen": {
-        "$ref": "../services/core/docgen/overview-brand.json#/components/overview-brand"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/overview-brand.json#/components/overview-brand"
       }
     },
     "overview-components": {

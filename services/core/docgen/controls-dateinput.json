@@ -124,6 +124,41 @@
             "declarations": []
           },
           {
+            "name": "placeholder",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "string | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "string | undefined",
+              "schema": [
+                "undefined",
+                "string"
+              ]
+            },
+            "declarations": []
+          },
+          {
+            "name": "clearable",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "boolean | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "boolean | undefined",
+              "schema": [
+                "undefined",
+                "false",
+                "true"
+              ]
+            },
+            "declarations": []
+          },
+          {
             "name": "modelValue",
             "global": false,
             "default": "\"\"",
@@ -498,6 +533,34 @@
             "category": "props"
           }
         },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "name": "string",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "category": "props"
+          }
+        },
+        "clearable": {
+          "name": "clearable",
+          "description": "",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "category": "props"
+          }
+        },
         "modelValue": {
           "name": "modelValue",
           "description": "",
@@ -533,7 +596,7 @@
           }
         }
       },
-      "apiDescription": "## Models\n\nTwo-way bindings. Bind each one with the `v-model` syntax shown next to it — do not pass the prop and listen to its `update:` event separately.\n\n```\nexport type DateInputModels = {\n  /** @default \"\" */\n  modelValue?: string; // v-model=\"...\"\n}\n```\n\n## Props\n\n```\nexport type DateInputProps = {\n  label: string;\n  min?: string;\n  max?: string;\n  disabled?: boolean;\n  description?: string;\n  error?: string;\n  name?: string;\n}\n```\n\n## Events\n\n```\nexport type DateInputEvents = {\n  \"update:modelValue\": [value: string];\n}\n```",
+      "apiDescription": "## Models\n\nTwo-way bindings. Bind each one with the `v-model` syntax shown next to it — do not pass the prop and listen to its `update:` event separately.\n\n```\nexport type DateInputModels = {\n  /** @default \"\" */\n  modelValue?: string; // v-model=\"...\"\n}\n```\n\n## Props\n\n```\nexport type DateInputProps = {\n  label: string;\n  min?: string;\n  max?: string;\n  disabled?: boolean;\n  description?: string;\n  error?: string;\n  name?: string;\n  placeholder?: string;\n  clearable?: boolean;\n}\n```\n\n## Events\n\n```\nexport type DateInputEvents = {\n  \"update:modelValue\": [value: string];\n}\n```",
       "renderer": "vue3"
     }
   }

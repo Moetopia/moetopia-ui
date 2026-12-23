@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{Q as t,un as n}from"./iframe-Ch26IyVN.js";var r;function i(){return(i=e((()=>{t(),r=n({layersRoot:new Set,layersWithOutsidePointerEventsDisabled:new Set,branches:new Set})})))()}export{i as n,r as t};

@@ -8,7 +8,7 @@
         "controls-fileinput--default": {
           "id": "controls-fileinput--default",
           "name": "Default",
-          "snippet": "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    accept=\"image/*\"\n    description=\"只选择文件，不会上传。\"\n    label=\"选择图片\"\n  /></div>\n</template>",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    accept=\"image/*\"\n    description=\"支持 PNG、JPG、WebP 格式。\"\n    label=\"选择图片\"\n  /></div>\n</template>",
           "template": [
             "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
             {
@@ -20,7 +20,7 @@
             {
               "kind": "attr",
               "arg": "description",
-              "text": "\n    description=\"只选择文件，不会上传。\"",
+              "text": "\n    description=\"支持 PNG、JPG、WebP 格式。\"",
               "space": "\n    "
             },
             {
@@ -47,7 +47,7 @@
         "controls-fileinput--multiple": {
           "id": "controls-fileinput--multiple",
           "name": "Multiple",
-          "snippet": "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    accept=\"image/*\"\n    description=\"只选择文件，不会上传。\"\n    label=\"选择图片\"\n    multiple\n  /></div>\n</template>",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    accept=\"image/*\"\n    description=\"支持 PNG、JPG、WebP 格式。\"\n    label=\"选择图片\"\n    multiple\n  /></div>\n</template>",
           "template": [
             "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
             {
@@ -59,7 +59,7 @@
             {
               "kind": "attr",
               "arg": "description",
-              "text": "\n    description=\"只选择文件，不会上传。\"",
+              "text": "\n    description=\"支持 PNG、JPG、WebP 格式。\"",
               "space": "\n    "
             },
             {
@@ -93,7 +93,7 @@
         "controls-fileinput--disabled": {
           "id": "controls-fileinput--disabled",
           "name": "Disabled",
-          "snippet": "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    accept=\"image/*\"\n    description=\"只选择文件，不会上传。\"\n    disabled\n    label=\"选择图片\"\n  /></div>\n</template>",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component\n    accept=\"image/*\"\n    description=\"支持 PNG、JPG、WebP 格式。\"\n    disabled\n    label=\"选择图片\"\n  /></div>\n</template>",
           "template": [
             "<script lang=\"ts\" setup>\nimport Component from './FileInput.vue';\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><Component",
             {
@@ -105,7 +105,7 @@
             {
               "kind": "attr",
               "arg": "description",
-              "text": "\n    description=\"只选择文件，不会上传。\"",
+              "text": "\n    description=\"支持 PNG、JPG、WebP 格式。\"",
               "space": "\n    "
             },
             {
@@ -134,6 +134,14 @@
               "space": "\n    "
             },
             "\n  /></div>\n</template>"
+          ]
+        },
+        "controls-fileinput--dropzone": {
+          "id": "controls-fileinput--dropzone",
+          "name": "Dropzone",
+          "snippet": "<script lang=\"ts\" setup>\nimport FileUpload from './FileUpload.vue';\n</script>\n\n<template>\n  <div class=\"max-w-md\"><FileUpload label=\"上传封面\" accept=\"image/*\" description=\"支持拖拽或点击选择图片文件。\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport FileUpload from './FileUpload.vue';\n</script>\n\n<template>\n  <div class=\"max-w-md\"><FileUpload label=\"上传封面\" accept=\"image/*\" description=\"支持拖拽或点击选择图片文件。\" /></div>\n</template>"
           ]
         }
       }

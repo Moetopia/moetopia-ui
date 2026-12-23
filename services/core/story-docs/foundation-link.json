@@ -34,7 +34,7 @@
         "foundation-link--external": {
           "id": "foundation-link--external",
           "name": "External",
-          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Link.vue';\n</script>\n\n<template>\n  <Component external href=\"https://ui.kungal.com\">查看指南</Component>\n</template>",
+          "snippet": "<script lang=\"ts\" setup>\nimport Component from './Link.vue';\n</script>\n\n<template>\n  <Component external href=\"https://moetopia.org\">查看指南</Component>\n</template>",
           "template": [
             "<script lang=\"ts\" setup>\nimport Component from './Link.vue';\n</script>\n\n<template>\n  <Component",
             {
@@ -46,7 +46,7 @@
             {
               "kind": "attr",
               "arg": "href",
-              "text": " href=\"https://ui.kungal.com\"",
+              "text": " href=\"https://moetopia.org\"",
               "space": " "
             },
             {

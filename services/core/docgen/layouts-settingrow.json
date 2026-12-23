@@ -78,12 +78,16 @@
                 "\"bell\"",
                 "\"check\"",
                 "\"plus\"",
+                "\"minus\"",
+                "\"upload\"",
                 "\"external\"",
                 "\"key\"",
                 "\"activity\"",
                 "\"lock\"",
                 "\"mail\"",
-                "\"chart\""
+                "\"chart\"",
+                "\"calendar\"",
+                "\"clock\""
               ]
             },
             "declarations": []
@@ -450,12 +454,16 @@
               "bell",
               "check",
               "plus",
+              "minus",
+              "upload",
               "external",
               "key",
               "activity",
               "lock",
               "mail",
-              "chart"
+              "chart",
+              "calendar",
+              "clock"
             ],
             "required": false
           },

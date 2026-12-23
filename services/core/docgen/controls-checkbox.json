@@ -115,6 +115,24 @@
             "declarations": []
           },
           {
+            "name": "hideLabel",
+            "global": false,
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "boolean | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "boolean | undefined",
+              "schema": [
+                "undefined",
+                "false",
+                "true"
+              ]
+            },
+            "declarations": []
+          },
+          {
             "name": "modelValue",
             "global": false,
             "default": "false",
@@ -497,6 +515,20 @@
             "category": "props"
           }
         },
+        "hideLabel": {
+          "name": "hideLabel",
+          "description": "",
+          "type": {
+            "name": "boolean",
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "category": "props"
+          }
+        },
         "modelValue": {
           "name": "modelValue",
           "description": "",
@@ -543,7 +575,7 @@
           }
         }
       },
-      "apiDescription": "## Models\n\nTwo-way bindings. Bind each one with the `v-model` syntax shown next to it — do not pass the prop and listen to its `update:` event separately.\n\n```\nexport type CheckboxModels = {\n  /** @default false */\n  modelValue?: boolean | \"indeterminate\"; // v-model=\"...\"\n}\n```\n\n## Props\n\n```\nexport type CheckboxProps = {\n  label: string;\n  description?: string;\n  disabled?: boolean;\n  required?: boolean;\n  name?: string;\n  /** @default \"primary\" */\n  color?: MoeColor;\n}\n```\n\n## Events\n\n```\nexport type CheckboxEvents = {\n  \"update:modelValue\": [value: boolean | \"indeterminate\"];\n}\n```",
+      "apiDescription": "## Models\n\nTwo-way bindings. Bind each one with the `v-model` syntax shown next to it — do not pass the prop and listen to its `update:` event separately.\n\n```\nexport type CheckboxModels = {\n  /** @default false */\n  modelValue?: boolean | \"indeterminate\"; // v-model=\"...\"\n}\n```\n\n## Props\n\n```\nexport type CheckboxProps = {\n  label: string;\n  description?: string;\n  disabled?: boolean;\n  required?: boolean;\n  name?: string;\n  /** @default \"primary\" */\n  color?: MoeColor;\n  hideLabel?: boolean;\n}\n```\n\n## Events\n\n```\nexport type CheckboxEvents = {\n  \"update:modelValue\": [value: boolean | \"indeterminate\"];\n}\n```",
       "renderer": "vue3"
     }
   }

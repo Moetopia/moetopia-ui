@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{Q as t,Rt as n,Vt as r,mt as i}from"./iframe-Ch26IyVN.js";import{n as a,t as o}from"./_plugin-vue_export-helper-BeaddzQ0.js";function s(e,t){return n(),i(`kbd`,l,[r(e.$slots,`default`)])}var c,l,u;function d(){return(d=e((()=>{t(),a(),c={},l={class:`moe-kbd`},u=o(c,[[`render`,s]])})))()}export{d as n,u as t};

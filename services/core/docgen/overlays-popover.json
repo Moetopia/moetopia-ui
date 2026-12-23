@@ -80,6 +80,25 @@
             "declarations": []
           },
           {
+            "name": "width",
+            "global": false,
+            "default": "\"md\"",
+            "description": "",
+            "tags": [],
+            "required": false,
+            "type": "\"md\" | \"auto\" | undefined",
+            "schema": {
+              "kind": "enum",
+              "type": "\"md\" | \"auto\" | undefined",
+              "schema": [
+                "undefined",
+                "\"md\"",
+                "\"auto\""
+              ]
+            },
+            "declarations": []
+          },
+          {
             "name": "open",
             "global": false,
             "default": "false",
@@ -463,6 +482,27 @@
             "category": "props"
           }
         },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "name": "enum",
+            "value": [
+              "md",
+              "auto"
+            ],
+            "required": false
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"auto\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            },
+            "category": "props"
+          }
+        },
         "open": {
           "name": "open",
           "description": "",
@@ -526,7 +566,7 @@
           }
         }
       },
-      "apiDescription": "## Models\n\nTwo-way bindings. Bind each one with the `v-model` syntax shown next to it — do not pass the prop and listen to its `update:` event separately.\n\n```\nexport type PopoverModels = {\n  /** @default false */\n  open?: boolean; // v-model:open=\"...\"\n}\n```\n\n## Props\n\n```\nexport type PopoverProps = {\n  label: string;\n  /** @default \"center\" */\n  align?: \"end\" | \"start\" | \"center\";\n  /** @default \"bottom\" */\n  side?: \"right\" | \"left\" | \"bottom\" | \"top\";\n  /** @default \"关闭\" */\n  closeLabel?: string;\n}\n```\n\n## Events\n\n```\nexport type PopoverEvents = {\n  \"update:open\": [value: boolean];\n}\n```\n\n## Slots\n\nEach slot is typed with the props it passes to its content.\n\n```\nexport type PopoverSlots = {\n  trigger: {};\n  default: { close: () => boolean; };\n}\n```",
+      "apiDescription": "## Models\n\nTwo-way bindings. Bind each one with the `v-model` syntax shown next to it — do not pass the prop and listen to its `update:` event separately.\n\n```\nexport type PopoverModels = {\n  /** @default false */\n  open?: boolean; // v-model:open=\"...\"\n}\n```\n\n## Props\n\n```\nexport type PopoverProps = {\n  label: string;\n  /** @default \"center\" */\n  align?: \"end\" | \"start\" | \"center\";\n  /** @default \"bottom\" */\n  side?: \"right\" | \"left\" | \"bottom\" | \"top\";\n  /** @default \"关闭\" */\n  closeLabel?: string;\n  /** @default \"md\" */\n  width?: \"md\" | \"auto\";\n}\n```\n\n## Events\n\n```\nexport type PopoverEvents = {\n  \"update:open\": [value: boolean];\n}\n```\n\n## Slots\n\nEach slot is typed with the props it passes to its content.\n\n```\nexport type PopoverSlots = {\n  trigger: {};\n  default: { close: () => boolean; };\n}\n```",
       "renderer": "vue3"
     }
   }

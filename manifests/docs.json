@@ -8,7 +8,7 @@
         "$ref": "../services/addon-docs/mdx/id-1904a590ea81438f.json#/components/overview-设计规范--docs/docs/overview-设计规范--docs"
       },
       "title": "Overview/设计规范",
-      "summary": "# 设计规范 完整规范以仓库 `docs/DESIGN-SYSTEM.md` 为准，以下为核心速查。 ## 中性哑光表面色阶 角色变量 浅色模式 深色模式 用途 ## 圆角与密度 ..."
+      "summary": "# 设计规范 核心色阶、圆角密度与交互动效规范。 ## 中性哑光表面色阶 角色变量 浅色模式 深色模式 用途 ## 圆角与密度 - 控件圆角 `8px`（`--moe-radius..."
     },
     "overview-快速上手--docs": {
       "id": "overview-快速上手--docs",

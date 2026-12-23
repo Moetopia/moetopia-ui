@@ -1,0 +1,44 @@
+{
+  "components": {
+    "controls-datepicker": {
+      "id": "controls-datepicker",
+      "name": "DatePicker",
+      "path": "./src/components/DatePicker.stories.ts",
+      "stories": {
+        "controls-datepicker--single": {
+          "id": "controls-datepicker--single",
+          "name": "Single",
+          "snippet": "<script lang=\"ts\" setup>\nimport { CalendarDate } from \"@internationalized/date\";\nimport { shallowRef } from \"vue\";\nimport DatePicker from './DatePicker.vue';\n\nconst value = shallowRef(new CalendarDate(2026, 12, 23))\nconst presets = [\n  { label: '今天', value: new CalendarDate(2026, 12, 23) },\n  { label: '一周后', value: new CalendarDate(2026, 12, 30) },\n  { label: '月末', value: new CalendarDate(2026, 12, 31) },\n]\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><DatePicker v-model=\"value\" label=\"发行日期\" clearable :presets=\"presets\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { CalendarDate } from \"@internationalized/date\";\nimport { shallowRef } from \"vue\";\nimport DatePicker from './DatePicker.vue';\n\nconst value = shallowRef(new CalendarDate(2026, 12, 23))\nconst presets = [\n  { label: '今天', value: new CalendarDate(2026, 12, 23) },\n  { label: '一周后', value: new CalendarDate(2026, 12, 30) },\n  { label: '月末', value: new CalendarDate(2026, 12, 31) },\n]\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><DatePicker v-model=\"value\" label=\"发行日期\" clearable :presets=\"presets\" /></div>\n</template>"
+          ]
+        },
+        "controls-datepicker--date-range": {
+          "id": "controls-datepicker--date-range",
+          "name": "Date Range",
+          "snippet": "<script lang=\"ts\" setup>\nimport { CalendarDate } from \"@internationalized/date\";\nimport { shallowRef } from \"vue\";\nimport DateRangePicker from './DateRangePicker.vue';\n\nconst range = shallowRef<RekaDateRange>({ start: new CalendarDate(2026, 12, 17), end: new CalendarDate(2026, 12, 23) })\nconst presets = [\n  { label: '近 7 天', value: { start: new CalendarDate(2026, 12, 17), end: new CalendarDate(2026, 12, 23) } },\n  { label: '近 30 天', value: { start: new CalendarDate(2026, 11, 24), end: new CalendarDate(2026, 12, 23) } },\n  { label: '本月', value: { start: new CalendarDate(2026, 12, 1), end: new CalendarDate(2026, 12, 31) } },\n]\n</script>\n\n<template>\n  <div class=\"max-w-md\"><DateRangePicker v-model=\"range\" label=\"发售周期\" clearable :number-of-months=\"2\" :presets=\"presets\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { CalendarDate } from \"@internationalized/date\";\nimport { shallowRef } from \"vue\";\nimport DateRangePicker from './DateRangePicker.vue';\n\nconst range = shallowRef<RekaDateRange>({ start: new CalendarDate(2026, 12, 17), end: new CalendarDate(2026, 12, 23) })\nconst presets = [\n  { label: '近 7 天', value: { start: new CalendarDate(2026, 12, 17), end: new CalendarDate(2026, 12, 23) } },\n  { label: '近 30 天', value: { start: new CalendarDate(2026, 11, 24), end: new CalendarDate(2026, 12, 23) } },\n  { label: '本月', value: { start: new CalendarDate(2026, 12, 1), end: new CalendarDate(2026, 12, 31) } },\n]\n</script>\n\n<template>\n  <div class=\"max-w-md\"><DateRangePicker v-model=\"range\" label=\"发售周期\" clearable :number-of-months=\"2\" :presets=\"presets\" /></div>\n</template>"
+          ]
+        },
+        "controls-datepicker--date-time": {
+          "id": "controls-datepicker--date-time",
+          "name": "Date Time",
+          "snippet": "<script lang=\"ts\" setup>\nimport { CalendarDateTime } from \"@internationalized/date\";\nimport { shallowRef } from \"vue\";\nimport DateTimePicker from './DateTimePicker.vue';\n\nconst value = shallowRef(new CalendarDateTime(2026, 12, 23, 21, 0))\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><DateTimePicker v-model=\"value\" label=\"更新时间\" clearable /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { CalendarDateTime } from \"@internationalized/date\";\nimport { shallowRef } from \"vue\";\nimport DateTimePicker from './DateTimePicker.vue';\n\nconst value = shallowRef(new CalendarDateTime(2026, 12, 23, 21, 0))\n</script>\n\n<template>\n  <div class=\"max-w-sm\"><DateTimePicker v-model=\"value\" label=\"更新时间\" clearable /></div>\n</template>"
+          ]
+        },
+        "controls-datepicker--month-and-year": {
+          "id": "controls-datepicker--month-and-year",
+          "name": "Month And Year",
+          "snippet": "<script lang=\"ts\" setup>\nimport { CalendarDate } from \"@internationalized/date\";\nimport { shallowRef } from \"vue\";\nimport MonthPicker from './MonthPicker.vue';\nimport MonthRangePicker from './MonthRangePicker.vue';\nimport YearPicker from './YearPicker.vue';\n\nconst month = shallowRef(new CalendarDate(2026, 12, 1))\nconst monthRange = shallowRef<RekaDateRange>({ start: new CalendarDate(2026, 10, 1), end: new CalendarDate(2026, 12, 1) })\nconst year = shallowRef(new CalendarDate(2026, 1, 1))\n</script>\n\n<template>\n  <div class=\"flex flex-wrap items-start gap-6\"><MonthPicker v-model=\"month\" label=\"选择月份\" /><MonthRangePicker v-model=\"monthRange\" label=\"月份范围\" /><YearPicker v-model=\"year\" label=\"选择年份\" /></div>\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { CalendarDate } from \"@internationalized/date\";\nimport { shallowRef } from \"vue\";\nimport MonthPicker from './MonthPicker.vue';\nimport MonthRangePicker from './MonthRangePicker.vue';\nimport YearPicker from './YearPicker.vue';\n\nconst month = shallowRef(new CalendarDate(2026, 12, 1))\nconst monthRange = shallowRef<RekaDateRange>({ start: new CalendarDate(2026, 10, 1), end: new CalendarDate(2026, 12, 1) })\nconst year = shallowRef(new CalendarDate(2026, 1, 1))\n</script>\n\n<template>\n  <div class=\"flex flex-wrap items-start gap-6\"><MonthPicker v-model=\"month\" label=\"选择月份\" /><MonthRangePicker v-model=\"monthRange\" label=\"月份范围\" /><YearPicker v-model=\"year\" label=\"选择年份\" /></div>\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
