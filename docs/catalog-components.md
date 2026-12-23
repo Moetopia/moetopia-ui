@@ -17,4 +17,4 @@ MoeGalleryItem 为 `{ src, alt, caption?, width?, height? }`。MoeTimelineItem �
 
 Image 呈现消费者提供的内容图片，Illustration 管理既有品牌素材；Lightbox 与通用 Dialog、Timeline 与静态 Steps、Spoiler 与 Accordion 的用途不同，复用基础能力而不复制已有组件。
 
-Storybook 的 Media/Content 中有独立示例，Pages/Catalog 是完整组合。离线预览见 [作品资料页](compare-moe/moe.html?component=Catalog#Catalog)。示例图为本仓静态几何场景，不含外部游戏素材。
+Storybook 的 Media/Content 中有独立示例，Pages/Catalog 与 Pages/Expanded Library 是完整组合。新增 ACG 图鉴与日程组件（`MoePosterCard`、`MoeScheduleStrip`、`MoeCheckinCard`）规范见 [设计规范](DESIGN-SYSTEM.md)。
