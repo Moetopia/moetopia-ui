@@ -19,19 +19,22 @@
   .moe-crop-grid > span:nth-child(4) { left: 66.66%; top: 0; bottom: 0; width: 1px; }
   .moe-user-chip { display: flex; align-items: center; gap: 10px; min-width: 0; }
   .moe-combobox-anchor { position: relative; }
-  .moe-combobox-trigger { position: absolute; top: 0; right: 0; display: grid; place-items: center; height: 44px; width: 44px; border-radius: var(--moe-radius-control); color: var(--moe-muted); }
-  .moe-number { display: flex; height: 44px; overflow: hidden; border: 1px solid var(--moe-line); border-radius: var(--moe-radius-control); background: var(--moe-input); }
-  .moe-number-input { min-width: 0; width: 100%; background: transparent; text-align: center; font-size: 14px; }
+  .moe-combobox-trigger { position: absolute; top: 0; right: 0; display: grid; place-items: center; height: 44px; width: 44px; border-radius: var(--moe-radius-control); color: var(--moe-muted); cursor: pointer; }
+  .moe-number { display: flex; height: 44px; overflow: hidden; border: 1px solid var(--moe-line-strong); border-radius: var(--moe-radius-control); background: var(--moe-input); transition: border-color var(--moe-motion-fast), box-shadow var(--moe-motion-fast); }
+  .moe-number:not([data-disabled]):hover { border-color: color-mix(in srgb, var(--moe-primary) 65%, var(--moe-line-strong)); }
+  .moe-number:focus-within { border-color: var(--moe-primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--moe-focus) 14%, transparent); }
+  .moe-number-input { min-width: 0; width: 100%; background: transparent; text-align: center; font-size: 14px; font-variant-numeric: tabular-nums; }
   .moe-number-input:focus-visible, .moe-number-step:focus-visible { outline-offset: -3px; }
   .moe-number-input[aria-invalid='true'] { box-shadow: inset 0 -2px var(--moe-danger); }
-  .moe-number-step { display: grid; place-items: center; width: 44px; flex-shrink: 0; color: var(--moe-muted); transition: background-color var(--moe-motion-fast); }
+  .moe-number-step { display: grid; place-items: center; width: 44px; flex-shrink: 0; color: var(--moe-muted); cursor: pointer; transition: background-color var(--moe-motion-fast); }
   .moe-number-step:hover:not(:disabled) { background: var(--moe-surface-raised); }
   .moe-number-step:disabled { opacity: .4; cursor: not-allowed; }
-  .moe-file-input { position: relative; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px; border: 1px dashed var(--moe-line); border-radius: var(--moe-radius-control); background: var(--moe-surface); }
+  .moe-file-input { position: relative; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px; border: 1px dashed var(--moe-line-strong); border-radius: var(--moe-radius-control); background: var(--moe-surface); transition: border-color var(--moe-motion-fast), background-color var(--moe-motion-fast); }
+  .moe-file-input:not([data-disabled='true']):hover { border-color: var(--moe-primary); }
   .moe-file-input:focus-within { outline: 2px solid var(--moe-focus); outline-offset: 3px; }
   .moe-file-native { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
   .moe-file-choose { display: inline-flex; align-items: center; gap: 6px; padding: 7px 10px; border-radius: calc(var(--moe-radius-control) - 4px); background: var(--moe-surface-raised); color: var(--moe-foreground); font-size: 12px; white-space: nowrap; }
-  .moe-file-clear { position: relative; z-index: 2; display: grid; place-items: center; width: 40px; min-height: 40px; margin-left: auto; flex-shrink: 0; border-radius: var(--moe-radius-control); }
+  .moe-file-clear { position: relative; z-index: 2; display: grid; place-items: center; width: 40px; min-height: 40px; margin-left: auto; flex-shrink: 0; border-radius: var(--moe-radius-control); cursor: pointer; }
   .moe-file-input[data-disabled='true'] { opacity: .45; }
   .moe-scroll-area { position: relative; width: 100%; max-width: 100%; overflow: hidden; border: 1px solid var(--moe-line); border-radius: var(--moe-radius-panel); background: var(--moe-surface); }
   .moe-scrollbar { display: flex; touch-action: none; user-select: none; padding: 2px; }
@@ -53,7 +56,7 @@
   .moe-progress[data-state='indeterminate'] .moe-progress-fill { width: 40%; animation: moe-progress-pending 1.4s ease-in-out infinite; }
   .moe-accordion { border: 1px solid var(--moe-line); border-radius: var(--moe-radius-panel); background: var(--moe-surface); }
   .moe-accordion-item + .moe-accordion-item { border-top: 1px solid var(--moe-line); }
-  .moe-accordion-trigger { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 52px; padding: 12px 16px; border-radius: var(--moe-radius-control); text-align: left; font-size: 14px; }
+  .moe-accordion-trigger { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 52px; padding: 12px 16px; border-radius: var(--moe-radius-control); text-align: left; font-size: 14px; cursor: pointer; }
   .moe-accordion-trigger > svg { flex-shrink: 0; color: var(--moe-muted); transition: transform var(--moe-motion-normal); }
   .moe-accordion-trigger[data-state='open'] > svg { transform: rotate(180deg); }
   .moe-accordion-trigger:disabled { opacity: .45; cursor: not-allowed; }
@@ -61,8 +64,9 @@
   .moe-accordion-content[data-state='open'] { animation: moe-accordion-down var(--moe-motion-normal) var(--moe-ease-out); }
   .moe-accordion-content[data-state='closed'] { animation: moe-accordion-up var(--moe-motion-normal) var(--moe-ease-out); }
   .moe-pin { display: flex; flex-wrap: wrap; gap: 8px; }
-  .moe-pin-digit { width: 40px; height: 48px; min-width: 0; border: 1px solid var(--moe-line); border-radius: var(--moe-radius-control); background: var(--moe-input); color: var(--moe-foreground); font-size: 19px; text-align: center; font-variant-numeric: tabular-nums; transition: border-color var(--moe-motion-fast), background-color var(--moe-motion-fast); }
-  .moe-pin-digit:focus { background: var(--moe-surface); border-color: var(--moe-primary); }
+  .moe-pin-digit { width: 40px; height: 48px; min-width: 0; border: 1px solid var(--moe-line-strong); border-radius: var(--moe-radius-control); background: var(--moe-input); color: var(--moe-foreground); font-size: 19px; text-align: center; font-variant-numeric: tabular-nums; transition: border-color var(--moe-motion-fast), background-color var(--moe-motion-fast), box-shadow var(--moe-motion-fast); }
+  .moe-pin-digit:not(:disabled):hover { border-color: color-mix(in srgb, var(--moe-primary) 65%, var(--moe-line-strong)); }
+  .moe-pin-digit:focus { background: var(--moe-surface); border-color: var(--moe-primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--moe-focus) 14%, transparent); outline: none; }
   .moe-pin-digit[aria-invalid='true'] { border-color: var(--moe-danger); }
   .moe-slider { position: relative; display: flex; align-items: center; height: 44px; touch-action: none; user-select: none; }
   .moe-slider-track { position: relative; flex: 1; height: 5px; border-radius: 8px; background: var(--moe-line); }
@@ -80,7 +84,7 @@
   .moe-table [data-align='end'] { text-align: right; }
   .moe-table tbody tr { transition: background-color var(--moe-motion-fast); }
   .moe-table tbody tr:hover { background: var(--moe-input); }
-  .moe-table-sort { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; border-radius: 4px; }
+  .moe-table-sort { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; border-radius: 4px; cursor: pointer; }
   .moe-button-group { display: inline-flex; flex-wrap: wrap; gap: 1px; padding: 3px; border: 1px solid var(--moe-line); border-radius: calc(var(--moe-radius-control) + 3px); background: var(--moe-surface-raised); }
   .moe-tag { display: inline-flex; align-items: center; gap: 3px; min-height: 28px; padding: 2px 8px; border-radius: 6px; background: var(--moe-soft); color: var(--moe-ink); font-size: 12px; }
   .moe-tag-remove { position: relative; display: grid; place-items: center; min-width: 24px; min-height: 24px; border-radius: 4px; }
@@ -97,5 +101,5 @@
   @keyframes moe-accordion-up { from { height: var(--reka-accordion-content-height); opacity: 1; } to { height: 0; opacity: .4; } }
   @keyframes moe-toast-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes moe-toast-out { to { opacity: 0; transform: translateX(calc(100% + 20px)); } }
-  @media (prefers-reduced-motion: reduce) { .moe-link, .moe-progress-fill, .moe-accordion-trigger > svg, .moe-pin-digit, .moe-slider-thumb, .moe-table tbody tr { transition: none; } .moe-progress[data-state] .moe-progress-fill, .moe-accordion-content[data-state], .moe-toast[data-state] { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .moe-link, .moe-number, .moe-file-input, .moe-progress-fill, .moe-accordion-trigger > svg, .moe-pin-digit, .moe-slider-thumb, .moe-table tbody tr { transition: none; } .moe-progress[data-state] .moe-progress-fill, .moe-accordion-content[data-state], .moe-toast[data-state] { animation: none; } }
 }

@@ -46,6 +46,7 @@
   .moe-input:not(:disabled):hover { border-color: color-mix(in srgb, var(--moe-primary) 65%, var(--moe-line-strong)); }
   .moe-select-item, .moe-menu-item, .moe-nav-item { min-height: var(--moe-row-height); padding-block: var(--moe-row-padding); }
   .moe-choice { min-height: var(--moe-height-md); padding-block: 6px; gap: 8px; }
+  .moe-choice.moe-choice--compact { min-height: 24px; padding-block: 0; gap: 0; align-items: center; }
   .moe-tab, .moe-radio-option { min-height: var(--moe-height-md); padding-block: 5px; }
   .moe-tabs-list { border-radius: var(--moe-radius-control); }
   .moe-number { height: var(--moe-height-md); }
@@ -67,7 +68,8 @@
   @media (pointer: coarse) {
     .moe-control { min-height: max(44px, var(--moe-control-height)); }
     .moe-button[data-icon-only='true'] { width: max(44px, var(--moe-control-height)); height: max(44px, var(--moe-control-height)); }
-    .moe-select-item, .moe-menu-item, .moe-nav-item, .moe-choice, .moe-tab, .moe-radio-option, .moe-page-button { min-height: 44px; }
+    .moe-select-item, .moe-menu-item, .moe-nav-item, .moe-choice:not(.moe-choice--compact), .moe-tab, .moe-radio-option, .moe-page-button { min-height: 44px; }
+    .moe-choice.moe-choice--compact { min-height: 36px; }
     .moe-number, .moe-number-step, .moe-combobox-trigger { height: 44px; }
     .moe-number-step, .moe-combobox-trigger { width: 44px; }
   }

@@ -26,6 +26,9 @@
   [data-moe-part='DrawerPopup'] { position: fixed; z-index: 70; bottom: 0; left: 0; right: 0; max-height: 90svh; overflow: auto; padding: var(--moe-panel-padding); padding-bottom: max(var(--moe-panel-padding), env(safe-area-inset-bottom)); border-radius: var(--moe-radius-panel) var(--moe-radius-panel) 0 0; background: var(--moe-surface); box-shadow: var(--moe-shadow-popup); transform: translateY(calc(var(--drawer-snap-point-offset, 0px) + var(--drawer-swipe-movement-y, 0px))); }
   [data-moe-part='DrawerHandle'] { width: 40px; height: 5px; margin: 0 auto 16px; border-radius: 9px; background: var(--moe-line-strong); }
   :is([data-moe-part$='Input'], [data-moe-part='EditablePreview']) { min-height: var(--moe-height-md); min-width: 0; padding: 6px 10px; border: 1px solid var(--moe-line-strong); border-radius: var(--moe-radius-control); background: var(--moe-input); }
+  [data-moe-part='AutocompleteInput'] { transition: border-color var(--moe-motion-fast), box-shadow var(--moe-motion-fast); }
+  [data-moe-part='AutocompleteInput']:not(:disabled):hover { border-color: color-mix(in srgb, var(--moe-primary) 65%, var(--moe-line-strong)); }
+  [data-moe-part='AutocompleteInput']:focus { border-color: var(--moe-primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--moe-focus) 14%, transparent); outline: none; }
   :is([data-moe-part='FormRoot'], [data-moe-part='FieldRoot']) { display: grid; gap: 8px; }
   [data-moe-part='FieldError'] { color: var(--moe-danger); font-size: 13px; }
   :is([data-moe-part='TagsInputRoot'], [data-moe-part='TagGroupRoot']) { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; min-height: var(--moe-height-md); padding: 4px 8px; border: 1px solid var(--moe-line-strong); border-radius: var(--moe-radius-control); background: var(--moe-input); transition: border-color var(--moe-motion-fast), box-shadow var(--moe-motion-fast); }

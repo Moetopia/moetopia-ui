@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { ref, useId } from 'vue'
 import Button from './Button.vue'
-const props = withDefaults(defineProps<{ label: string; accept?: string; maxSize?: number; maxFiles?: number; disabled?: boolean; multiple?: boolean }>(), { multiple: true, maxFiles: 20, maxSize: 20 * 1024 * 1024 })
+import Icon from './Icon.vue'
+const props = withDefaults(defineProps<{ label: string; accept?: string; maxSize?: number; maxFiles?: number; disabled?: boolean; multiple?: boolean; description?: string; error?: string }>(), { multiple: true, maxFiles: 20, maxSize: 20 * 1024 * 1024 })
 const value = defineModel<File[]>({ default: () => [] })
 const emit = defineEmits<{ reject: [file: File, reason: 'type' | 'size' | 'count'] }>()
 const input = ref<HTMLInputElement>()
@@ -22,4 +23,4 @@ function add(files: File[]) {
 function change(event: Event) { const control = event.target as HTMLInputElement; add(Array.from(control.files ?? [])); control.value = '' }
 function drop(event: DragEvent) { dragging.value = false; add(Array.from(event.dataTransfer?.files ?? [])) }
 </script>
-<template><div class="moe-field"><label :for="id" class="moe-label">{{ label }}</label><div class="moe-upload" :data-dragging="dragging" :data-disabled="disabled" @dragover.prevent="!disabled && (dragging = true)" @dragleave="dragging = false" @drop.prevent="drop"><input :id="id" ref="input" type="file" class="sr-only" tabindex="-1" :accept="accept" :multiple="multiple" :disabled="disabled" @change="change" /><p>拖入文件，或选择本地文件</p><Button variant="bordered" :disabled="disabled" @click="input?.click()">选择文件</Button><p class="moe-description">仅选择文件，不自动上传</p></div><ul v-if="value.length" class="moe-upload-files"><li v-for="(file, i) in value" :key="file.name + i"><span>{{ file.name }}</span><Button size="sm" variant="light" :disabled="disabled" :aria-label="`移除 ${file.name}`" @click="value = value.filter((_, index) => index !== i)">移除</Button></li></ul></div></template>
+<template><div class="moe-field"><label :for="id" class="moe-label">{{ label }}</label><div class="moe-upload" :data-dragging="dragging" :data-disabled="disabled" @dragover.prevent="!disabled && (dragging = true)" @dragleave="dragging = false" @drop.prevent="drop"><input :id="id" ref="input" type="file" class="sr-only" tabindex="-1" :accept="accept" :multiple="multiple" :disabled="disabled" :aria-invalid="!!error" :aria-describedby="description || error ? `${id}-help` : undefined" @change="change" /><Icon name="upload" class="size-5 text-muted" /><p>拖入文件，或选择本地文件</p><Button variant="bordered" :disabled="disabled" @click="input?.click()">选择文件</Button></div><p v-if="description || error" :id="`${id}-help`" class="moe-description" :class="{ 'moe-error': error }" :role="error ? 'alert' : undefined">{{ error || description }}</p><ul v-if="value.length" class="moe-upload-files"><li v-for="(file, i) in value" :key="file.name + i"><span>{{ file.name }}</span><Button size="sm" variant="light" :disabled="disabled" :aria-label="`移除 ${file.name}`" @click="value = value.filter((_, index) => index !== i)">移除</Button></li></ul></div></template>
