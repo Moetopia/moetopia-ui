@@ -1,0 +1,33 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Overview/设计规范" />
+
+# 设计规范
+
+完整规范以仓库 `docs/DESIGN-SYSTEM.md` 为准，以下为核心速查。
+
+## 中性哑光表面色阶
+
+| 角色变量 | 浅色模式 | 深色模式 | 用途 |
+| --- | --- | --- | --- |
+| `--moe-background` | `#f6f7f9` | `#0c0d12` | 页面底布 |
+| `--moe-surface` | `#ffffff` | `#14151c` | 卡片、面板、顶栏、描边海报卡 |
+| `--moe-surface-raised` | `#f1f2f5` | `#1b1d26` | 凹槽单元格、悬停行、骨架底色 |
+| `--moe-inset` | `#e6e8ef` | `#242734` | 深凹槽与轨道 |
+| `--moe-foreground` | `#14161a` | `#f3f4f6` | 主文字 |
+| `--moe-muted` | `#5b6170` | `#989dad` | 辅助信息与时间戳 |
+| `--moe-line` | `#e4e6ec` | `#272936` | 常规发丝边框 |
+| `--moe-line-strong` | `#cfd3de` | `#373b4d` | 输入框与交互控件边框 |
+
+## 圆角与密度
+
+- 控件圆角 `8px`（`--moe-radius-control`），面板圆角 `14px`（`--moe-radius-panel`），描边海报卡 `12px`，胶囊标签与圆角徽章 `999px`。
+- `comfortable` 控件高度 `32 / 36 / 44px`；`compact` 控件高度 `28 / 30 / 36px`；`pointer: coarse` 触摸环境主要操作最小 `44px`。
+- 日期、评分、计数、分页与价格统一使用 `tabular-nums`。
+
+## 交互与动效约束
+
+- 按钮悬停与按压采用半透明覆盖层 + `scale(0.98)`，不使用整体 `brightness` 滤镜。
+- 折叠箭头（`Select`、`Tree`、`Accordion`）统一使用内联 SVG 矢量图标配合弹簧曲线旋转，禁止使用纯文本 `>` / `v`。
+- `Dialog` 与 `Lightbox` 遮罩统一采用 `backdrop-filter: blur(8px)`。
+- 所有动画、位移与悬停缩放在 `@media (prefers-reduced-motion: reduce)` 下自动关闭。

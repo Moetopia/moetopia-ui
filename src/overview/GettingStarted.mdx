@@ -1,0 +1,59 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Overview/快速上手" />
+
+# 快速上手
+
+## 1. 引入样式与组件
+
+```ts
+import '@moetopia/ui/styles.css'
+import { MoeProvider, MoeButton, MoePosterCard } from '@moetopia/ui'
+```
+
+## 2. 配置动态主题
+
+```vue
+<script setup lang="ts">
+import { MoeProvider, createMoeTheme } from '@moetopia/ui'
+
+const theme = createMoeTheme({
+  seed: '#39c5bb',
+  semanticSeeds: {
+    success: '#19764c',
+    warning: '#8c5b00',
+    danger: '#b32a4b',
+  },
+})
+</script>
+
+<template>
+  <MoeProvider :theme="theme" mode="dark" density="comfortable" pattern="dots">
+    <slot />
+  </MoeProvider>
+</template>
+```
+
+## 3. 属性说明
+
+| 属性 | 可选值 | 说明 |
+| --- | --- | --- |
+| `theme` | `MoeTheme` | 由 `createMoeTheme()` 生成的明暗变量表 |
+| `mode` | `'light' \| 'dark' \| 'system'` | 默认继承父 Provider 或根节点 `data-theme` |
+| `density` | `'comfortable' \| 'compact'` | 同步控制控件高度、菜单行高与面板间距 |
+| `pattern` | `'none' \| 'dots'` | 开启 `20px × 20px` 极细微点阵背景 |
+| `locale` | `string` | 默认 `'zh-CN'`，自动注入 Reka UI 中文辅助技术标签 |
+| `translations` | `Partial<Translations>` | 按键覆盖无障碍提示文案 |
+
+## 4. SSR 与无闪烁输出
+
+```ts
+import { createMoeTheme, serializeMoeTheme } from '@moetopia/ui/theme'
+
+const css = serializeMoeTheme(createMoeTheme({ seed: '#39c5bb' }), {
+  lightSelector: ':root',
+  darkSelector: ':root[data-theme="dark"]',
+})
+```
+
+将生成的 CSS 直接注入服务端 HTML `<style>` 即可在首屏获得确定性配色。

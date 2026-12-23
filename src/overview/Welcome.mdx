@@ -1,0 +1,22 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Overview/首页" />
+
+# Moetopia UI
+
+面向二次元书籍、漫画、插画与社区工具站的共享 Vue 3 组件库。基于 **Reka UI**、**Tailwind CSS v4** 与确定性 **HCT 动态配色**，在保持零业务耦合与可按需树摇的同时，提供统一的哑光中性表面、克制强调色与高密度图鉴交互体验。
+
+## 核心特点
+
+- **哑光图鉴视觉体系**：默认采用中性深/浅表面与低色度 `soft` 容器，避免荧光色块抢占封面和插画焦点。
+- **确定性 HCT 主题引擎**：通过 `@moetopia/ui/theme` 传入种子色即可生成完整明暗色阶，所有默认与语义文本组合满足 `>= 4.5:1` 对比度。
+- **可选微点阵与密度控制**：`MoeProvider` 支持 `mode`、`density`（`comfortable` / `compact`）、`pattern`（`none` / `dots`）与嵌套弹层变量继承。
+- **完整组件覆盖**：覆盖全部 `427` 个 Reka UI 运行时部件（67 个组件族），并提供 `MoePosterCard`、`MoeScheduleStrip`、`MoeCheckinCard`、`MoeCarousel`、`MoeLightbox` 等 ACG 业务通用组件。
+- **无副作用可树摇**：仅导入单组件（如 `MoeButton`）时，打包体积约 `1.5 KB`（Vue external）。
+
+## 推荐浏览
+
+- **快速上手**：安装、样式引入、`<MoeProvider>` 与 SSR 接入说明（左侧 `Overview / 快速上手`）。
+- **设计规范**：中性表面色阶、圆角密度、动效参数与常见反模式（左侧 `Overview / 设计规范`）。
+- **作品资料页**：`Pages / Catalog` — 沉浸画框轮播、缩略图条、灯箱、评分、剧透遮罩与发行时间线。
+- **扩展组件工作台**：`Pages / Expanded Library` — 日程条、海报墙、签到卡、多选、树形选择、日期选择器与数据表格组合。

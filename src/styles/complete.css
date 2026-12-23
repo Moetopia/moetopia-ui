@@ -42,11 +42,13 @@
   .moe-ring-track { stroke: var(--moe-line); }
   .moe-ring-fill { stroke: var(--moe-solid); stroke-linecap: round; transition: stroke-dashoffset var(--moe-motion-slow) var(--moe-ease-out); }
   .moe-ring-progress svg.moe-ring-indeterminate { animation: moe-spin 1s linear infinite; }
-  .moe-meter-group { display: grid; gap: 12px; min-width: 0; }
-  .moe-meter-row { display: grid; grid-template-columns: minmax(80px, 1fr) minmax(80px, 2fr) auto; align-items: center; gap: 12px; font-size: 13px; }
-  .moe-meter-row meter { width: 100%; accent-color: var(--moe-primary); }
-  .moe-meter-row meter::-webkit-meter-bar { background: var(--moe-surface-raised); border: 0; border-radius: 8px; }
-  .moe-meter-row meter::-webkit-meter-optimum-value { background: var(--moe-primary); }
+  .moe-meter-group { display: grid; gap: 12px; min-width: 0; border: 0; padding: 0; margin: 0; }
+  .moe-meter-group legend { margin-bottom: 4px; }
+  .moe-meter-row { display: grid; gap: 6px; font-size: 13px; }
+  .moe-meter-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .moe-meter-value { font-size: 12px; color: var(--moe-muted); font-variant-numeric: tabular-nums; }
+  .moe-meter-track { height: 6px; overflow: hidden; border-radius: 999px; background: var(--moe-surface-raised); }
+  .moe-meter-fill { display: block; height: 100%; border-radius: 999px; background: var(--moe-primary); transition: width var(--moe-motion-slow) var(--moe-ease-out); }
   .moe-image-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); }
   .moe-image-button { min-width: 0; border-radius: var(--moe-radius-control); overflow: hidden; cursor: zoom-in; }
   .moe-image-button .moe-image { transition: transform var(--moe-motion-slow) var(--moe-ease-out); }
@@ -56,9 +58,16 @@
   .moe-data-list { display: grid; grid-template-columns: repeat(var(--moe-columns), minmax(0, 1fr)); gap: 16px; }
   .moe-virtual-list { overflow: auto; border: 1px solid var(--moe-line); border-radius: var(--moe-radius-panel); background: var(--moe-surface); }
   .moe-virtual-row { position: absolute; top: 0; left: 0; width: 100%; padding: 12px 16px; border-bottom: 1px solid var(--moe-line); }
-  .moe-multi-anchor { display: flex; border: 1px solid var(--moe-line); border-radius: var(--moe-radius-control); background: var(--moe-input); }
-  .moe-multi-anchor input { flex: 1; width: 100%; border: 0; background: transparent; }
-  .moe-multi-anchor button { padding: 6px 12px; }
+  .moe-multi-anchor { display: flex; align-items: center; min-height: var(--moe-height-md); border: 1px solid var(--moe-line-strong); border-radius: var(--moe-radius-control); background: var(--moe-input); transition: border-color var(--moe-motion-fast), box-shadow var(--moe-motion-fast); }
+  .moe-multi-anchor:focus-within { border-color: var(--moe-primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--moe-focus) 14%, transparent); }
+  .moe-multi-anchor input { flex: 1; width: 100%; min-width: 0; min-height: calc(var(--moe-height-md) - 2px); padding: 4px 12px; border: 0; background: transparent; outline: none; font-size: 13.5px; }
+  .moe-multi-anchor input:focus-visible { outline: none; }
+  .moe-multi-anchor button { display: inline-grid; place-items: center; width: calc(var(--moe-height-md) - 2px); height: calc(var(--moe-height-md) - 2px); padding: 0; border: 0; border-radius: calc(var(--moe-radius-control) - 1px); background: transparent; color: var(--moe-muted); cursor: pointer; flex-shrink: 0; }
+  .moe-multi-anchor button:hover { color: var(--moe-foreground); background: var(--moe-surface-raised); }
+  .moe-picker-trigger { display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 6px 12px; border: 1px solid var(--moe-line-strong); border-radius: var(--moe-radius-control); background: var(--moe-input); color: var(--moe-foreground); text-align: start; font-weight: 500; font-variant-numeric: tabular-nums; cursor: pointer; transition: border-color var(--moe-motion-fast), box-shadow var(--moe-motion-fast); }
+  .moe-picker-trigger:not(:disabled):hover { border-color: color-mix(in srgb, var(--moe-primary) 65%, var(--moe-line-strong)); }
+  .moe-picker-trigger:focus-visible { border-color: var(--moe-primary); box-shadow: 0 0 0 3px color-mix(in srgb, var(--moe-focus) 14%, transparent); outline: none; }
+  .moe-picker-placeholder { color: var(--moe-muted); font-weight: 400; }
   .moe-selected-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
   .moe-upload { display: grid; justify-items: center; gap: 12px; padding: 28px; border: 1px dashed var(--moe-line-strong); border-radius: var(--moe-radius-panel); background: var(--moe-surface); transition: background-color var(--moe-motion-normal), border-color var(--moe-motion-normal); }
   .moe-upload[data-dragging='true'] { background: var(--moe-accent); border-color: var(--moe-primary); }
@@ -89,5 +98,5 @@
   .moe-tour-mask { position: fixed; z-index: 60; pointer-events: none; box-shadow: 0 0 0 9999px var(--moe-overlay); border-radius: var(--moe-radius-control); outline: 2px solid var(--moe-focus); }
   @media (max-width: 640px) { .moe-masonry { columns: 1; } .moe-data-list { grid-template-columns: minmax(0, 1fr); } .moe-prev-next { gap: 8px; } .moe-prev-next-link { padding: 12px; } }
   @media (pointer: coarse) { .moe-chip { min-height: 44px; } }
-  @media (prefers-reduced-motion: reduce) { .moe-float-enter-active, .moe-float-leave-active, .moe-ring-fill, .moe-image-button .moe-image, .moe-disclosure, .moe-card-link, .moe-tag-remove, .moe-chip { transition: none; } .moe-ring-progress svg.moe-ring-indeterminate, .moe-skeleton::after { animation: none; } .moe-float-enter-from, .moe-float-leave-to, .moe-chip:active:not(:disabled) { transform: none; } .moe-image-button:hover .moe-image { transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .moe-float-enter-active, .moe-float-leave-active, .moe-ring-fill, .moe-meter-fill, .moe-multi-anchor, .moe-picker-trigger, .moe-image-button .moe-image, .moe-disclosure, .moe-card-link, .moe-tag-remove, .moe-chip { transition: none; } .moe-ring-progress svg.moe-ring-indeterminate, .moe-skeleton::after { animation: none; } .moe-float-enter-from, .moe-float-leave-to, .moe-chip:active:not(:disabled) { transform: none; } .moe-image-button:hover .moe-image { transform: none; } }
 }

@@ -2,7 +2,7 @@
 import { ref, shallowRef } from 'vue'
 import { CalendarDate } from '@internationalized/date'
 import { MoeHeading, MoeText, MoeGrid, MoePanel, MoeInline, MoeBanner, MoeInput, MoeTagsInput, MoeChip, MoeMultiSelect, MoeTree, MoeDatePicker, MoeDataTable, MoeImageGroup, MoeRingProgress, MoeMeterGroup, MoeStatistic, MoeButton, MoeSplitButton, MoeCallout, MoeNumberFormat, MoePosterCard, MoeScheduleStrip, MoeCheckinCard, type MoeCheckinDay } from '../index'
-import { galleryItems } from './catalog'
+import { galleryItems, posterItems } from './catalog'
 
 const tags = ref(['角色扮演', '奇幻'])
 const selected = ref<string[]>(['books'])
@@ -41,9 +41,9 @@ const checkinDays = ref<MoeCheckinDay[]>([
   { key: '7', weekday: '周日', day: '27', reward: '+45' },
 ])
 const posters = [
-  { id: '1', title: '星图与远行记录', subtitle: '青羽 Sora', badge: '21:00', tag: '画集', rating: '7.4', meta: '51 条', timeAgo: '1h', views: '6.9k', likes: '112', cover: galleryItems[0], featured: true },
-  { id: '2', title: '旧城档案馆回廊', subtitle: '藤崎 奈绪', badge: '21:30', tag: '设定集', rating: '6.5', meta: '12 条', timeAgo: '2h', views: '2.8k', likes: '42', cover: galleryItems[1], blurred: true },
-  { id: '3', title: '潮汐与金色灯塔', subtitle: '海野 琴', badge: '22:45', tag: '插画', rating: '6.9', meta: '24 条', timeAgo: '3h', views: '3.1k', likes: '55', cover: galleryItems[2] },
+  { id: '1', title: '星图与远行记录', subtitle: '青羽 Sora', badge: '21:00', tag: '画集', rating: '7.4', meta: '51 条', timeAgo: '1h', views: '6.9k', likes: '112', cover: posterItems[0], featured: true },
+  { id: '2', title: '旧城档案馆回廊', subtitle: '藤崎 奈绪', badge: '21:30', tag: '设定集', rating: '6.5', meta: '12 条', timeAgo: '2h', views: '2.8k', likes: '42', cover: posterItems[1], blurred: true },
+  { id: '3', title: '潮汐与金色灯塔', subtitle: '海野 琴', badge: '22:45', tag: '插画', rating: '6.9', meta: '24 条', timeAgo: '3h', views: '3.1k', likes: '55', cover: posterItems[2] },
 ]
 function toggleFav(id: string, value: boolean) {
   favIds.value = value ? [...new Set([...favIds.value, id])] : favIds.value.filter(item => item !== id)
