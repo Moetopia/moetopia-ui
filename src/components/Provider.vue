@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ConfigProvider, type ConfigProviderProps } from 'reka-ui'
 import { computed, onMounted, onUnmounted, provide, ref, watch } from 'vue'
-import type { MoeTheme, MoeThemeMode, MoeDensity } from '../theme'
+import type { MoeTheme, MoeThemeMode, MoeDensity, MoePattern } from '../theme'
 import { defaultMoeTheme, moeThemeKey, useMoeTheme } from '../theme-context'
 const zhTranslations: NonNullable<ConfigProviderProps['translations']> = {
   calendarLabel: '日期选择',
@@ -71,7 +71,7 @@ const zhTranslations: NonNullable<ConfigProviderProps['translations']> = {
   yearPickerPrev: '上一页',
   yearPickerNext: '下一页',
 }
-const props = withDefaults(defineProps<{ locale?: string; theme?: MoeTheme; mode?: MoeThemeMode; density?: MoeDensity; translations?: ConfigProviderProps['translations'] }>(), { locale: 'zh-CN' })
+const props = withDefaults(defineProps<{ locale?: string; theme?: MoeTheme; mode?: MoeThemeMode; density?: MoeDensity; pattern?: MoePattern; translations?: ConfigProviderProps['translations'] }>(), { locale: 'zh-CN' })
 const resolvedTranslations = computed(() => props.locale.toLowerCase().startsWith('zh') ? { ...zhTranslations, ...props.translations } : props.translations)
 const parent = useMoeTheme()
 const systemDark = ref(false)
@@ -95,8 +95,8 @@ const context = computed(() => {
   const mode = props.mode === 'system' ? systemDark.value ? 'dark' as const : 'light' as const : props.mode ?? parent.value.mode ?? rootMode.value
   const theme = props.theme ?? parent.value.theme
   const variables = theme ? theme[mode] : props.mode ? defaultMoeTheme[mode] : parent.value.variables
-  return { mode, theme, density: props.density ?? parent.value.density, variables: { ...variables, 'color-scheme': mode } }
+  return { mode, theme, density: props.density ?? parent.value.density, pattern: props.pattern ?? parent.value.pattern, variables: { ...variables, 'color-scheme': mode } }
 })
 provide(moeThemeKey, context)
 </script>
-<template><ConfigProvider :locale="locale" :translations="resolvedTranslations" :scroll-body="{ padding: 0, margin: 0 }"><div style="display: contents" :style="context.variables" :data-theme="context.mode" :data-density="context.density"><slot /></div></ConfigProvider></template>
+<template><ConfigProvider :locale="locale" :translations="resolvedTranslations" :scroll-body="{ padding: 0, margin: 0 }"><div style="display: contents" :style="context.variables" :data-theme="context.mode" :data-density="context.density" :data-pattern="context.pattern"><slot /></div></ConfigProvider></template>

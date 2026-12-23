@@ -18,7 +18,6 @@
     "pack": "pnpm pack",
     "test:theme": "node --experimental-strip-types --test tests/theme.test.mjs",
     "theme:generate": "node --experimental-strip-types scripts/theme-generate.mjs",
-    "build:compare": "node tools/component-compare/build.mjs",
     "test:browser": "node scripts/ui-browser-check.mjs",
     "generate:primitives": "node scripts/generate-primitives.mjs",
     "audit:coverage": "node scripts/audit-ui-coverage.mjs",

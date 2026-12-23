@@ -12,7 +12,7 @@ test('deterministic light and dark themes with normalized seeds', () => {
 
 test('static default CSS remains reproducible and custom selectors work', () => {
   const theme = createMoeTheme({ seed: '#24796f' })
-  assert.equal(readFileSync(new URL('../src/theme-default.css', import.meta.url), 'utf8').replaceAll('\r\n', '\n'), serializeMoeTheme(theme) + '\n')
+  assert.equal(readFileSync(new URL('../src/styles/theme-default.css', import.meta.url), 'utf8').replaceAll('\r\n', '\n'), serializeMoeTheme(theme) + '\n')
   assert.match(serializeMoeTheme(theme, { lightSelector: '.preview', darkSelector: '.preview.dark' }), /^\.preview \{/)
 })
 
@@ -22,7 +22,7 @@ function luminance(hex) {
 }
 function contrast(a, b) { const x = luminance(a), y = luminance(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05) }
 test('generated reading and semantic foreground pairs meet normal text contrast', () => {
-  for (const seed of ['#24796f', '#4169e1', '#8246af', '#bd651c', '#888888']) {
+  for (const seed of ['#24796f', '#39c5bb', '#f46685', '#3b82f6', '#4169e1', '#8246af', '#bd651c', '#888888']) {
     for (const [mode, roles] of Object.entries(createMoeTheme({ seed }))) {
       for (const pair of [['foreground', 'background'], ['muted', 'surface'], ['on-primary', 'primary'], ['primary-ink', 'accent'], ...['success', 'warning', 'danger', 'info', 'secondary'].flatMap(tone => [[`on-${tone}`, tone], [`${tone}-ink`, `${tone}-soft`]])]) {
         assert.ok(contrast(roles[`--moe-${pair[0]}`], roles[`--moe-${pair[1]}`]) >= 4.5, `${seed} ${mode} ${pair}`)

@@ -40,18 +40,6 @@ async function axe(label) {
   assert.equal(violations.length, 0, `${label}: ${JSON.stringify(violations)}`)
 }
 try {
-  await page.goto(`${origin}/docs/component-picker.html`)
-  for (const name of ['Input', 'Carousel', 'Timeline', 'Button']) {
-    await page.locator('nav button').filter({ has: page.locator('small') }).filter({ hasText: new RegExp(`^${name}(?:已有|本轮|类似|当前)`) }).click()
-    const frame = page.frameLocator('#moe')
-    if (name === 'Input') await frame.getByRole('textbox').first().waitFor()
-    if (name === 'Carousel') await frame.getByRole('region', { name: '游戏截图' }).waitFor()
-    if (name === 'Timeline') await frame.getByRole('list', { name: '出版时间线' }).waitFor()
-    if (name === 'Button') await frame.getByRole('button', { name: '继续 · Continue' }).waitFor()
-    await page.frameLocator('#hina').locator('#app > *').first().waitFor()
-  }
-  results.push({ label: 'picker real click navigation', passed: true })
-
   for (const width of [390, 768, 1440]) for (const mode of ['light', 'dark']) {
     await page.setViewportSize({ width, height: 1000 })
     await story('pages-catalog--default', `theme:${mode};density:${mode === 'dark' ? 'compact' : 'comfortable'}`)
@@ -151,17 +139,26 @@ try {
   await touch.getByRole('img', { name: '档案馆概念场景', exact: true }).waitFor()
   await touch.close()
   results.push({ label: 'coarse pointer targets and touch swipe in compact density', passed: true })
-  await page.goto(new URL('../docs/component-picker.html', import.meta.url).href)
-  for (const name of ['Input', 'Button']) {
-    await page.locator('nav button').filter({ hasText: new RegExp(`^${name}(?:已有|本轮|类似|当前)`) }).click()
-    const frame = page.frameLocator('#moe')
-    if (name === 'Input') await frame.getByRole('textbox').first().waitFor()
-    else await frame.getByRole('button', { name: '继续 · Continue' }).waitFor()
-  }
-  results.push({ label: 'file protocol picker switching', passed: true })
-  await page.goto(new URL('../docs/compare-moe/moe.html?component=Catalog#Catalog', import.meta.url).href)
-  await page.locator('.moe-catalog-demo').waitFor()
-  results.push({ label: 'offline catalog preview', passed: true })
+  await page.setViewportSize({ width: 1440, height: 1000 })
+  await story('content-postercard--framed', 'theme:dark')
+  await axe('postercard framed dark')
+  const favBtn = page.locator('.moe-poster-fav')
+  assert.equal(await favBtn.getAttribute('aria-pressed'), 'true')
+  await favBtn.click()
+  assert.equal(await favBtn.getAttribute('aria-pressed'), 'false')
+  await story('content-postercard--blurred-spoiler', 'theme:dark')
+  await page.locator('.moe-image[data-blurred="true"]').waitFor()
+  await page.locator('.moe-image-mask').click()
+  await page.locator('.moe-image[data-blurred="true"]').waitFor({ state: 'hidden' })
+  await story('content-schedulestrip--default', 'theme:dark')
+  await axe('schedulestrip dark')
+  await page.locator('.moe-schedule-day').nth(2).click()
+  assert.equal(await page.locator('.moe-schedule-day').nth(2).getAttribute('aria-pressed'), 'true')
+  await story('content-checkincard--default', 'theme:dark')
+  await axe('checkincard dark')
+  await page.getByRole('button', { name: '立即签到' }).click()
+  await page.getByRole('button', { name: '今日已签' }).waitFor()
+  results.push({ label: 'ACG poster, schedule and check-in interactions', passed: true })
   assert.deepEqual(errors, [])
   console.log(`Browser acceptance passed: ${results.length} scenarios`)
 } finally {

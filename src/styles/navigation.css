@@ -6,7 +6,7 @@
   .moe-nav-item[aria-disabled] { opacity: .45; cursor: not-allowed; }
   .moe-nav-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .moe-nav-count { margin-left: auto; padding: 1px 6px; border-radius: 5px; font-size: 11px; background: var(--moe-surface-raised); color: var(--moe-muted); font-variant-numeric: tabular-nums; }
-  .moe-navbar { display: flex; align-items: center; gap: 24px; min-height: 68px; padding: 10px 20px; border-bottom: 1px solid var(--moe-line); background: var(--moe-surface); color: var(--moe-foreground); }
+  .moe-navbar { display: flex; align-items: center; gap: 20px; min-height: 56px; padding: 8px 20px; border-bottom: 1px solid var(--moe-line); background: color-mix(in srgb, var(--moe-background) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: var(--moe-foreground); }
   .moe-navbar-brand { flex-shrink: 0; border-radius: 4px; font-size: 19px; font-weight: 650; letter-spacing: -.5px; color: var(--moe-primary-ink); }
   .moe-navbar-links { display: flex; align-items: center; gap: 4px; min-width: 0; overflow-x: auto; }
   .moe-navbar-links .moe-nav-item { flex-shrink: 0; }

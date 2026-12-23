@@ -16,3 +16,6 @@ export interface MoeGalleryItem { src: string; alt: string; caption?: string; wi
 export interface MoeTimelineItem { id: string; title: string; description?: string; date?: string; datetime?: string; state?: 'default' | 'current' | 'complete' }
 
 export interface MoeTreeNode { id: string; label: string; disabled?: boolean; children?: MoeTreeNode[] }
+export interface MoeScheduleDay { key: string; day: string; weekday: string; count: string; today?: boolean }
+export interface MoeScheduleNode { id: string; label: string; active?: boolean }
+export interface MoeCheckinDay { key: string; weekday: string; day: string; reward: string; done?: boolean; today?: boolean }

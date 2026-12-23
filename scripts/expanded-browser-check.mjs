@@ -269,7 +269,7 @@ try {
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false, 'Horizontal page overflow')
       await page.addScriptTag({ content: axeSource + '\nwindow.__moeAcceptanceAxe = window.axe;' })
       record.violations = await page.evaluate(async () => (await window.__moeAcceptanceAxe.run('#storybook-root', { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21aa'] } })).violations.map(v => ({ id: v.id, nodes: v.nodes.map(n => ({ target: n.target, summary: n.failureSummary })) })))
-      await page.locator('.moe-image img').evaluateAll(images => Promise.all(images.map(image => image.decode().catch(() => {}))))
+      await page.locator('.moe-image img').evaluateAll(images => Promise.all(images.filter(image => image.complete).map(image => image.decode().catch(() => {}))))
       await page.evaluate(() => Promise.all(document.getAnimations().filter(animation => animation.effect?.getComputedTiming().iterations !== Infinity).map(animation => animation.finished.catch(() => {}))))
       await page.screenshot({ path: path.join(output, `showcase-${width}-${mode}.png`), fullPage: true })
     } catch (error) { record.errors.push(error.message) }
@@ -282,4 +282,4 @@ try {
   await writeFile(path.join(output, 'report.json'), JSON.stringify({ checked: results.length, failures, results }, null, 2))
   console.log(`Expanded UI: ${results.length} stories, ${failures.length} failures`)
   if (failures.length) process.exitCode = 1
-} finally { await browser.close(); await new Promise(resolve => server.close(resolve)) }
+} finally { await browser.close(); await new Promise(resolve => { server.closeAllConnections?.(); server.close(resolve) }) }
