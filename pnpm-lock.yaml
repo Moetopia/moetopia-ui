@@ -8,9 +8,15 @@ importers:
 
   .:
     dependencies:
+      '@internationalized/date':
+        specifier: 3.12.4
+        version: 3.12.4
       '@material/material-color-utilities':
         specifier: 0.3.0
         version: 0.3.0
+      '@tanstack/vue-virtual':
+        specifier: 3.13.36
+        version: 3.13.36(vue@3.5.47(@typescript/typescript6@6.0.2))
       '@types/qrcode':
         specifier: 1.5.6
         version: 1.5.6
@@ -36,9 +42,6 @@ importers:
       '@floating-ui/vue':
         specifier: 1.1.11
         version: 1.1.11(vue@3.5.47(@typescript/typescript6@6.0.2))
-      '@internationalized/date':
-        specifier: 3.12.4
-        version: 3.12.4
       '@internationalized/number':
         specifier: 3.6.8
         version: 3.6.8
@@ -60,9 +63,6 @@ importers:
       '@tanstack/vue-table':
         specifier: 9.2.4
         version: 9.2.4(vue@3.5.47(@typescript/typescript6@6.0.2))
-      '@tanstack/vue-virtual':
-        specifier: 3.13.36
-        version: 3.13.36(vue@3.5.47(@typescript/typescript6@6.0.2))
       '@types/node':
         specifier: ^26
         version: 26.6.12

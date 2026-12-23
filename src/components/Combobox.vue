@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { guardMoeOverlayBranch } from '../overlay-branches'
 import { useMoeThemeAttributes } from "../theme-context"
 const moeThemeAttributes = useMoeThemeAttributes()
 import { useId } from 'vue'
@@ -15,7 +16,7 @@ const displayValue = (value: unknown) => props.options.find(option => option.val
     <label :for="id" class="moe-label">{{ label }}</label>
     <ComboboxRoot v-model="model" :disabled="disabled" :name="name">
       <ComboboxAnchor class="moe-combobox-anchor"><ComboboxInput :id="id" :display-value="displayValue" :placeholder="placeholder" :aria-invalid="!!error" :aria-describedby="description || error ? `${id}-help` : undefined" class="moe-input moe-control moe-focus moe-disabled pr-12" /><ComboboxTrigger class="moe-combobox-trigger moe-focus" :disabled="disabled" :aria-label="label"><Icon name="chevron-down" /></ComboboxTrigger></ComboboxAnchor>
-      <ComboboxPortal><ComboboxContent :style="moeThemeAttributes.style" :data-theme="moeThemeAttributes['data-theme']" :data-density="moeThemeAttributes['data-density']" position="popper" :side-offset="6" class="moe-popup moe-popover min-w-[var(--reka-combobox-trigger-width)] max-w-[calc(100vw-24px)]"><ComboboxViewport class="max-h-64 overflow-y-auto"><ComboboxEmpty class="p-4 text-sm text-muted">{{ emptyText }}</ComboboxEmpty><ComboboxItem v-for="option in options" :key="option.value" :value="option.value" :text-value="option.label" :disabled="option.disabled" class="moe-select-item"><span class="flex-1">{{ option.label }}</span><ComboboxItemIndicator><Icon name="check" class="size-4" /></ComboboxItemIndicator></ComboboxItem></ComboboxViewport></ComboboxContent></ComboboxPortal>
+      <ComboboxPortal><ComboboxContent @pointer-down-outside="guardMoeOverlayBranch" @focus-outside="guardMoeOverlayBranch" :style="moeThemeAttributes.style" :data-theme="moeThemeAttributes['data-theme']" :data-density="moeThemeAttributes['data-density']" position="popper" :side-offset="6" class="moe-popup moe-popover min-w-[var(--reka-combobox-trigger-width)] max-w-[calc(100vw-24px)]"><ComboboxViewport class="max-h-64 overflow-y-auto"><ComboboxEmpty class="p-4 text-sm text-muted">{{ emptyText }}</ComboboxEmpty><ComboboxItem v-for="option in options" :key="option.value" :value="option.value" :text-value="option.label" :disabled="option.disabled" class="moe-select-item"><span class="flex-1">{{ option.label }}</span><ComboboxItemIndicator><Icon name="check" class="size-4" /></ComboboxItemIndicator></ComboboxItem></ComboboxViewport></ComboboxContent></ComboboxPortal>
     </ComboboxRoot>
     <p v-if="description || error" :id="`${id}-help`" class="moe-description" :class="{ 'moe-error': error }" :role="error ? 'alert' : undefined">{{ error || description }}</p>
   </div>

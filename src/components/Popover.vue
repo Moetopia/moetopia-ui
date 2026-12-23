@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { guardMoeOverlayBranch } from '../overlay-branches'
 import { useMoeThemeAttributes } from "../theme-context"
 const moeThemeAttributes = useMoeThemeAttributes()
 import { PopoverRoot, PopoverTrigger, PopoverPortal, PopoverContent, PopoverClose } from 'reka-ui'
@@ -11,7 +12,7 @@ const open = defineModel<boolean>('open', { default: false })
   <PopoverRoot v-model:open="open">
     <PopoverTrigger as-child><slot name="trigger" /></PopoverTrigger>
     <PopoverPortal>
-      <PopoverContent :style="moeThemeAttributes.style" :data-theme="moeThemeAttributes['data-theme']" :data-density="moeThemeAttributes['data-density']" :side="side" :align="align" :side-offset="8" class="moe-popup moe-popover w-80 max-w-[calc(100vw-24px)] p-4">
+      <PopoverContent @pointer-down-outside="guardMoeOverlayBranch" @focus-outside="guardMoeOverlayBranch" :style="moeThemeAttributes.style" :data-theme="moeThemeAttributes['data-theme']" :data-density="moeThemeAttributes['data-density']" :side="side" :align="align" :side-offset="8" class="moe-popup moe-popover w-80 max-w-[calc(100vw-24px)] p-4">
         <div class="mb-3 flex items-center justify-between gap-3">
           <p class="text-sm font-semibold">{{ label }}</p>
           <PopoverClose as-child><Button size="sm" icon-only variant="light" color="default" :aria-label="closeLabel"><Icon name="close" /></Button></PopoverClose>

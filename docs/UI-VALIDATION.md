@@ -40,3 +40,32 @@ pnpm test:browser
 2026-12-17：typecheck、Storybook 构建、实际对照页构建、4项主题测试、5项金额测试及36个浏览器场景通过。所测28个页面/主题组合的 axe 检查无违规，未捕获页面运行异常。额外检查新增及修正映射的18个对照预览，无渲染错误。
 
 本次 [机器报告](validation/report.json)、[桌面浅色截图](validation/catalog-1440-light.png)、[窄屏暗色截图](validation/catalog-390-dark.png) 随文档保留；其他原始截图在本地 artifacts 目录。触摸测试为浏览器模拟，不等于实体手机验收。
+
+## 全量覆盖与动效完善验收（2026-12-23）
+
+### 修改内容
+
+- 补齐 Reka UI 与 Hina 参考组件覆盖，覆盖率审计达 `427/427 Reka parts`、`210/210 Hina entries`、`67 Reka families`；同步生成 `docs/reka-primitives.json` 与 `docs/ui-coverage.json`。
+- 优化 `Carousel`、`Image` 加载占位与过渡动效，兼容减少动效偏好（`reduced-motion`）。
+- 为 `MoeProvider` 增加中文辅助技术文案（`translations`），当 `locale` 为中文时默认替换 Reka UI 内置英文标签，并允许调用方覆盖；非中文语言直接透传调用方配置。
+- 修复 `scripts/update-comparison.mjs` 前缀匹配未限制 PascalCase 词边界导致 `Timeline`、`Textarea`、`CodeBlock` 对照示例被覆盖为 `Time`、`Text`、`Code` 的问题，并重建对照页与 `docs/compare-hina/LICENSE`。
+
+### 新增复现命令
+
+```powershell
+pnpm audit:coverage
+pnpm test:package
+pnpm test:expanded
+```
+
+### 验证结果
+
+- `pnpm typecheck`：通过
+- `pnpm test:currency`：5 项通过
+- `pnpm test:theme`：4 项通过
+- `pnpm audit:coverage`：`427/427 Reka parts, 210/210 Hina entries; 67 Reka families`
+- `pnpm test:package`：`Button-only consumer: 1554 bytes, Vue external`
+- `pnpm build-storybook`：通过
+- `pnpm build:compare`：通过
+- `pnpm test:browser`：`36` 个场景通过
+- `pnpm test:expanded`：`157 stories, 0 failures`（含 `Library/Complete` 全量 axe 检查、关键交互、图片加载/错误恢复/减少动效、快速切图，以及 `ExpandedShowcase` 在 390/768/1440px 明暗模式下的响应式与 axe 检查）

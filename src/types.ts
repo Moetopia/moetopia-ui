@@ -14,3 +14,5 @@ export interface MoeTreeEntry { id: string; label: string; href?: string; descri
 
 export interface MoeGalleryItem { src: string; alt: string; caption?: string; width?: number; height?: number }
 export interface MoeTimelineItem { id: string; title: string; description?: string; date?: string; datetime?: string; state?: 'default' | 'current' | 'complete' }
+
+export interface MoeTreeNode { id: string; label: string; disabled?: boolean; children?: MoeTreeNode[] }

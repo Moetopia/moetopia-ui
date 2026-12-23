@@ -8,6 +8,9 @@
   .moe-check > [data-state='checked'], .moe-check > [data-state='indeterminate'], .moe-radio-indicator { animation: moe-mark-in var(--moe-motion-normal) var(--moe-ease-spring); }
   .moe-switch-thumb { transition: transform var(--moe-motion-normal) var(--moe-ease-spring); box-shadow: 0 1px 3px #00000020; }
   .moe-tab { transition: color var(--moe-motion-fast), opacity var(--moe-motion-fast); }
+  .moe-star-icon { transition: fill var(--moe-motion-normal), color var(--moe-motion-normal), transform var(--moe-motion-fast) var(--moe-ease-spring); }
+  .moe-star-button:hover:not(:disabled) .moe-star-icon { transform: scale(1.12); }
+  .moe-star-button[data-state='checked'] .moe-star-icon { animation: moe-mark-in var(--moe-motion-normal) var(--moe-ease-spring); }
   .moe-tabs-indicator { transition: transform var(--moe-motion-slow) var(--moe-ease-spring), width var(--moe-motion-slow) var(--moe-ease-spring), height var(--moe-motion-normal); }
   .moe-tabs-content[data-state='active'] { animation: moe-panel-in var(--moe-motion-normal) var(--moe-ease-out); }
   .moe-select-item { transition: background-color var(--moe-motion-fast), color var(--moe-motion-fast); }
@@ -29,6 +32,9 @@
   @keyframes moe-dialog-in { from { opacity: 0; transform: translateY(8px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
   @keyframes moe-dialog-out { from { opacity: 1; transform: translateY(0) scale(1); } to { opacity: 0; transform: translateY(4px) scale(.98); } }
   @media (prefers-reduced-motion: reduce) {
+    .moe-star-icon { transition: none; }
+    .moe-star-button:hover:not(:disabled) .moe-star-icon { transform: none; }
+    .moe-star-button[data-state='checked'] .moe-star-icon { animation: none; }
     .moe-button, .moe-input, .moe-check, .moe-radio, .moe-switch, .moe-switch-thumb, .moe-tab, .moe-tabs-indicator, .moe-select-item, .moe-select-chevron { transition: none; }
     .moe-button:not(:disabled):active { transform: none; }
     .moe-check > [data-state], .moe-radio-indicator, .moe-tabs-content[data-state='active'], .moe-popover[data-state], .moe-dialog[data-state], .moe-dialog-overlay[data-state] { animation: none; }
